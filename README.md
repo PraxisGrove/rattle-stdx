@@ -2,7 +2,7 @@
 
 **The Extended Standard Library for the [Rattle](https://github.com/anthropics/rattle) Programming Language (`x86_64-linux`).**
 
-`rattle-stdx` aggregates all **91** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
+`rattle-stdx` aggregates all **101** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
 
 ## Quick Clone
 
@@ -16,7 +16,7 @@ To pull the latest `main` across every submodule:
 git submodule update --remote --merge
 ```
 
-## Included Submodules (`crates/*` — 91 Packages)
+## Included Submodules (`crates/*` — 101 Packages)
 
 | Layer | Submodule | Bazel Alias | Description |
 |---|---|---|---|
@@ -37,6 +37,7 @@ git submodule update --remote --merge
 | **Math, Search, Sketch & IDs** | [`crates/rattle-uuid`](https://github.com/PraxisGrove/rattle-uuid) | `//:uuid` | RFC 9562 `UUIDv4`, `UUIDv5`, monotonic `UUIDv7`, Crockford Base32 `ULID`, and 64-bit `Snowflake` IDs |
 | **Math, Search, Sketch & IDs** | [`crates/rattle-geo`](https://github.com/PraxisGrove/rattle-geo) | `//:geo` | WGS-84 `LatLon`, Base32 `Geohash` + 8-neighbor ring, Morton `QuadKey`, Haversine/Vincenty geodesics, and `GeoPolygon` |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-crypto`](https://github.com/PraxisGrove/rattle-crypto) | `//:crypto` | SHA-1/256/512, HMAC, PBKDF2, HKDF, X25519, Ed25519, ECDSA P-256, RSA-PSS, ChaCha20-Poly1305, AES-128-GCM |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-secp256k1`](https://github.com/PraxisGrove/rattle-secp256k1) | `//:secp256k1` | SEC 2 `secp256k1` curve, RFC 6979 low-S ECDSA, `ecrecover` + EIP-191/EIP-55 Ethereum addresses, and BIP-340 Schnorr |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-sha3`](https://github.com/PraxisGrove/rattle-sha3) | `//:sha3` | NIST FIPS 202 `SHA3-224/256/384/512`, `Keccak-256` (EIP-55), `SHAKE128/256`, and SP 800-185 `cSHAKE` & `KMAC` |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-blake3`](https://github.com/PraxisGrove/rattle-blake3) | `//:blake3` | Official BLAKE3 Merkle-tree hash, keyed MAC, `derive_key` KDF, arbitrary-length XOF, and RFC 7693 BLAKE2b |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-argon2`](https://github.com/PraxisGrove/rattle-argon2) | `//:argon2` | RFC 9106 Argon2 (`Argon2id`, `Argon2i`, `Argon2d` `v=19`) memory-hard password hashing and PHC string format |
@@ -47,6 +48,7 @@ git submodule update --remote --merge
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-auth`](https://github.com/PraxisGrove/rattle-auth) | `//:auth` | RFC 7519 JWT/JWS (`HS256`/`EdDSA`/`ES256`), RFC 6238 TOTP/HOTP, Base64URL/Base32, and GCRA rate limiting |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-jwk`](https://github.com/PraxisGrove/rattle-jwk) | `//:jwk` | RFC 7517 JWK/JWKS, RFC 7638 JWK Thumbprints, `kid`-routed JWT verification, and RFC 7516 JWE (`ECDH-ES`/`dir`) |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-cose`](https://github.com/PraxisGrove/rattle-cose) | `//:cose` | RFC 9052/9053 CBOR Object Signing and Encryption (`COSE_Sign1`/`Encrypt0`/`Mac0`/`Key`) and RFC 8392 `CWT` |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-paseto`](https://github.com/PraxisGrove/rattle-paseto) | `//:paseto` | PASETO v4 (`v4.local` XChaCha20+BLAKE2b & `v4.public` Ed25519) Platform-Agnostic Security Tokens & PASERK v4 |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-hpke`](https://github.com/PraxisGrove/rattle-hpke) | `//:hpke` | IETF RFC 9180 Hybrid Public Key Encryption (`DHKEM(X25519, HKDF-SHA256)`, `AES-128-GCM` & `ChaCha20Poly1305`) |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-totp`](https://github.com/PraxisGrove/rattle-totp) | `//:totp` | RFC 4226 HOTP, RFC 6238 TOTP (`SHA-1`/`SHA-256`/`SHA-512`), Base32, `otpauth://` URI, and anti-replay guard |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-oauth2`](https://github.com/PraxisGrove/rattle-oauth2) | `//:oauth2` | RFC 6749 OAuth 2.0, RFC 7636 PKCE (`S256`), OIDC Discovery & `id_token`, Introspection, and RFC 9449 `DPoP` |
@@ -56,9 +58,13 @@ git submodule update --remote --merge
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-noise`](https://github.com/PraxisGrove/rattle-noise) | `//:noise` | Sans-I/O Noise Protocol Framework Rev 34 (`Noise_NN`, `Noise_XX`, `Noise_IK` over `25519_ChaChaPoly_SHA256`) |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-compress`](https://github.com/PraxisGrove/rattle-compress) | `//:compress` | RFC 1951 DEFLATE (Stored/Fixed/Dynamic Huffman), RFC 1950 Zlib, RFC 1952 Gzip, and LZ4 Block compression |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-zstd`](https://github.com/PraxisGrove/rattle-zstd) | `//:zstd` | RFC 8878 Zstandard (`Zstd`) frame encoder/decoder, `RLE`/`Raw`/Literals blocks, skippable frames, and `XXH64` checksums |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-snappy`](https://github.com/PraxisGrove/rattle-snappy) | `//:snappy` | Google Snappy raw LZ77 block codec and Snappy Framing Format (`sNaPpY` stream + masked Castagnoli `CRC-32C`) |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-erasure`](https://github.com/PraxisGrove/rattle-erasure) | `//:erasure` | Systematic Cauchy Reed-Solomon $(k, m)$ erasure coding over $\text{GF}(2^8)$ with arbitrary $m$-shard loss recovery |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-tar`](https://github.com/PraxisGrove/rattle-tar) | `//:tar` | POSIX.1-1988 / UStar 512-byte `.tar` archive builder & reader with checksums and Zip-Slip path sanitization |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-zip`](https://github.com/PraxisGrove/rattle-zip) | `//:zip` | ISO/IEC 21320-1 / PKWARE `.zip` archive builder & reader (`Stored`/`DEFLATE`) with Zip-Slip & Zip-Bomb guards |
 | **Network, Cloud, Financial & Messaging** | [`crates/rattle-ip`](https://github.com/PraxisGrove/rattle-ip) | `//:ip` | IPv4/IPv6 addresses, RFC 5952 formatting, CIDR `IpNet`, RFC 6890 SSRF classification, and LPM `IpTrie` |
+| **Network, Cloud, Financial & Messaging** | [`crates/rattle-proxy`](https://github.com/PraxisGrove/rattle-proxy) | `//:proxy` | Sans-I/O HAProxy PROXY Protocol v1/v2 (ALPN/SNI TLVs), RFC 1928/1929 SOCKS5, and HTTP `CONNECT` tunnel codecs |
+| **Network, Cloud, Financial & Messaging** | [`crates/rattle-ntp`](https://github.com/PraxisGrove/rattle-ntp) | `//:ntp` | IETF RFC 5905 NTPv4 48-byte wire codec, Era-1 2036 fixed-point timestamps, and Marzullo clock selection |
 | **Network, Cloud, Financial & Messaging** | [`crates/rattle-dns`](https://github.com/PraxisGrove/rattle-dns) | `//:dns` | Sans-I/O RFC 1035 DNS wire codec, EDNS(0), RFC 8484 DoH, TCP framer, and SSRF-aware TTL/NXDOMAIN cache |
 | **Network, Cloud, Financial & Messaging** | [`crates/rattle-quic`](https://github.com/PraxisGrove/rattle-quic) | `//:quic` | Sans-I/O RFC 9000 QUIC packet/frame codec, RFC 9001 QUIC-TLS Initial/1-RTT protection, and stream reassembly |
 | **Network, Cloud, Financial & Messaging** | [`crates/rattle-http3`](https://github.com/PraxisGrove/rattle-http3) | `//:http3` | Sans-I/O RFC 9114 HTTP/3 framing, unidirectional control streams, settings validation, and RFC 9204 QPACK codec |
@@ -72,11 +78,14 @@ git submodule update --remote --merge
 | **Network, Cloud, Financial & Messaging** | [`crates/rattle-mcp`](https://github.com/PraxisGrove/rattle-mcp) | `//:mcp` | Sans-I/O JSON-RPC 2.0 and Model Context Protocol (MCP) message codec, framer, and server router |
 | **Network, Cloud, Financial & Messaging** | [`crates/rattle-graphql`](https://github.com/PraxisGrove/rattle-graphql) | `//:graphql` | Sans-I/O GraphQL lexer, recursive-descent AST parser, fragment/depth validator, and JSON execution engine |
 | **Network, Cloud, Financial & Messaging** | [`crates/rattle-fix`](https://github.com/PraxisGrove/rattle-fix) | `//:fix` | Sans-I/O Financial Information eXchange (`FIX.4.2` / `FIX.4.4`) tag-value wire codec, framer, and session engine |
+| **Network, Cloud, Financial & Messaging** | [`crates/rattle-sbe`](https://github.com/PraxisGrove/rattle-sbe) | `//:sbe` | FIX Simple Binary Encoding (`SBE` 1.0/2.0) & `SOFH` (`0xEB50`) zero-copy low-latency financial market-data codec |
 | **Network, Cloud, Financial & Messaging** | [`crates/rattle-mqtt`](https://github.com/PraxisGrove/rattle-mqtt) | `//:mqtt` | Sans-I/O OASIS MQTT v3.1.1 & v5.0 binary packet codec, streaming framer, and `+`/`#` wildcard `TopicRouter` |
+| **Network, Cloud, Financial & Messaging** | [`crates/rattle-nats`](https://github.com/PraxisGrove/rattle-nats) | `//:nats` | Sans-I/O CNCF NATS & JetStream wire protocol (`PUB`/`HPUB`/`MSG`/`HMSG`/`NATS/1.0` headers) & wildcard router |
 | **Network, Cloud, Financial & Messaging** | [`crates/rattle-kafka`](https://github.com/PraxisGrove/rattle-kafka) | `//:kafka` | Sans-I/O Apache Kafka / Redpanda wire protocol (`ApiVersions`, `Metadata`, `Produce`, `Fetch`) and KIP-98 `RecordBatch v2` |
 | **Network, Cloud, Financial & Messaging** | [`crates/rattle-s3`](https://github.com/PraxisGrove/rattle-s3) | `//:s3` | AWS Signature Version 4 (`SigV4`) signer, presigned URLs, and Sans-I/O S3-compatible object storage client |
 | **Network, Cloud, Financial & Messaging** | [`crates/rattle-smtp`](https://github.com/PraxisGrove/rattle-smtp) | `//:smtp` | Sans-I/O RFC 5321 SMTP client state machine, RFC 5322 MIME email builder, and RFC 8463 Ed25519 DKIM signer |
 | **Database & Storage** | [`crates/rattle-postgres`](https://github.com/PraxisGrove/rattle-postgres) | `//:postgres` | Sans-I/O PostgreSQL v3 wire driver with `SCRAM-SHA-256` SASL and binary extended queries |
+| **Database & Storage** | [`crates/rattle-sqlite`](https://github.com/PraxisGrove/rattle-sqlite) | `//:sqlite` | Pure-Rattle SQLite 3 (`"SQLite format 3\0"`) multi-page Table B-Tree `.sqlite` database writer and reader |
 | **Database & Storage** | [`crates/rattle-redis`](https://github.com/PraxisGrove/rattle-redis) | `//:redis` | Sans-I/O RESP2 and RESP3 streaming wire codec and command builder |
 | **Database & Storage** | [`crates/rattle-sql`](https://github.com/PraxisGrove/rattle-sql) | `//:sql` | Injection-safe parameterized SQL builder (`Postgres` `$1` / `SQLite` `?1` / `MySQL` `?`) and migration planner |
 | **Database & Storage** | [`crates/rattle-wal`](https://github.com/PraxisGrove/rattle-wal) | `//:wal` | Crash-safe Castagnoli `CRC32C` append-only Write-Ahead Log with torn-tail recovery |
@@ -93,6 +102,7 @@ git submodule update --remote --merge
 | **Formats, Rules, Text & Time** | [`crates/rattle-avro`](https://github.com/PraxisGrove/rattle-avro) | `//:avro` | Apache Avro 1.11 schema compiler, zero-tag ZigZag binary codec, and `Obj\x01` `.avro` container reader/writer |
 | **Formats, Rules, Text & Time** | [`crates/rattle-parquet`](https://github.com/PraxisGrove/rattle-parquet) | `//:parquet` | Apache Parquet (`PAR1`) columnar writer/reader with Thrift Compact footer, dictionary encoding & row-group pruning |
 | **Formats, Rules, Text & Time** | [`crates/rattle-arrow`](https://github.com/PraxisGrove/rattle-arrow) | `//:arrow` | Apache Arrow 64B-aligned columnar arrays, validity bitmaps, `RecordBatch`, `ARROW1` IPC file codec & compute kernels |
+| **Formats, Rules, Text & Time** | [`crates/rattle-safetensors`](https://github.com/PraxisGrove/rattle-safetensors) | `//:safetensors` | HuggingFace `safetensors` zero-copy container writer & anti-polyglot validator plus `GGUF` v3 model inspector |
 | **Formats, Rules, Text & Time** | [`crates/rattle-xml`](https://github.com/PraxisGrove/rattle-xml) | `//:xml` | XXE-immune XML 1.0 parser, namespace-aware DOM helpers, and escape-safe XML writer |
 | **Formats, Rules, Text & Time** | [`crates/rattle-toml`](https://github.com/PraxisGrove/rattle-toml) | `//:toml` | TOML v1.0 tables, arrays of tables, inline tables, and `.env` configuration parser |
 | **Formats, Rules, Text & Time** | [`crates/rattle-yaml`](https://github.com/PraxisGrove/rattle-yaml) | `//:yaml` | YAML 1.2 Core Schema block/flow parser, literal/folded multiline scalars, and emitter |

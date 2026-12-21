@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: Apache-2.0
 
-"""Top-level aliases re-exporting all 91 crates in the Rattle Extended Standard Library (`rattle-stdx`)."""
+"""Top-level aliases re-exporting all 101 crates in the Rattle Extended Standard Library (`rattle-stdx`)."""
 
 package(default_visibility = ["//visibility:public"])
 
@@ -95,3 +95,13 @@ alias(name = "wasm", actual = "@rattle_wasm//:rattle_wasm")
 alias(name = "bson", actual = "@rattle_bson//:rattle_bson")
 alias(name = "otlp", actual = "@rattle_otlp//:rattle_otlp")
 alias(name = "kafka", actual = "@rattle_kafka//:rattle_kafka")
+alias(name = "secp256k1", actual = "@rattle_secp256k1//:rattle_secp256k1")
+alias(name = "paseto", actual = "@rattle_paseto//:rattle_paseto")
+alias(name = "snappy", actual = "@rattle_snappy//:rattle_snappy")
+alias(name = "nats", actual = "@rattle_nats//:rattle_nats")
+alias(name = "proxy", actual = "@rattle_proxy//:rattle_proxy")
+alias(name = "sqlite", actual = "@rattle_sqlite//:rattle_sqlite")
+alias(name = "sbe", actual = "@rattle_sbe//:rattle_sbe")
+alias(name = "safetensors", actual = "@rattle_safetensors//:rattle_safetensors")
+alias(name = "erasure", actual = "@rattle_erasure//:rattle_erasure")
+alias(name = "ntp", actual = "@rattle_ntp//:rattle_ntp")

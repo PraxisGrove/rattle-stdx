@@ -1,10 +1,10 @@
 # SPDX-License-Identifier: Apache-2.0
 
-"""rattle-stdx: Unified Bazel umbrella workspace aggregating all 91 PraxisGrove Rattle extended standard libraries via Git submodules."""
+"""rattle-stdx: Unified Bazel umbrella workspace aggregating all 101 PraxisGrove Rattle extended standard libraries via Git submodules."""
 
 module(
     name = "rattle_stdx",
-    version = "0.9.0",
+    version = "1.0.0",
 )
 
 bazel_dep(name = "rattle")
@@ -99,6 +99,16 @@ bazel_dep(name = "rattle_wasm", version = "0.1.0")
 bazel_dep(name = "rattle_bson", version = "0.1.0")
 bazel_dep(name = "rattle_otlp", version = "0.1.0")
 bazel_dep(name = "rattle_kafka", version = "0.1.0")
+bazel_dep(name = "rattle_secp256k1", version = "0.1.0")
+bazel_dep(name = "rattle_paseto", version = "0.1.0")
+bazel_dep(name = "rattle_snappy", version = "0.1.0")
+bazel_dep(name = "rattle_nats", version = "0.1.0")
+bazel_dep(name = "rattle_proxy", version = "0.1.0")
+bazel_dep(name = "rattle_sqlite", version = "0.1.0")
+bazel_dep(name = "rattle_sbe", version = "0.1.0")
+bazel_dep(name = "rattle_safetensors", version = "0.1.0")
+bazel_dep(name = "rattle_erasure", version = "0.1.0")
+bazel_dep(name = "rattle_ntp", version = "0.1.0")
 
 # Point `rattle` at your local anthropics/rattle toolchain checkout (`rattle/` directory).
 local_path_override(
@@ -197,3 +207,13 @@ local_path_override(module_name = "rattle_wasm", path = "crates/rattle-wasm")
 local_path_override(module_name = "rattle_bson", path = "crates/rattle-bson")
 local_path_override(module_name = "rattle_otlp", path = "crates/rattle-otlp")
 local_path_override(module_name = "rattle_kafka", path = "crates/rattle-kafka")
+local_path_override(module_name = "rattle_secp256k1", path = "crates/rattle-secp256k1")
+local_path_override(module_name = "rattle_paseto", path = "crates/rattle-paseto")
+local_path_override(module_name = "rattle_snappy", path = "crates/rattle-snappy")
+local_path_override(module_name = "rattle_nats", path = "crates/rattle-nats")
+local_path_override(module_name = "rattle_proxy", path = "crates/rattle-proxy")
+local_path_override(module_name = "rattle_sqlite", path = "crates/rattle-sqlite")
+local_path_override(module_name = "rattle_sbe", path = "crates/rattle-sbe")
+local_path_override(module_name = "rattle_safetensors", path = "crates/rattle-safetensors")
+local_path_override(module_name = "rattle_erasure", path = "crates/rattle-erasure")
+local_path_override(module_name = "rattle_ntp", path = "crates/rattle-ntp")

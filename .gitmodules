@@ -322,3 +322,33 @@
 [submodule "crates/rattle-kafka"]
 	path = crates/rattle-kafka
 	url = https://github.com/PraxisGrove/rattle-kafka.git
+[submodule "crates/rattle-secp256k1"]
+	path = crates/rattle-secp256k1
+	url = https://github.com/PraxisGrove/rattle-secp256k1.git
+[submodule "crates/rattle-paseto"]
+	path = crates/rattle-paseto
+	url = https://github.com/PraxisGrove/rattle-paseto.git
+[submodule "crates/rattle-snappy"]
+	path = crates/rattle-snappy
+	url = https://github.com/PraxisGrove/rattle-snappy.git
+[submodule "crates/rattle-nats"]
+	path = crates/rattle-nats
+	url = https://github.com/PraxisGrove/rattle-nats.git
+[submodule "crates/rattle-proxy"]
+	path = crates/rattle-proxy
+	url = https://github.com/PraxisGrove/rattle-proxy.git
+[submodule "crates/rattle-sqlite"]
+	path = crates/rattle-sqlite
+	url = https://github.com/PraxisGrove/rattle-sqlite.git
+[submodule "crates/rattle-sbe"]
+	path = crates/rattle-sbe
+	url = https://github.com/PraxisGrove/rattle-sbe.git
+[submodule "crates/rattle-safetensors"]
+	path = crates/rattle-safetensors
+	url = https://github.com/PraxisGrove/rattle-safetensors.git
+[submodule "crates/rattle-erasure"]
+	path = crates/rattle-erasure
+	url = https://github.com/PraxisGrove/rattle-erasure.git
+[submodule "crates/rattle-ntp"]
+	path = crates/rattle-ntp
+	url = https://github.com/PraxisGrove/rattle-ntp.git
