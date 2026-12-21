@@ -1,0 +1,56 @@
+[submodule "crates/rattle-io"]
+	path = crates/rattle-io
+	url = https://github.com/PraxisGrove/rattle-io.git
+	branch = main
+[submodule "crates/rattle-async"]
+	path = crates/rattle-async
+	url = https://github.com/PraxisGrove/rattle-async.git
+	branch = main
+[submodule "crates/rattle-bigint"]
+	path = crates/rattle-bigint
+	url = https://github.com/PraxisGrove/rattle-bigint.git
+	branch = main
+[submodule "crates/rattle-decimal"]
+	path = crates/rattle-decimal
+	url = https://github.com/PraxisGrove/rattle-decimal.git
+	branch = main
+[submodule "crates/rattle-crypto"]
+	path = crates/rattle-crypto
+	url = https://github.com/PraxisGrove/rattle-crypto.git
+	branch = main
+[submodule "crates/rattle-tls"]
+	path = crates/rattle-tls
+	url = https://github.com/PraxisGrove/rattle-tls.git
+	branch = main
+[submodule "crates/rattle-http"]
+	path = crates/rattle-http
+	url = https://github.com/PraxisGrove/rattle-http.git
+	branch = main
+[submodule "crates/rattle-websocket"]
+	path = crates/rattle-websocket
+	url = https://github.com/PraxisGrove/rattle-websocket.git
+	branch = main
+[submodule "crates/rattle-postgres"]
+	path = crates/rattle-postgres
+	url = https://github.com/PraxisGrove/rattle-postgres.git
+	branch = main
+[submodule "crates/rattle-json"]
+	path = crates/rattle-json
+	url = https://github.com/PraxisGrove/rattle-json.git
+	branch = main
+[submodule "crates/rattle-time"]
+	path = crates/rattle-time
+	url = https://github.com/PraxisGrove/rattle-time.git
+	branch = main
+[submodule "crates/rattle-url"]
+	path = crates/rattle-url
+	url = https://github.com/PraxisGrove/rattle-url.git
+	branch = main
+[submodule "crates/rattle-wal"]
+	path = crates/rattle-wal
+	url = https://github.com/PraxisGrove/rattle-wal.git
+	branch = main
+[submodule "crates/rattle-log"]
+	path = crates/rattle-log
+	url = https://github.com/PraxisGrove/rattle-log.git
+	branch = main

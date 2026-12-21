@@ -1,0 +1,20 @@
+# SPDX-License-Identifier: Apache-2.0
+
+"""Top-level aliases re-exporting every crate in the Rattle Extended Standard Library (`rattle-stdx`)."""
+
+package(default_visibility = ["//visibility:public"])
+
+alias(name = "io", actual = "@rattle_io//:rattle_io")
+alias(name = "async", actual = "@rattle_async//:rattle_async")
+alias(name = "bigint", actual = "@rattle_bigint//:rattle_bigint")
+alias(name = "decimal", actual = "@rattle_decimal//:rattle_decimal")
+alias(name = "crypto", actual = "@rattle_crypto//:rattle_crypto")
+alias(name = "tls", actual = "@rattle_tls//:rattle_tls")
+alias(name = "http", actual = "@rattle_http//:rattle_http")
+alias(name = "websocket", actual = "@rattle_websocket//:rattle_websocket")
+alias(name = "postgres", actual = "@rattle_postgres//:rattle_postgres")
+alias(name = "json", actual = "@rattle_json//:rattle_json")
+alias(name = "time", actual = "@rattle_time//:rattle_time")
+alias(name = "url", actual = "@rattle_url//:rattle_url")
+alias(name = "wal", actual = "@rattle_wal//:rattle_wal")
+alias(name = "log", actual = "@rattle_log//:rattle_log")
