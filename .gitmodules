@@ -352,3 +352,33 @@
 [submodule "crates/rattle-ntp"]
 	path = crates/rattle-ntp
 	url = https://github.com/PraxisGrove/rattle-ntp.git
+[submodule "crates/rattle-mlkem"]
+	path = crates/rattle-mlkem
+	url = https://github.com/PraxisGrove/rattle-mlkem.git
+[submodule "crates/rattle-aes256"]
+	path = crates/rattle-aes256
+	url = https://github.com/PraxisGrove/rattle-aes256.git
+[submodule "crates/rattle-mysql"]
+	path = crates/rattle-mysql
+	url = https://github.com/PraxisGrove/rattle-mysql.git
+[submodule "crates/rattle-amqp"]
+	path = crates/rattle-amqp
+	url = https://github.com/PraxisGrove/rattle-amqp.git
+[submodule "crates/rattle-stun"]
+	path = crates/rattle-stun
+	url = https://github.com/PraxisGrove/rattle-stun.git
+[submodule "crates/rattle-capnp"]
+	path = crates/rattle-capnp
+	url = https://github.com/PraxisGrove/rattle-capnp.git
+[submodule "crates/rattle-aho"]
+	path = crates/rattle-aho
+	url = https://github.com/PraxisGrove/rattle-aho.git
+[submodule "crates/rattle-markdown"]
+	path = crates/rattle-markdown
+	url = https://github.com/PraxisGrove/rattle-markdown.git
+[submodule "crates/rattle-syslog"]
+	path = crates/rattle-syslog
+	url = https://github.com/PraxisGrove/rattle-syslog.git
+[submodule "crates/rattle-hdrhist"]
+	path = crates/rattle-hdrhist
+	url = https://github.com/PraxisGrove/rattle-hdrhist.git
