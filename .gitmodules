@@ -82,3 +82,43 @@
 	path = crates/rattle-kv
 	url = https://github.com/PraxisGrove/rattle-kv.git
 	branch = main
+[submodule "crates/rattle-uuid"]
+	path = crates/rattle-uuid
+	url = https://github.com/PraxisGrove/rattle-uuid.git
+	branch = main
+[submodule "crates/rattle-hash"]
+	path = crates/rattle-hash
+	url = https://github.com/PraxisGrove/rattle-hash.git
+	branch = main
+[submodule "crates/rattle-compress"]
+	path = crates/rattle-compress
+	url = https://github.com/PraxisGrove/rattle-compress.git
+	branch = main
+[submodule "crates/rattle-http2"]
+	path = crates/rattle-http2
+	url = https://github.com/PraxisGrove/rattle-http2.git
+	branch = main
+[submodule "crates/rattle-sync"]
+	path = crates/rattle-sync
+	url = https://github.com/PraxisGrove/rattle-sync.git
+	branch = main
+[submodule "crates/rattle-trace"]
+	path = crates/rattle-trace
+	url = https://github.com/PraxisGrove/rattle-trace.git
+	branch = main
+[submodule "crates/rattle-csv"]
+	path = crates/rattle-csv
+	url = https://github.com/PraxisGrove/rattle-csv.git
+	branch = main
+[submodule "crates/rattle-cbor"]
+	path = crates/rattle-cbor
+	url = https://github.com/PraxisGrove/rattle-cbor.git
+	branch = main
+[submodule "crates/rattle-yaml"]
+	path = crates/rattle-yaml
+	url = https://github.com/PraxisGrove/rattle-yaml.git
+	branch = main
+[submodule "crates/rattle-sql"]
+	path = crates/rattle-sql
+	url = https://github.com/PraxisGrove/rattle-sql.git
+	branch = main
