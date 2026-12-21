@@ -292,3 +292,33 @@
 [submodule "crates/rattle-acme"]
 	path = crates/rattle-acme
 	url = https://github.com/PraxisGrove/rattle-acme.git
+[submodule "crates/rattle-arrow"]
+	path = crates/rattle-arrow
+	url = https://github.com/PraxisGrove/rattle-arrow.git
+[submodule "crates/rattle-geo"]
+	path = crates/rattle-geo
+	url = https://github.com/PraxisGrove/rattle-geo.git
+[submodule "crates/rattle-zstd"]
+	path = crates/rattle-zstd
+	url = https://github.com/PraxisGrove/rattle-zstd.git
+[submodule "crates/rattle-ssh"]
+	path = crates/rattle-ssh
+	url = https://github.com/PraxisGrove/rattle-ssh.git
+[submodule "crates/rattle-http3"]
+	path = crates/rattle-http3
+	url = https://github.com/PraxisGrove/rattle-http3.git
+[submodule "crates/rattle-noise"]
+	path = crates/rattle-noise
+	url = https://github.com/PraxisGrove/rattle-noise.git
+[submodule "crates/rattle-wasm"]
+	path = crates/rattle-wasm
+	url = https://github.com/PraxisGrove/rattle-wasm.git
+[submodule "crates/rattle-bson"]
+	path = crates/rattle-bson
+	url = https://github.com/PraxisGrove/rattle-bson.git
+[submodule "crates/rattle-otlp"]
+	path = crates/rattle-otlp
+	url = https://github.com/PraxisGrove/rattle-otlp.git
+[submodule "crates/rattle-kafka"]
+	path = crates/rattle-kafka
+	url = https://github.com/PraxisGrove/rattle-kafka.git

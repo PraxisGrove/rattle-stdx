@@ -1,10 +1,10 @@
 # SPDX-License-Identifier: Apache-2.0
 
-"""rattle-stdx: Unified Bazel umbrella workspace aggregating all 81 PraxisGrove Rattle extended standard libraries via Git submodules."""
+"""rattle-stdx: Unified Bazel umbrella workspace aggregating all 91 PraxisGrove Rattle extended standard libraries via Git submodules."""
 
 module(
     name = "rattle_stdx",
-    version = "0.8.0",
+    version = "0.9.0",
 )
 
 bazel_dep(name = "rattle")
@@ -89,6 +89,16 @@ bazel_dep(name = "rattle_parquet", version = "0.1.0")
 bazel_dep(name = "rattle_quic", version = "0.1.0")
 bazel_dep(name = "rattle_grpc", version = "0.1.0")
 bazel_dep(name = "rattle_acme", version = "0.1.0")
+bazel_dep(name = "rattle_arrow", version = "0.1.0")
+bazel_dep(name = "rattle_geo", version = "0.1.0")
+bazel_dep(name = "rattle_zstd", version = "0.1.0")
+bazel_dep(name = "rattle_ssh", version = "0.1.0")
+bazel_dep(name = "rattle_http3", version = "0.1.0")
+bazel_dep(name = "rattle_noise", version = "0.1.0")
+bazel_dep(name = "rattle_wasm", version = "0.1.0")
+bazel_dep(name = "rattle_bson", version = "0.1.0")
+bazel_dep(name = "rattle_otlp", version = "0.1.0")
+bazel_dep(name = "rattle_kafka", version = "0.1.0")
 
 # Point `rattle` at your local anthropics/rattle toolchain checkout (`rattle/` directory).
 local_path_override(
@@ -177,3 +187,13 @@ local_path_override(module_name = "rattle_parquet", path = "crates/rattle-parque
 local_path_override(module_name = "rattle_quic", path = "crates/rattle-quic")
 local_path_override(module_name = "rattle_grpc", path = "crates/rattle-grpc")
 local_path_override(module_name = "rattle_acme", path = "crates/rattle-acme")
+local_path_override(module_name = "rattle_arrow", path = "crates/rattle-arrow")
+local_path_override(module_name = "rattle_geo", path = "crates/rattle-geo")
+local_path_override(module_name = "rattle_zstd", path = "crates/rattle-zstd")
+local_path_override(module_name = "rattle_ssh", path = "crates/rattle-ssh")
+local_path_override(module_name = "rattle_http3", path = "crates/rattle-http3")
+local_path_override(module_name = "rattle_noise", path = "crates/rattle-noise")
+local_path_override(module_name = "rattle_wasm", path = "crates/rattle-wasm")
+local_path_override(module_name = "rattle_bson", path = "crates/rattle-bson")
+local_path_override(module_name = "rattle_otlp", path = "crates/rattle-otlp")
+local_path_override(module_name = "rattle_kafka", path = "crates/rattle-kafka")
