@@ -1,0 +1,44 @@
+name: CI & Formal Verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-stdx:
+    name: Verify All 111 Rattle Standard Libraries & AnTT Proofs
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout rattle-stdx with all 111 submodules
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Run Rattle Umbrella CI, Bazel 9.3.1 Graph & AnTT Formal Verification
+        uses: PraxisGrove/rattle-ci/verify@main
+        with:
+          mode: stdx
+          no_cache_antt: "true"
+          run_bazel_graph: "true"
+
+      - name: Verify All 111 Submodule AnTT Formal Proof Suites (Fast + Aeneas-Proved Kernels)
+        run: |
+          set -euo pipefail
+          DEST="/tmp/rattle-antt-toolchain"
+          COUNT=0
+          for sub in crates/rattle-*; do
+            ln -sfn "$DEST/antt-std" "$sub/.antt-std"
+            WORK_CACHE="$(mktemp -d)"
+            cp -a "$DEST/std-cache/." "$WORK_CACHE/"
+            ANTT_CACHE_DIR="$WORK_CACHE" TERM=dumb "$DEST/bin/antt" check "$sub/formal"
+            "$DEST/bin/antt-core" --kernel both "$WORK_CACHE" >/dev/null
+            rm -rf "$WORK_CACHE" "$sub/.antt-std"
+            COUNT=$((COUNT + 1))
+          done
+          echo "Verified AnTT + Aeneas-proved kernel proofs across $COUNT submodules!"
+          test "$COUNT" = "111"
