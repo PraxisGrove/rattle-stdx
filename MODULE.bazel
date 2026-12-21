@@ -1,10 +1,10 @@
 # SPDX-License-Identifier: Apache-2.0
 
-"""rattle-stdx: Unified Bazel umbrella workspace aggregating all 71 PraxisGrove Rattle extended standard libraries via Git submodules."""
+"""rattle-stdx: Unified Bazel umbrella workspace aggregating all 81 PraxisGrove Rattle extended standard libraries via Git submodules."""
 
 module(
     name = "rattle_stdx",
-    version = "0.7.0",
+    version = "0.8.0",
 )
 
 bazel_dep(name = "rattle")
@@ -79,6 +79,16 @@ bazel_dep(name = "rattle_cron", version = "0.1.0")
 bazel_dep(name = "rattle_url", version = "0.1.0")
 bazel_dep(name = "rattle_log", version = "0.1.0")
 bazel_dep(name = "rattle_trace", version = "0.1.0")
+bazel_dep(name = "rattle_dns", version = "0.1.0")
+bazel_dep(name = "rattle_totp", version = "0.1.0")
+bazel_dep(name = "rattle_oauth2", version = "0.1.0")
+bazel_dep(name = "rattle_webauthn", version = "0.1.0")
+bazel_dep(name = "rattle_hpke", version = "0.1.0")
+bazel_dep(name = "rattle_openapi", version = "0.1.0")
+bazel_dep(name = "rattle_parquet", version = "0.1.0")
+bazel_dep(name = "rattle_quic", version = "0.1.0")
+bazel_dep(name = "rattle_grpc", version = "0.1.0")
+bazel_dep(name = "rattle_acme", version = "0.1.0")
 
 # Point `rattle` at your local anthropics/rattle toolchain checkout (`rattle/` directory).
 local_path_override(
@@ -157,3 +167,13 @@ local_path_override(module_name = "rattle_cron", path = "crates/rattle-cron")
 local_path_override(module_name = "rattle_url", path = "crates/rattle-url")
 local_path_override(module_name = "rattle_log", path = "crates/rattle-log")
 local_path_override(module_name = "rattle_trace", path = "crates/rattle-trace")
+local_path_override(module_name = "rattle_dns", path = "crates/rattle-dns")
+local_path_override(module_name = "rattle_totp", path = "crates/rattle-totp")
+local_path_override(module_name = "rattle_oauth2", path = "crates/rattle-oauth2")
+local_path_override(module_name = "rattle_webauthn", path = "crates/rattle-webauthn")
+local_path_override(module_name = "rattle_hpke", path = "crates/rattle-hpke")
+local_path_override(module_name = "rattle_openapi", path = "crates/rattle-openapi")
+local_path_override(module_name = "rattle_parquet", path = "crates/rattle-parquet")
+local_path_override(module_name = "rattle_quic", path = "crates/rattle-quic")
+local_path_override(module_name = "rattle_grpc", path = "crates/rattle-grpc")
+local_path_override(module_name = "rattle_acme", path = "crates/rattle-acme")

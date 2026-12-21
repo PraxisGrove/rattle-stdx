@@ -262,3 +262,33 @@
 [submodule "crates/rattle-avro"]
 	path = crates/rattle-avro
 	url = https://github.com/PraxisGrove/rattle-avro.git
+[submodule "crates/rattle-dns"]
+	path = crates/rattle-dns
+	url = https://github.com/PraxisGrove/rattle-dns.git
+[submodule "crates/rattle-totp"]
+	path = crates/rattle-totp
+	url = https://github.com/PraxisGrove/rattle-totp.git
+[submodule "crates/rattle-oauth2"]
+	path = crates/rattle-oauth2
+	url = https://github.com/PraxisGrove/rattle-oauth2.git
+[submodule "crates/rattle-webauthn"]
+	path = crates/rattle-webauthn
+	url = https://github.com/PraxisGrove/rattle-webauthn.git
+[submodule "crates/rattle-hpke"]
+	path = crates/rattle-hpke
+	url = https://github.com/PraxisGrove/rattle-hpke.git
+[submodule "crates/rattle-openapi"]
+	path = crates/rattle-openapi
+	url = https://github.com/PraxisGrove/rattle-openapi.git
+[submodule "crates/rattle-parquet"]
+	path = crates/rattle-parquet
+	url = https://github.com/PraxisGrove/rattle-parquet.git
+[submodule "crates/rattle-quic"]
+	path = crates/rattle-quic
+	url = https://github.com/PraxisGrove/rattle-quic.git
+[submodule "crates/rattle-grpc"]
+	path = crates/rattle-grpc
+	url = https://github.com/PraxisGrove/rattle-grpc.git
+[submodule "crates/rattle-acme"]
+	path = crates/rattle-acme
+	url = https://github.com/PraxisGrove/rattle-acme.git

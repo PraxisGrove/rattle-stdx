@@ -2,7 +2,7 @@
 
 **The Extended Standard Library for the [Rattle](https://github.com/anthropics/rattle) Programming Language (`x86_64-linux`).**
 
-`rattle-stdx` aggregates all **71** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
+`rattle-stdx` aggregates all **81** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
 
 ## Quick Clone
 
@@ -16,7 +16,7 @@ To pull the latest `main` across every submodule:
 git submodule update --remote --merge
 ```
 
-## Included Submodules (`crates/*` — 71 Packages)
+## Included Submodules (`crates/*` — 81 Packages)
 
 | Layer | Submodule | Bazel Alias | Description |
 |---|---|---|---|
@@ -46,10 +46,19 @@ git submodule update --remote --merge
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-auth`](https://github.com/PraxisGrove/rattle-auth) | `//:auth` | RFC 7519 JWT/JWS (`HS256`/`EdDSA`/`ES256`), RFC 6238 TOTP/HOTP, Base64URL/Base32, and GCRA rate limiting |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-jwk`](https://github.com/PraxisGrove/rattle-jwk) | `//:jwk` | RFC 7517 JWK/JWKS, RFC 7638 JWK Thumbprints, `kid`-routed JWT verification, and RFC 7516 JWE (`ECDH-ES`/`dir`) |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-cose`](https://github.com/PraxisGrove/rattle-cose) | `//:cose` | RFC 9052/9053 CBOR Object Signing and Encryption (`COSE_Sign1`/`Encrypt0`/`Mac0`/`Key`) and RFC 8392 `CWT` |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-hpke`](https://github.com/PraxisGrove/rattle-hpke) | `//:hpke` | IETF RFC 9180 Hybrid Public Key Encryption (`DHKEM(X25519, HKDF-SHA256)`, `AES-128-GCM` & `ChaCha20Poly1305`) |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-totp`](https://github.com/PraxisGrove/rattle-totp) | `//:totp` | RFC 4226 HOTP, RFC 6238 TOTP (`SHA-1`/`SHA-256`/`SHA-512`), Base32, `otpauth://` URI, and anti-replay guard |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-oauth2`](https://github.com/PraxisGrove/rattle-oauth2) | `//:oauth2` | RFC 6749 OAuth 2.0, RFC 7636 PKCE (`S256`), OIDC Discovery & `id_token`, Introspection, and RFC 9449 `DPoP` |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-webauthn`](https://github.com/PraxisGrove/rattle-webauthn) | `//:webauthn` | W3C WebAuthn / FIDO2 CTAP2 `AuthenticatorData`, `clientDataJSON`, and COSE `EdDSA`/`ES256` passkey verifier |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-acme`](https://github.com/PraxisGrove/rattle-acme) | `//:acme` | IETF RFC 8555 ACME Flattened JWS protocol, RFC 2986 PKCS#10 SAN CSR, and `http-01`/`dns-01`/`tls-alpn-01` |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-compress`](https://github.com/PraxisGrove/rattle-compress) | `//:compress` | RFC 1951 DEFLATE (Stored/Fixed/Dynamic Huffman), RFC 1950 Zlib, RFC 1952 Gzip, and LZ4 Block compression |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-tar`](https://github.com/PraxisGrove/rattle-tar) | `//:tar` | POSIX.1-1988 / UStar 512-byte `.tar` archive builder & reader with checksums and Zip-Slip path sanitization |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-zip`](https://github.com/PraxisGrove/rattle-zip) | `//:zip` | ISO/IEC 21320-1 / PKWARE `.zip` archive builder & reader (`Stored`/`DEFLATE`) with Zip-Slip & Zip-Bomb guards |
 | **Network, Cloud, Financial & Messaging** | [`crates/rattle-ip`](https://github.com/PraxisGrove/rattle-ip) | `//:ip` | IPv4/IPv6 addresses, RFC 5952 formatting, CIDR `IpNet`, RFC 6890 SSRF classification, and LPM `IpTrie` |
+| **Network, Cloud, Financial & Messaging** | [`crates/rattle-dns`](https://github.com/PraxisGrove/rattle-dns) | `//:dns` | Sans-I/O RFC 1035 DNS wire codec, EDNS(0), RFC 8484 DoH, TCP framer, and SSRF-aware TTL/NXDOMAIN cache |
+| **Network, Cloud, Financial & Messaging** | [`crates/rattle-quic`](https://github.com/PraxisGrove/rattle-quic) | `//:quic` | Sans-I/O RFC 9000 QUIC packet/frame codec, RFC 9001 QUIC-TLS Initial/1-RTT protection, and stream reassembly |
+| **Network, Cloud, Financial & Messaging** | [`crates/rattle-grpc`](https://github.com/PraxisGrove/rattle-grpc) | `//:grpc` | Sans-I/O gRPC over HTTP/2 and gRPC-Web 5-byte framer, `gzip` compression, status/timeout codecs & router |
+| **Network, Cloud, Financial & Messaging** | [`crates/rattle-openapi`](https://github.com/PraxisGrove/rattle-openapi) | `//:openapi` | OpenAPI v3.1.0 specification builder, structural linter, and JSON Schema 2020-12 runtime contract router |
 | **Network, Cloud, Financial & Messaging** | [`crates/rattle-http`](https://github.com/PraxisGrove/rattle-http) | `//:http` | Sans-I/O RFC 9112 HTTP/1.1 client/server, `Transfer-Encoding: chunked`, and W3C SSE streaming |
 | **Network, Cloud, Financial & Messaging** | [`crates/rattle-http2`](https://github.com/PraxisGrove/rattle-http2) | `//:http2` | Sans-I/O RFC 9113 HTTP/2 binary framing, stream/connection flow control, and RFC 7541 HPACK Huffman codec |
 | **Network, Cloud, Financial & Messaging** | [`crates/rattle-multipart`](https://github.com/PraxisGrove/rattle-multipart) | `//:multipart` | Sans-I/O RFC 7578 `multipart/form-data` parser, injection-safe writer, and magic-byte MIME sniffer |
@@ -74,6 +83,7 @@ git submodule update --remote --merge
 | **Formats, Rules, Text & Time** | [`crates/rattle-cbor`](https://github.com/PraxisGrove/rattle-cbor) | `//:cbor` | RFC 8949 CBOR binary decoder/encoder and §4.2 Core Deterministic Encoding (CDE) |
 | **Formats, Rules, Text & Time** | [`crates/rattle-msgpack`](https://github.com/PraxisGrove/rattle-msgpack) | `//:msgpack` | MessagePack binary serialization codec, `ext -1` UTC nanosecond timestamps, and `rattle-json` bridge |
 | **Formats, Rules, Text & Time** | [`crates/rattle-avro`](https://github.com/PraxisGrove/rattle-avro) | `//:avro` | Apache Avro 1.11 schema compiler, zero-tag ZigZag binary codec, and `Obj\x01` `.avro` container reader/writer |
+| **Formats, Rules, Text & Time** | [`crates/rattle-parquet`](https://github.com/PraxisGrove/rattle-parquet) | `//:parquet` | Apache Parquet (`PAR1`) columnar writer/reader with Thrift Compact footer, dictionary encoding & row-group pruning |
 | **Formats, Rules, Text & Time** | [`crates/rattle-xml`](https://github.com/PraxisGrove/rattle-xml) | `//:xml` | XXE-immune XML 1.0 parser, namespace-aware DOM helpers, and escape-safe XML writer |
 | **Formats, Rules, Text & Time** | [`crates/rattle-toml`](https://github.com/PraxisGrove/rattle-toml) | `//:toml` | TOML v1.0 tables, arrays of tables, inline tables, and `.env` configuration parser |
 | **Formats, Rules, Text & Time** | [`crates/rattle-yaml`](https://github.com/PraxisGrove/rattle-yaml) | `//:yaml` | YAML 1.2 Core Schema block/flow parser, literal/folded multiline scalars, and emitter |
