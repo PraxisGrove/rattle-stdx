@@ -54,3 +54,31 @@
 	path = crates/rattle-log
 	url = https://github.com/PraxisGrove/rattle-log.git
 	branch = main
+[submodule "crates/rattle-cli"]
+	path = crates/rattle-cli
+	url = https://github.com/PraxisGrove/rattle-cli.git
+	branch = main
+[submodule "crates/rattle-toml"]
+	path = crates/rattle-toml
+	url = https://github.com/PraxisGrove/rattle-toml.git
+	branch = main
+[submodule "crates/rattle-auth"]
+	path = crates/rattle-auth
+	url = https://github.com/PraxisGrove/rattle-auth.git
+	branch = main
+[submodule "crates/rattle-redis"]
+	path = crates/rattle-redis
+	url = https://github.com/PraxisGrove/rattle-redis.git
+	branch = main
+[submodule "crates/rattle-protobuf"]
+	path = crates/rattle-protobuf
+	url = https://github.com/PraxisGrove/rattle-protobuf.git
+	branch = main
+[submodule "crates/rattle-regex"]
+	path = crates/rattle-regex
+	url = https://github.com/PraxisGrove/rattle-regex.git
+	branch = main
+[submodule "crates/rattle-kv"]
+	path = crates/rattle-kv
+	url = https://github.com/PraxisGrove/rattle-kv.git
+	branch = main

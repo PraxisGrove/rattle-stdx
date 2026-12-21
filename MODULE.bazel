@@ -1,10 +1,10 @@
 # SPDX-License-Identifier: Apache-2.0
 
-"""rattle-stdx: Unified Bazel umbrella workspace aggregating all PraxisGrove Rattle extended standard libraries via Git submodules."""
+"""rattle-stdx: Unified Bazel umbrella workspace aggregating all 21 PraxisGrove Rattle extended standard libraries via Git submodules."""
 
 module(
     name = "rattle_stdx",
-    version = "0.1.0",
+    version = "0.2.0",
 )
 
 bazel_dep(name = "rattle")
@@ -17,10 +17,17 @@ bazel_dep(name = "rattle_tls", version = "0.2.0")
 bazel_dep(name = "rattle_http", version = "0.1.0")
 bazel_dep(name = "rattle_websocket", version = "0.1.1")
 bazel_dep(name = "rattle_postgres", version = "0.1.1")
+bazel_dep(name = "rattle_redis", version = "0.1.0")
+bazel_dep(name = "rattle_protobuf", version = "0.1.0")
 bazel_dep(name = "rattle_json", version = "0.1.0")
+bazel_dep(name = "rattle_toml", version = "0.1.0")
+bazel_dep(name = "rattle_cli", version = "0.1.0")
+bazel_dep(name = "rattle_regex", version = "0.1.0")
+bazel_dep(name = "rattle_auth", version = "0.1.0")
 bazel_dep(name = "rattle_time", version = "0.1.0")
 bazel_dep(name = "rattle_url", version = "0.1.0")
 bazel_dep(name = "rattle_wal", version = "0.1.0")
+bazel_dep(name = "rattle_kv", version = "0.1.0")
 bazel_dep(name = "rattle_log", version = "0.1.0")
 
 # Point `rattle` at your local anthropics/rattle toolchain checkout (`rattle/` directory).
@@ -38,8 +45,15 @@ local_path_override(module_name = "rattle_tls", path = "crates/rattle-tls")
 local_path_override(module_name = "rattle_http", path = "crates/rattle-http")
 local_path_override(module_name = "rattle_websocket", path = "crates/rattle-websocket")
 local_path_override(module_name = "rattle_postgres", path = "crates/rattle-postgres")
+local_path_override(module_name = "rattle_redis", path = "crates/rattle-redis")
+local_path_override(module_name = "rattle_protobuf", path = "crates/rattle-protobuf")
 local_path_override(module_name = "rattle_json", path = "crates/rattle-json")
+local_path_override(module_name = "rattle_toml", path = "crates/rattle-toml")
+local_path_override(module_name = "rattle_cli", path = "crates/rattle-cli")
+local_path_override(module_name = "rattle_regex", path = "crates/rattle-regex")
+local_path_override(module_name = "rattle_auth", path = "crates/rattle-auth")
 local_path_override(module_name = "rattle_time", path = "crates/rattle-time")
 local_path_override(module_name = "rattle_url", path = "crates/rattle-url")
 local_path_override(module_name = "rattle_wal", path = "crates/rattle-wal")
+local_path_override(module_name = "rattle_kv", path = "crates/rattle-kv")
 local_path_override(module_name = "rattle_log", path = "crates/rattle-log")

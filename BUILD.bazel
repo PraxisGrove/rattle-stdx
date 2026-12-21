@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: Apache-2.0
 
-"""Top-level aliases re-exporting every crate in the Rattle Extended Standard Library (`rattle-stdx`)."""
+"""Top-level aliases re-exporting all 21 crates in the Rattle Extended Standard Library (`rattle-stdx`)."""
 
 package(default_visibility = ["//visibility:public"])
 
@@ -13,8 +13,15 @@ alias(name = "tls", actual = "@rattle_tls//:rattle_tls")
 alias(name = "http", actual = "@rattle_http//:rattle_http")
 alias(name = "websocket", actual = "@rattle_websocket//:rattle_websocket")
 alias(name = "postgres", actual = "@rattle_postgres//:rattle_postgres")
+alias(name = "redis", actual = "@rattle_redis//:rattle_redis")
+alias(name = "protobuf", actual = "@rattle_protobuf//:rattle_protobuf")
 alias(name = "json", actual = "@rattle_json//:rattle_json")
+alias(name = "toml", actual = "@rattle_toml//:rattle_toml")
+alias(name = "cli", actual = "@rattle_cli//:rattle_cli")
+alias(name = "regex", actual = "@rattle_regex//:rattle_regex")
+alias(name = "auth", actual = "@rattle_auth//:rattle_auth")
 alias(name = "time", actual = "@rattle_time//:rattle_time")
 alias(name = "url", actual = "@rattle_url//:rattle_url")
 alias(name = "wal", actual = "@rattle_wal//:rattle_wal")
+alias(name = "kv", actual = "@rattle_kv//:rattle_kv")
 alias(name = "log", actual = "@rattle_log//:rattle_log")
