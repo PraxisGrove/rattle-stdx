@@ -202,3 +202,33 @@
 	path = crates/rattle-raft
 	url = https://github.com/PraxisGrove/rattle-raft.git
 	branch = main
+[submodule "crates/rattle-blake3"]
+	path = crates/rattle-blake3
+	url = https://github.com/PraxisGrove/rattle-blake3.git
+[submodule "crates/rattle-argon2"]
+	path = crates/rattle-argon2
+	url = https://github.com/PraxisGrove/rattle-argon2.git
+[submodule "crates/rattle-zip"]
+	path = crates/rattle-zip
+	url = https://github.com/PraxisGrove/rattle-zip.git
+[submodule "crates/rattle-msgpack"]
+	path = crates/rattle-msgpack
+	url = https://github.com/PraxisGrove/rattle-msgpack.git
+[submodule "crates/rattle-fix"]
+	path = crates/rattle-fix
+	url = https://github.com/PraxisGrove/rattle-fix.git
+[submodule "crates/rattle-graphql"]
+	path = crates/rattle-graphql
+	url = https://github.com/PraxisGrove/rattle-graphql.git
+[submodule "crates/rattle-jwk"]
+	path = crates/rattle-jwk
+	url = https://github.com/PraxisGrove/rattle-jwk.git
+[submodule "crates/rattle-vector"]
+	path = crates/rattle-vector
+	url = https://github.com/PraxisGrove/rattle-vector.git
+[submodule "crates/rattle-crdt"]
+	path = crates/rattle-crdt
+	url = https://github.com/PraxisGrove/rattle-crdt.git
+[submodule "crates/rattle-tsdb"]
+	path = crates/rattle-tsdb
+	url = https://github.com/PraxisGrove/rattle-tsdb.git
