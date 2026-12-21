@@ -162,3 +162,43 @@
 	path = crates/rattle-tar
 	url = https://github.com/PraxisGrove/rattle-tar.git
 	branch = main
+[submodule "crates/rattle-cache"]
+	path = crates/rattle-cache
+	url = https://github.com/PraxisGrove/rattle-cache.git
+	branch = main
+[submodule "crates/rattle-merkle"]
+	path = crates/rattle-merkle
+	url = https://github.com/PraxisGrove/rattle-merkle.git
+	branch = main
+[submodule "crates/rattle-jsonschema"]
+	path = crates/rattle-jsonschema
+	url = https://github.com/PraxisGrove/rattle-jsonschema.git
+	branch = main
+[submodule "crates/rattle-mcp"]
+	path = crates/rattle-mcp
+	url = https://github.com/PraxisGrove/rattle-mcp.git
+	branch = main
+[submodule "crates/rattle-xml"]
+	path = crates/rattle-xml
+	url = https://github.com/PraxisGrove/rattle-xml.git
+	branch = main
+[submodule "crates/rattle-s3"]
+	path = crates/rattle-s3
+	url = https://github.com/PraxisGrove/rattle-s3.git
+	branch = main
+[submodule "crates/rattle-smtp"]
+	path = crates/rattle-smtp
+	url = https://github.com/PraxisGrove/rattle-smtp.git
+	branch = main
+[submodule "crates/rattle-unicode"]
+	path = crates/rattle-unicode
+	url = https://github.com/PraxisGrove/rattle-unicode.git
+	branch = main
+[submodule "crates/rattle-ini"]
+	path = crates/rattle-ini
+	url = https://github.com/PraxisGrove/rattle-ini.git
+	branch = main
+[submodule "crates/rattle-raft"]
+	path = crates/rattle-raft
+	url = https://github.com/PraxisGrove/rattle-raft.git
+	branch = main
