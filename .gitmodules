@@ -122,3 +122,43 @@
 	path = crates/rattle-sql
 	url = https://github.com/PraxisGrove/rattle-sql.git
 	branch = main
+[submodule "crates/rattle-ip"]
+	path = crates/rattle-ip
+	url = https://github.com/PraxisGrove/rattle-ip.git
+	branch = main
+[submodule "crates/rattle-x509"]
+	path = crates/rattle-x509
+	url = https://github.com/PraxisGrove/rattle-x509.git
+	branch = main
+[submodule "crates/rattle-tokenizer"]
+	path = crates/rattle-tokenizer
+	url = https://github.com/PraxisGrove/rattle-tokenizer.git
+	branch = main
+[submodule "crates/rattle-stats"]
+	path = crates/rattle-stats
+	url = https://github.com/PraxisGrove/rattle-stats.git
+	branch = main
+[submodule "crates/rattle-cron"]
+	path = crates/rattle-cron
+	url = https://github.com/PraxisGrove/rattle-cron.git
+	branch = main
+[submodule "crates/rattle-semver"]
+	path = crates/rattle-semver
+	url = https://github.com/PraxisGrove/rattle-semver.git
+	branch = main
+[submodule "crates/rattle-diff"]
+	path = crates/rattle-diff
+	url = https://github.com/PraxisGrove/rattle-diff.git
+	branch = main
+[submodule "crates/rattle-template"]
+	path = crates/rattle-template
+	url = https://github.com/PraxisGrove/rattle-template.git
+	branch = main
+[submodule "crates/rattle-multipart"]
+	path = crates/rattle-multipart
+	url = https://github.com/PraxisGrove/rattle-multipart.git
+	branch = main
+[submodule "crates/rattle-tar"]
+	path = crates/rattle-tar
+	url = https://github.com/PraxisGrove/rattle-tar.git
+	branch = main
