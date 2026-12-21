@@ -232,3 +232,33 @@
 [submodule "crates/rattle-tsdb"]
 	path = crates/rattle-tsdb
 	url = https://github.com/PraxisGrove/rattle-tsdb.git
+[submodule "crates/rattle-sha3"]
+	path = crates/rattle-sha3
+	url = https://github.com/PraxisGrove/rattle-sha3.git
+[submodule "crates/rattle-shamir"]
+	path = crates/rattle-shamir
+	url = https://github.com/PraxisGrove/rattle-shamir.git
+[submodule "crates/rattle-roaring"]
+	path = crates/rattle-roaring
+	url = https://github.com/PraxisGrove/rattle-roaring.git
+[submodule "crates/rattle-search"]
+	path = crates/rattle-search
+	url = https://github.com/PraxisGrove/rattle-search.git
+[submodule "crates/rattle-jsonpath"]
+	path = crates/rattle-jsonpath
+	url = https://github.com/PraxisGrove/rattle-jsonpath.git
+[submodule "crates/rattle-mqtt"]
+	path = crates/rattle-mqtt
+	url = https://github.com/PraxisGrove/rattle-mqtt.git
+[submodule "crates/rattle-cose"]
+	path = crates/rattle-cose
+	url = https://github.com/PraxisGrove/rattle-cose.git
+[submodule "crates/rattle-expr"]
+	path = crates/rattle-expr
+	url = https://github.com/PraxisGrove/rattle-expr.git
+[submodule "crates/rattle-sketch"]
+	path = crates/rattle-sketch
+	url = https://github.com/PraxisGrove/rattle-sketch.git
+[submodule "crates/rattle-avro"]
+	path = crates/rattle-avro
+	url = https://github.com/PraxisGrove/rattle-avro.git
