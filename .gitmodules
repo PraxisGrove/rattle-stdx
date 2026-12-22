@@ -532,3 +532,33 @@
 [submodule "crates/rattle-bench"]
 	path = crates/rattle-bench
 	url = https://github.com/PraxisGrove/rattle-bench.git
+[submodule "crates/rattle-pbkdf"]
+	path = crates/rattle-pbkdf
+	url = https://github.com/PraxisGrove/rattle-pbkdf.git
+[submodule "crates/rattle-hkdf"]
+	path = crates/rattle-hkdf
+	url = https://github.com/PraxisGrove/rattle-hkdf.git
+[submodule "crates/rattle-hmac"]
+	path = crates/rattle-hmac
+	url = https://github.com/PraxisGrove/rattle-hmac.git
+[submodule "crates/rattle-crc"]
+	path = crates/rattle-crc
+	url = https://github.com/PraxisGrove/rattle-crc.git
+[submodule "crates/rattle-varint"]
+	path = crates/rattle-varint
+	url = https://github.com/PraxisGrove/rattle-varint.git
+[submodule "crates/rattle-skiplist"]
+	path = crates/rattle-skiplist
+	url = https://github.com/PraxisGrove/rattle-skiplist.git
+[submodule "crates/rattle-trie"]
+	path = crates/rattle-trie
+	url = https://github.com/PraxisGrove/rattle-trie.git
+[submodule "crates/rattle-heap"]
+	path = crates/rattle-heap
+	url = https://github.com/PraxisGrove/rattle-heap.git
+[submodule "crates/rattle-interval"]
+	path = crates/rattle-interval
+	url = https://github.com/PraxisGrove/rattle-interval.git
+[submodule "crates/rattle-arena"]
+	path = crates/rattle-arena
+	url = https://github.com/PraxisGrove/rattle-arena.git

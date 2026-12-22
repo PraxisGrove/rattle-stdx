@@ -1,10 +1,10 @@
 # SPDX-License-Identifier: Apache-2.0
 
-"""rattle-stdx: Unified Bazel umbrella workspace aggregating all 161 PraxisGrove Rattle extended standard libraries via Git submodules."""
+"""rattle-stdx: Unified Bazel umbrella workspace aggregating all 171 PraxisGrove Rattle extended standard libraries via Git submodules."""
 
 module(
     name = "rattle_stdx",
-    version = "1.6.0",
+    version = "1.7.0",
 )
 
 bazel_dep(name = "rattle")
@@ -169,6 +169,16 @@ bazel_dep(name = "rattle_rate", version = "0.1.0")
 bazel_dep(name = "rattle_retry", version = "0.1.0")
 bazel_dep(name = "rattle_asn1", version = "0.1.0")
 bazel_dep(name = "rattle_bench", version = "0.1.0")
+bazel_dep(name = "rattle_pbkdf", version = "0.1.0")
+bazel_dep(name = "rattle_hkdf", version = "0.1.0")
+bazel_dep(name = "rattle_hmac", version = "0.1.0")
+bazel_dep(name = "rattle_crc", version = "0.1.0")
+bazel_dep(name = "rattle_varint", version = "0.1.0")
+bazel_dep(name = "rattle_skiplist", version = "0.1.0")
+bazel_dep(name = "rattle_trie", version = "0.1.0")
+bazel_dep(name = "rattle_heap", version = "0.1.0")
+bazel_dep(name = "rattle_interval", version = "0.1.0")
+bazel_dep(name = "rattle_arena", version = "0.1.0")
 
 # Point `rattle` at your local anthropics/rattle toolchain checkout (`rattle/` directory).
 local_path_override(
@@ -337,3 +347,13 @@ local_path_override(module_name = "rattle_rate", path = "crates/rattle-rate")
 local_path_override(module_name = "rattle_retry", path = "crates/rattle-retry")
 local_path_override(module_name = "rattle_asn1", path = "crates/rattle-asn1")
 local_path_override(module_name = "rattle_bench", path = "crates/rattle-bench")
+local_path_override(module_name = "rattle_pbkdf", path = "crates/rattle-pbkdf")
+local_path_override(module_name = "rattle_hkdf", path = "crates/rattle-hkdf")
+local_path_override(module_name = "rattle_hmac", path = "crates/rattle-hmac")
+local_path_override(module_name = "rattle_crc", path = "crates/rattle-crc")
+local_path_override(module_name = "rattle_varint", path = "crates/rattle-varint")
+local_path_override(module_name = "rattle_skiplist", path = "crates/rattle-skiplist")
+local_path_override(module_name = "rattle_trie", path = "crates/rattle-trie")
+local_path_override(module_name = "rattle_heap", path = "crates/rattle-heap")
+local_path_override(module_name = "rattle_interval", path = "crates/rattle-interval")
+local_path_override(module_name = "rattle_arena", path = "crates/rattle-arena")

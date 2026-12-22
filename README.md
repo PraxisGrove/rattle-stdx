@@ -2,7 +2,7 @@
 
 **The Extended Standard Library for the [Rattle](https://github.com/anthropics/rattle) Programming Language (`x86_64-linux`).**
 
-`rattle-stdx` aggregates all **161** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
+`rattle-stdx` aggregates all **171** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
 
 ## Quick Clone
 
@@ -16,7 +16,7 @@ To pull the latest `main` across every submodule:
 git submodule update --remote --merge
 ```
 
-## Included Submodules (`crates/*` — 161 Packages)
+## Included Submodules (`crates/*` — 171 Packages)
 
 | Layer | Submodule | Bazel Alias | Description |
 |---|---|---|---|
@@ -181,6 +181,16 @@ git submodule update --remote --merge
 | **Systems, Runtime & Verification** | [`crates/rattle-retry`](https://github.com/PraxisGrove/rattle-retry) | `//:retry` | Resilience patterns library: Exponential Backoff with Full/Equal Jitter, 3-state Circuit Breaker, Bulkhead & Sliding-Window Retry Budget |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-asn1`](https://github.com/PraxisGrove/rattle-asn1) | `//:asn1` | Strict canonical ITU-T X.690 ASN.1 DER TLV encoder/decoder, OID codec, SET ordering & RFC 7468 PEM armor |
 | **Observability** | [`crates/rattle-bench`](https://github.com/PraxisGrove/rattle-bench) | `//:bench` | Microbenchmarking & statistical regression harness: p50/p95/p99/IQR/stddev, Tukey outlier detection, Welch's t-test & Markdown reporter |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-pbkdf`](https://github.com/PraxisGrove/rattle-pbkdf) | `//:pbkdf` | RFC 8018 `PBKDF2-HMAC-SHA256` & RFC 7914 `scrypt` (`Salsa20/8` + `BlockMix` + `ROMix`) password-based key derivation |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-hkdf`](https://github.com/PraxisGrove/rattle-hkdf) | `//:hkdf` | RFC 5869 `HKDF-SHA256`, NIST SP 800-108 Counter-Mode KDF & RFC 8446 TLS 1.3 `HKDF-Expand-Label` |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-hmac`](https://github.com/PraxisGrove/rattle-hmac) | `//:hmac` | RFC 4231 `HMAC-SHA256` / `HMAC-SHA512`, constant-time verification & keyed `SipHash-2-4` / `SipHash-1-3` |
+| **Systems, Runtime & Verification** | [`crates/rattle-crc`](https://github.com/PraxisGrove/rattle-crc) | `//:crc` | Comprehensive CRC catalogue (`CRC-8`, `CRC-16/CCITT/XMODEM/MODBUS`, `CRC-32/IEEE/32C`, `CRC-64/XZ/ECMA`), `Adler-32` & `Fletcher-16` |
+| **Formats, Rules, Text & Time** | [`crates/rattle-varint`](https://github.com/PraxisGrove/rattle-varint) | `//:varint` | Multi-format variable-length integers (`ULEB128`, `SLEB128`, ZigZag, RFC 9000 QUIC VarInt) & Elias Gamma / Golomb-Rice bitstreams |
+| **Data, Storage & Protocols** | [`crates/rattle-skiplist`](https://github.com/PraxisGrove/rattle-skiplist) | `//:skiplist` | Zero-`unsafe` arena-indexed deterministic `SkipList` with range scans & snapshot-isolated `MvccSkipList` |
+| **Data, Storage & Protocols** | [`crates/rattle-trie`](https://github.com/PraxisGrove/rattle-trie) | `//:trie` | Path-compressed byte `RadixTrie` (`longest_prefix`, `scan_prefix`) & parameterized HTTP `PathRouter` (`:param`, `*wildcard`) |
+| **Systems, Runtime & Verification** | [`crates/rattle-heap`](https://github.com/PraxisGrove/rattle-heap) | `//:heap` | Priority queues & schedulers: `IndexedMinHeap` ($O(\log N)$ `update`/`remove`), `QuadMinHeap`, `MinMaxQueue` & `DelayQueue` |
+| **Data, Storage & Protocols** | [`crates/rattle-interval`](https://github.com/PraxisGrove/rattle-interval) | `//:interval` | Temporal & range structures: `IntervalIndex` (stabbing/overlap), coalescing/subtraction, `FenwickTree` (BIT) & `SegmentTree` |
+| **Systems, Runtime & Verification** | [`crates/rattle-arena`](https://github.com/PraxisGrove/rattle-arena) | `//:arena` | Zero-`unsafe` ABA-safe generational `SlotMap`, `StringInterner` (`SymId`) & $O(1)$ `ArenaList` doubly-linked LRU list |
 
 ## License
 
