@@ -412,3 +412,33 @@
 [submodule "crates/rattle-bencode"]
 	path = crates/rattle-bencode
 	url = https://github.com/PraxisGrove/rattle-bencode.git
+[submodule "crates/rattle-slhdsa"]
+	path = crates/rattle-slhdsa
+	url = https://github.com/PraxisGrove/rattle-slhdsa.git
+[submodule "crates/rattle-bls12381"]
+	path = crates/rattle-bls12381
+	url = https://github.com/PraxisGrove/rattle-bls12381.git
+[submodule "crates/rattle-ed448"]
+	path = crates/rattle-ed448
+	url = https://github.com/PraxisGrove/rattle-ed448.git
+[submodule "crates/rattle-sip"]
+	path = crates/rattle-sip
+	url = https://github.com/PraxisGrove/rattle-sip.git
+[submodule "crates/rattle-rtsp"]
+	path = crates/rattle-rtsp
+	url = https://github.com/PraxisGrove/rattle-rtsp.git
+[submodule "crates/rattle-dhcp"]
+	path = crates/rattle-dhcp
+	url = https://github.com/PraxisGrove/rattle-dhcp.git
+[submodule "crates/rattle-radius"]
+	path = crates/rattle-radius
+	url = https://github.com/PraxisGrove/rattle-radius.git
+[submodule "crates/rattle-ftp"]
+	path = crates/rattle-ftp
+	url = https://github.com/PraxisGrove/rattle-ftp.git
+[submodule "crates/rattle-icap"]
+	path = crates/rattle-icap
+	url = https://github.com/PraxisGrove/rattle-icap.git
+[submodule "crates/rattle-lzw"]
+	path = crates/rattle-lzw
+	url = https://github.com/PraxisGrove/rattle-lzw.git

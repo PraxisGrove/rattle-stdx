@@ -2,7 +2,7 @@
 
 **The Extended Standard Library for the [Rattle](https://github.com/anthropics/rattle) Programming Language (`x86_64-linux`).**
 
-`rattle-stdx` aggregates all **121** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
+`rattle-stdx` aggregates all **131** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
 
 ## Quick Clone
 
@@ -16,7 +16,7 @@ To pull the latest `main` across every submodule:
 git submodule update --remote --merge
 ```
 
-## Included Submodules (`crates/*` — 121 Packages)
+## Included Submodules (`crates/*` — 131 Packages)
 
 | Layer | Submodule | Bazel Alias | Description |
 |---|---|---|---|
@@ -142,6 +142,17 @@ git submodule update --remote --merge
 | **Network, Cloud, Financial & Messaging** | [`crates/rattle-imap`](https://github.com/PraxisGrove/rattle-imap) | `//:imap` | RFC 3501 / RFC 9051 IMAP4rev1/rev2 command builder, `{N}\r\n` literal-aware parser, and S-expression `FETCH` decoder |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-brotli`](https://github.com/PraxisGrove/rattle-brotli) | `//:brotli` | RFC 7932 Brotli LSB-first bitstream engine, canonical prefix-code decoder, LZ77 expander, and meta-block framing |
 | **Formats, Rules, Text & Time** | [`crates/rattle-bencode`](https://github.com/PraxisGrove/rattle-bencode) | `//:bencode` | BEP 3 canonical Bencode strict parser/encoder, `.torrent` SHA-1/SHA-256 `info_hash`, and BEP 5 Kademlia XOR distance |
+
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-slhdsa`](https://github.com/PraxisGrove/rattle-slhdsa) | `//:slhdsa` | NIST FIPS 205 Stateless Hash-Based Post-Quantum Digital Signatures (`SLH-DSA-SHAKE-128f` & `SLH-DSA-SHA2-128f`) |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-bls12381`](https://github.com/PraxisGrove/rattle-bls12381) | `//:bls12381` | BLS12-381 pairing-friendly curve (`Fp`/`Fp2`/`Fp6`/`Fp12`, `G1`/`G2`), Optimal Ate Pairing, RFC 9380 XMD & BLS aggregate signatures |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-ed448`](https://github.com/PraxisGrove/rattle-ed448) | `//:ed448` | RFC 7748 `X448` and RFC 8032 `Ed448` Goldilocks (`2^448 - 2^224 - 1`) Elliptic Curve Diffie-Hellman & signatures |
+| **Network, Cloud, Financial & Messaging** | [`crates/rattle-sip`](https://github.com/PraxisGrove/rattle-sip) | `//:sip` | RFC 3261 SIP (Session Initiation Protocol) message codec & RFC 8866 SDP (Session Description Protocol) media/ICE parser |
+| **Network, Cloud, Financial & Messaging** | [`crates/rattle-rtsp`](https://github.com/PraxisGrove/rattle-rtsp) | `//:rtsp` | RFC 2326 / 7826 RTSP control protocol, `$` interleaved TCP framing & RFC 3550 RTP/RTCP binary packet codec |
+| **Network, Cloud, Financial & Messaging** | [`crates/rattle-dhcp`](https://github.com/PraxisGrove/rattle-dhcp) | `//:dhcp` | RFC 2131 / 2132 DHCPv4 & BOOTP wire codec, TLV options & deterministic lease pool allocator |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-radius`](https://github.com/PraxisGrove/rattle-radius) | `//:radius` | RFC 2865 / 2866 / 2869 RADIUS AAA wire codec, RFC 1321 MD5/HMAC-MD5 `Message-Authenticator` & PAP codec |
+| **Network, Cloud, Financial & Messaging** | [`crates/rattle-ftp`](https://github.com/PraxisGrove/rattle-ftp) | `//:ftp` | RFC 959 / 2428 / 3659 FTP & FTPS multi-line reply parser, `PASV`/`EPSV` decoder & `MLSD` fact parser |
+| **Network, Cloud, Financial & Messaging** | [`crates/rattle-icap`](https://github.com/PraxisGrove/rattle-icap) | `//:icap` | RFC 3507 ICAP `REQMOD`/`RESPMOD`/`OPTIONS` codec, `Encapsulated` byte offsets & `ieof` preview chunked framing |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-lzw`](https://github.com/PraxisGrove/rattle-lzw) | `//:lzw` | Variable-width 9..12-bit LZW (GIF LSB & TIFF/PDF MSB), Burrows-Wheeler Transform (`BWT`) & Move-To-Front (`MTF`) |
 
 ## License
 

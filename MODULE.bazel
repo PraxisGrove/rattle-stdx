@@ -1,10 +1,10 @@
 # SPDX-License-Identifier: Apache-2.0
 
-"""rattle-stdx: Unified Bazel umbrella workspace aggregating all 121 PraxisGrove Rattle extended standard libraries via Git submodules."""
+"""rattle-stdx: Unified Bazel umbrella workspace aggregating all 131 PraxisGrove Rattle extended standard libraries via Git submodules."""
 
 module(
     name = "rattle_stdx",
-    version = "1.2.0",
+    version = "1.3.0",
 )
 
 bazel_dep(name = "rattle")
@@ -129,6 +129,16 @@ bazel_dep(name = "rattle_snmp", version = "0.1.0")
 bazel_dep(name = "rattle_imap", version = "0.1.0")
 bazel_dep(name = "rattle_brotli", version = "0.1.0")
 bazel_dep(name = "rattle_bencode", version = "0.1.0")
+bazel_dep(name = "rattle_slhdsa", version = "0.1.0")
+bazel_dep(name = "rattle_bls12381", version = "0.1.0")
+bazel_dep(name = "rattle_ed448", version = "0.1.0")
+bazel_dep(name = "rattle_sip", version = "0.1.0")
+bazel_dep(name = "rattle_rtsp", version = "0.1.0")
+bazel_dep(name = "rattle_dhcp", version = "0.1.0")
+bazel_dep(name = "rattle_radius", version = "0.1.0")
+bazel_dep(name = "rattle_ftp", version = "0.1.0")
+bazel_dep(name = "rattle_icap", version = "0.1.0")
+bazel_dep(name = "rattle_lzw", version = "0.1.0")
 
 # Point `rattle` at your local anthropics/rattle toolchain checkout (`rattle/` directory).
 local_path_override(
@@ -257,3 +267,13 @@ local_path_override(module_name = "rattle_snmp", path = "crates/rattle-snmp")
 local_path_override(module_name = "rattle_imap", path = "crates/rattle-imap")
 local_path_override(module_name = "rattle_brotli", path = "crates/rattle-brotli")
 local_path_override(module_name = "rattle_bencode", path = "crates/rattle-bencode")
+local_path_override(module_name = "rattle_slhdsa", path = "crates/rattle-slhdsa")
+local_path_override(module_name = "rattle_bls12381", path = "crates/rattle-bls12381")
+local_path_override(module_name = "rattle_ed448", path = "crates/rattle-ed448")
+local_path_override(module_name = "rattle_sip", path = "crates/rattle-sip")
+local_path_override(module_name = "rattle_rtsp", path = "crates/rattle-rtsp")
+local_path_override(module_name = "rattle_dhcp", path = "crates/rattle-dhcp")
+local_path_override(module_name = "rattle_radius", path = "crates/rattle-radius")
+local_path_override(module_name = "rattle_ftp", path = "crates/rattle-ftp")
+local_path_override(module_name = "rattle_icap", path = "crates/rattle-icap")
+local_path_override(module_name = "rattle_lzw", path = "crates/rattle-lzw")
