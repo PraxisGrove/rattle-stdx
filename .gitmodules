@@ -442,3 +442,33 @@
 [submodule "crates/rattle-lzw"]
 	path = crates/rattle-lzw
 	url = https://github.com/PraxisGrove/rattle-lzw.git
+[submodule "crates/rattle-pkcs12"]
+	path = crates/rattle-pkcs12
+	url = https://github.com/PraxisGrove/rattle-pkcs12.git
+[submodule "crates/rattle-ocsp"]
+	path = crates/rattle-ocsp
+	url = https://github.com/PraxisGrove/rattle-ocsp.git
+[submodule "crates/rattle-kerberos"]
+	path = crates/rattle-kerberos
+	url = https://github.com/PraxisGrove/rattle-kerberos.git
+[submodule "crates/rattle-netflow"]
+	path = crates/rattle-netflow
+	url = https://github.com/PraxisGrove/rattle-netflow.git
+[submodule "crates/rattle-modbus"]
+	path = crates/rattle-modbus
+	url = https://github.com/PraxisGrove/rattle-modbus.git
+[submodule "crates/rattle-coap"]
+	path = crates/rattle-coap
+	url = https://github.com/PraxisGrove/rattle-coap.git
+[submodule "crates/rattle-cql"]
+	path = crates/rattle-cql
+	url = https://github.com/PraxisGrove/rattle-cql.git
+[submodule "crates/rattle-thrift"]
+	path = crates/rattle-thrift
+	url = https://github.com/PraxisGrove/rattle-thrift.git
+[submodule "crates/rattle-sstable"]
+	path = crates/rattle-sstable
+	url = https://github.com/PraxisGrove/rattle-sstable.git
+[submodule "crates/rattle-ebpf"]
+	path = crates/rattle-ebpf
+	url = https://github.com/PraxisGrove/rattle-ebpf.git

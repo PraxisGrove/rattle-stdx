@@ -2,7 +2,7 @@
 
 **The Extended Standard Library for the [Rattle](https://github.com/anthropics/rattle) Programming Language (`x86_64-linux`).**
 
-`rattle-stdx` aggregates all **131** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
+`rattle-stdx` aggregates all **141** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
 
 ## Quick Clone
 
@@ -16,7 +16,7 @@ To pull the latest `main` across every submodule:
 git submodule update --remote --merge
 ```
 
-## Included Submodules (`crates/*` — 131 Packages)
+## Included Submodules (`crates/*` — 141 Packages)
 
 | Layer | Submodule | Bazel Alias | Description |
 |---|---|---|---|
@@ -131,7 +131,6 @@ git submodule update --remote --merge
 | **Observability** | [`crates/rattle-otlp`](https://github.com/PraxisGrove/rattle-otlp) | `//:otlp` | CNCF OpenTelemetry Protocol (`OTLP/Protobuf` v1) binary wire encoder & decoder for `/v1/traces`, `/v1/metrics`, `/v1/logs` |
 | **Observability** | [`crates/rattle-syslog`](https://github.com/PraxisGrove/rattle-syslog) | `//:syslog` | RFC 5424 & RFC 3164 Syslog, RFC 6587 TLS octet-counting stream framer, and SIEM `CEF:0` codec |
 | **Observability** | [`crates/rattle-hdrhist`](https://github.com/PraxisGrove/rattle-hdrhist) | `//:hdrhist` | Gil Tene High Dynamic Range (`HDR`) $O(1)$ latency histogram with Coordinated-Omission correction & LEB128 snapshots |
-
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-mldsa`](https://github.com/PraxisGrove/rattle-mldsa) | `//:mldsa` | NIST FIPS 204 Post-Quantum `ML-DSA-44/65/87` lattice digital signatures over `SHAKE128`/`SHAKE256` |
 | **Formats, Rules, Text & Time** | [`crates/rattle-elf`](https://github.com/PraxisGrove/rattle-elf) | `//:elf` | Linux `x86_64` ELF64 binary parser, GNU Build-ID extractor, symbol/relocation inspector, and executable builder |
 | **Formats, Rules, Text & Time** | [`crates/rattle-flatbuffers`](https://github.com/PraxisGrove/rattle-flatbuffers) | `//:flatbuffers` | Zero-copy FlatBuffers binary reader, bounds verifier, and bottom-up `FlatBufferBuilder` with vtable deduplication |
@@ -142,7 +141,6 @@ git submodule update --remote --merge
 | **Network, Cloud, Financial & Messaging** | [`crates/rattle-imap`](https://github.com/PraxisGrove/rattle-imap) | `//:imap` | RFC 3501 / RFC 9051 IMAP4rev1/rev2 command builder, `{N}\r\n` literal-aware parser, and S-expression `FETCH` decoder |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-brotli`](https://github.com/PraxisGrove/rattle-brotli) | `//:brotli` | RFC 7932 Brotli LSB-first bitstream engine, canonical prefix-code decoder, LZ77 expander, and meta-block framing |
 | **Formats, Rules, Text & Time** | [`crates/rattle-bencode`](https://github.com/PraxisGrove/rattle-bencode) | `//:bencode` | BEP 3 canonical Bencode strict parser/encoder, `.torrent` SHA-1/SHA-256 `info_hash`, and BEP 5 Kademlia XOR distance |
-
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-slhdsa`](https://github.com/PraxisGrove/rattle-slhdsa) | `//:slhdsa` | NIST FIPS 205 Stateless Hash-Based Post-Quantum Digital Signatures (`SLH-DSA-SHAKE-128f` & `SLH-DSA-SHA2-128f`) |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-bls12381`](https://github.com/PraxisGrove/rattle-bls12381) | `//:bls12381` | BLS12-381 pairing-friendly curve (`Fp`/`Fp2`/`Fp6`/`Fp12`, `G1`/`G2`), Optimal Ate Pairing, RFC 9380 XMD & BLS aggregate signatures |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-ed448`](https://github.com/PraxisGrove/rattle-ed448) | `//:ed448` | RFC 7748 `X448` and RFC 8032 `Ed448` Goldilocks (`2^448 - 2^224 - 1`) Elliptic Curve Diffie-Hellman & signatures |
@@ -153,6 +151,16 @@ git submodule update --remote --merge
 | **Network, Cloud, Financial & Messaging** | [`crates/rattle-ftp`](https://github.com/PraxisGrove/rattle-ftp) | `//:ftp` | RFC 959 / 2428 / 3659 FTP & FTPS multi-line reply parser, `PASV`/`EPSV` decoder & `MLSD` fact parser |
 | **Network, Cloud, Financial & Messaging** | [`crates/rattle-icap`](https://github.com/PraxisGrove/rattle-icap) | `//:icap` | RFC 3507 ICAP `REQMOD`/`RESPMOD`/`OPTIONS` codec, `Encapsulated` byte offsets & `ieof` preview chunked framing |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-lzw`](https://github.com/PraxisGrove/rattle-lzw) | `//:lzw` | Variable-width 9..12-bit LZW (GIF LSB & TIFF/PDF MSB), Burrows-Wheeler Transform (`BWT`) & Move-To-Front (`MTF`) |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-pkcs12`](https://github.com/PraxisGrove/rattle-pkcs12) | `//:pkcs12` | RFC 7292 PKCS#12 (`.p12`/`.pfx`) keystore bundle codec, RFC 8018 PBES2 (`PBKDF2-HMAC-SHA256` + `AES-256-CBC`) & `HMAC-SHA256` MacData |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-ocsp`](https://github.com/PraxisGrove/rattle-ocsp) | `//:ocsp` | RFC 6960 OCSP (`CertId`, `OCSPRequest`, `BasicOCSPResponse`, nonce extension) & RFC 5280 X.509 CRL v2 revocation checker |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-kerberos`](https://github.com/PraxisGrove/rattle-kerberos) | `//:kerberos` | RFC 4120 Kerberos v5 ASN.1 DER `KrbTicket` codec & RFC 3961/3962 `nfold`, `DK`, `AES256-CTS-HMAC-SHA1-96` CS3 ciphertext stealing |
+| **Observability** | [`crates/rattle-netflow`](https://github.com/PraxisGrove/rattle-netflow) | `//:netflow` | RFC 7011 IPFIX (NetFlow v10) Template/Data collector & exporter + sFlow v5 datagram header decoder |
+| **Network, Cloud, Financial & Messaging** | [`crates/rattle-modbus`](https://github.com/PraxisGrove/rattle-modbus) | `//:modbus` | Modbus TCP (7-byte MBAP) & Modbus RTU (`CRC-16/MODBUS`) industrial telemetry & register PDU codec |
+| **Network, Cloud, Financial & Messaging** | [`crates/rattle-coap`](https://github.com/PraxisGrove/rattle-coap) | `//:coap` | RFC 7252 / 7641 / 7959 CoAP binary framing, delta-encoded options, Observe & Block1/Block2 block-wise transfer |
+| **Data, Storage & Protocols** | [`crates/rattle-cql`](https://github.com/PraxisGrove/rattle-cql) | `//:cql` | Apache Cassandra / ScyllaDB CQL Binary Native Protocol v4 (`STARTUP`, `QUERY`, `PREPARE`, `EXECUTE`, `RESULT Rows`) |
+| **Network, Cloud, Financial & Messaging** | [`crates/rattle-thrift`](https://github.com/PraxisGrove/rattle-thrift) | `//:thrift` | Apache Thrift `TCompactProtocol` (ZigZag + field delta), `TBinaryProtocol`, 4-byte Framed Transport & `ThriftValue` DOM |
+| **Data, Storage & Protocols** | [`crates/rattle-sstable`](https://github.com/PraxisGrove/rattle-sstable) | `//:sstable` | LevelDB/RocksDB-style `.sst` sorted string table with prefix-compressed Data Blocks, restart points, Bloom filter, Index Block & Castagnoli `CRC32C` |
+| **Systems, Runtime & Verification** | [`crates/rattle-ebpf`](https://github.com/PraxisGrove/rattle-ebpf) | `//:ebpf` | RFC 9669 Linux eBPF 64-bit ISA assembler/disassembler, static DAG/bounds/init verifier & deterministic VM |
 
 ## License
 
