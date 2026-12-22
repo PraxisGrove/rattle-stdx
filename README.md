@@ -2,7 +2,7 @@
 
 **The Extended Standard Library for the [Rattle](https://github.com/anthropics/rattle) Programming Language (`x86_64-linux`).**
 
-`rattle-stdx` aggregates all **171** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
+`rattle-stdx` aggregates all **181** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
 
 ## Quick Clone
 
@@ -16,7 +16,7 @@ To pull the latest `main` across every submodule:
 git submodule update --remote --merge
 ```
 
-## Included Submodules (`crates/*` — 171 Packages)
+## Included Submodules (`crates/*` — 181 Packages)
 
 | Layer | Submodule | Bazel Alias | Description |
 |---|---|---|---|
@@ -191,6 +191,16 @@ git submodule update --remote --merge
 | **Systems, Runtime & Verification** | [`crates/rattle-heap`](https://github.com/PraxisGrove/rattle-heap) | `//:heap` | Priority queues & schedulers: `IndexedMinHeap` ($O(\log N)$ `update`/`remove`), `QuadMinHeap`, `MinMaxQueue` & `DelayQueue` |
 | **Data, Storage & Protocols** | [`crates/rattle-interval`](https://github.com/PraxisGrove/rattle-interval) | `//:interval` | Temporal & range structures: `IntervalIndex` (stabbing/overlap), coalescing/subtraction, `FenwickTree` (BIT) & `SegmentTree` |
 | **Systems, Runtime & Verification** | [`crates/rattle-arena`](https://github.com/PraxisGrove/rattle-arena) | `//:arena` | Zero-`unsafe` ABA-safe generational `SlotMap`, `StringInterner` (`SymId`) & $O(1)$ `ArenaList` doubly-linked LRU list |
+| **Math, Stats & Algorithms** | [`crates/rattle-rand`](https://github.com/PraxisGrove/rattle-rand) | `//:rand` | Deterministic PRNGs (`SplitMix64`, `Xoshiro256StarStar`, `Pcg64Mcg`), RFC 8439 `ChaCha20Rng` CSPRNG, Lemire unbiased ranges, Fisher-Yates shuffle, Gaussian, reservoir & Alias sampling |
+| **Systems, Runtime & Verification** | [`crates/rattle-bitset`](https://github.com/PraxisGrove/rattle-bitset) | `//:bitset` | Word-packed dense `BitSet` algebra, immutable succinct `RankSelectBitVec` ($O(1)$ `rank1` / $O(\log N)$ `select1`) & fixed-width `BitPack` arrays |
+| **Math, Stats & Algorithms** | [`crates/rattle-linalg`](https://github.com/PraxisGrove/rattle-linalg) | `//:linalg` | Dense & sparse linear algebra: `Matrix` GEMM, partial-pivot LU solve/det/inverse, Cholesky, Householder QR, symmetric Jacobi eigensolver & `CsrMatrix` SpMV |
+| **Math, Stats & Algorithms** | [`crates/rattle-fft`](https://github.com/PraxisGrove/rattle-fft) | `//:fft` | Cooley-Tukey radix-2 `FFT`/`IFFT`, general DFT, real-input `rfft`, FFT linear convolution, Hann/Hamming/Blackman windows & exact modular `NTT` polynomial multiplication |
+| **Systems, Runtime & Verification** | [`crates/rattle-hlc`](https://github.com/PraxisGrove/rattle-hlc) | `//:hlc` | Distributed logical clocks: Hybrid Logical Clock (`HlcClock` with drift guard), `LamportClock`, `VectorClock` causal partial order & monotonic 64-bit `SnowflakeGenerator` |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-mpt`](https://github.com/PraxisGrove/rattle-mpt) | `//:mpt` | Ethereum-compatible Modified Merkle Patricia Trie (`MptTrie` with HP nibbles, RLP nodes, Keccak-256 & inclusion/non-inclusion proofs) & 256-level `Smt256` Sparse Merkle Tree |
+| **Formats, Rules, Text & Time** | [`crates/rattle-rlp`](https://github.com/PraxisGrove/rattle-rlp) | `//:rlp` | Strict canonical Ethereum Yellow Paper Appendix B `RLP` codec & Ethereum Consensus Spec `SSZ` chunk packing / Merkleization (`hash_tree_root`) |
+| **Formats, Rules, Text & Time** | [`crates/rattle-lexer`](https://github.com/PraxisGrove/rattle-lexer) | `//:lexer` | Compiler & DSL frontend primitives: UTF-8 `Span`, $O(\log L)$ `LineIndex`, zero-copy `Cursor`, `PrattParser` operator-precedence engine & caret `Diagnostic` renderer |
+| **Networking, RPC & Edge** | [`crates/rattle-mime`](https://github.com/PraxisGrove/rattle-mime) | `//:mime` | RFC 2045 / RFC 6838 strict `MediaType`, RFC 7231 HTTP `Accept` quality-factor negotiation, `Quoted-Printable` codec & magic-byte MIME content sniffer |
+| **Math, Stats & Algorithms** | [`crates/rattle-finance`](https://github.com/PraxisGrove/rattle-finance) | `//:finance` | Quantitative technical indicators (`SMA`, `EMA`, `VWAP`, `TWAP`, Bollinger Bands, Wilder `RSI`, `MACD`, `ATR`), order-book microstructure, risk metrics & exact basis-point (`bps`) math |
 
 ## License
 

@@ -562,3 +562,33 @@
 [submodule "crates/rattle-arena"]
 	path = crates/rattle-arena
 	url = https://github.com/PraxisGrove/rattle-arena.git
+[submodule "crates/rattle-rand"]
+	path = crates/rattle-rand
+	url = https://github.com/PraxisGrove/rattle-rand.git
+[submodule "crates/rattle-bitset"]
+	path = crates/rattle-bitset
+	url = https://github.com/PraxisGrove/rattle-bitset.git
+[submodule "crates/rattle-linalg"]
+	path = crates/rattle-linalg
+	url = https://github.com/PraxisGrove/rattle-linalg.git
+[submodule "crates/rattle-fft"]
+	path = crates/rattle-fft
+	url = https://github.com/PraxisGrove/rattle-fft.git
+[submodule "crates/rattle-hlc"]
+	path = crates/rattle-hlc
+	url = https://github.com/PraxisGrove/rattle-hlc.git
+[submodule "crates/rattle-mpt"]
+	path = crates/rattle-mpt
+	url = https://github.com/PraxisGrove/rattle-mpt.git
+[submodule "crates/rattle-rlp"]
+	path = crates/rattle-rlp
+	url = https://github.com/PraxisGrove/rattle-rlp.git
+[submodule "crates/rattle-lexer"]
+	path = crates/rattle-lexer
+	url = https://github.com/PraxisGrove/rattle-lexer.git
+[submodule "crates/rattle-mime"]
+	path = crates/rattle-mime
+	url = https://github.com/PraxisGrove/rattle-mime.git
+[submodule "crates/rattle-finance"]
+	path = crates/rattle-finance
+	url = https://github.com/PraxisGrove/rattle-finance.git
