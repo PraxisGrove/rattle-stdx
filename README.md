@@ -2,7 +2,7 @@
 
 **The Extended Standard Library for the [Rattle](https://github.com/anthropics/rattle) Programming Language (`x86_64-linux`).**
 
-`rattle-stdx` aggregates all **141** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
+`rattle-stdx` aggregates all **151** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
 
 ## Quick Clone
 
@@ -16,7 +16,7 @@ To pull the latest `main` across every submodule:
 git submodule update --remote --merge
 ```
 
-## Included Submodules (`crates/*` — 141 Packages)
+## Included Submodules (`crates/*` — 151 Packages)
 
 | Layer | Submodule | Bazel Alias | Description |
 |---|---|---|---|
@@ -161,6 +161,16 @@ git submodule update --remote --merge
 | **Network, Cloud, Financial & Messaging** | [`crates/rattle-thrift`](https://github.com/PraxisGrove/rattle-thrift) | `//:thrift` | Apache Thrift `TCompactProtocol` (ZigZag + field delta), `TBinaryProtocol`, 4-byte Framed Transport & `ThriftValue` DOM |
 | **Data, Storage & Protocols** | [`crates/rattle-sstable`](https://github.com/PraxisGrove/rattle-sstable) | `//:sstable` | LevelDB/RocksDB-style `.sst` sorted string table with prefix-compressed Data Blocks, restart points, Bloom filter, Index Block & Castagnoli `CRC32C` |
 | **Systems, Runtime & Verification** | [`crates/rattle-ebpf`](https://github.com/PraxisGrove/rattle-ebpf) | `//:ebpf` | RFC 9669 Linux eBPF 64-bit ISA assembler/disassembler, static DAG/bounds/init verifier & deterministic VM |
+| **Data, Storage & Protocols** | [`crates/rattle-btree`](https://github.com/PraxisGrove/rattle-btree) | `//:btree` | Configurable-order B+Tree index engine with splits, range scans, deletion & CRC32C binary leaf-page codec |
+| **Data, Storage & Protocols** | [`crates/rattle-lsm`](https://github.com/PraxisGrove/rattle-lsm) | `//:lsm` | Log-Structured Merge-Tree (`LSM-Tree`) layering `MemTable`, `rattle-wal` recovery, `rattle-sstable` runs, tombstones & compaction |
+| **Data, Storage & Protocols** | [`crates/rattle-bloom`](https://github.com/PraxisGrove/rattle-bloom) | `//:bloom` | Probabilistic membership filter suite: 512-bit Cache-Line Blocked Bloom, Scalable Bloom, 4-bit Counting Bloom & static XOR-8 Filter |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-jwt`](https://github.com/PraxisGrove/rattle-jwt) | `//:jwt` | RFC 7515 / RFC 7519 JSON Web Token (`JWT`) & `JWS` suite (`HS256`/`HS512`/`EdDSA`), `kid` routing & strict claims validation |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-scram`](https://github.com/PraxisGrove/rattle-scram) | `//:scram` | RFC 5802 / RFC 7677 SASL `SCRAM-SHA-256` & `SCRAM-SHA-256-PLUS` mutual-auth client/server state machine with channel binding |
+| **Network, Cloud, Financial & Messaging** | [`crates/rattle-socks`](https://github.com/PraxisGrove/rattle-socks) | `//:socks` | RFC 1928 / RFC 1929 SOCKS5 (method negotiation, user/pass auth, `CONNECT`/`UDP ASSOCIATE`) & SOCKS4a wire protocol codec |
+| **Network, Cloud, Financial & Messaging** | [`crates/rattle-jsonrpc`](https://github.com/PraxisGrove/rattle-jsonrpc) | `//:jsonrpc` | JSON-RPC 2.0 single/batch request & notification codec, standard error objects & LSP/DAP `Content-Length` wire framing |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-lz4`](https://github.com/PraxisGrove/rattle-lz4) | `//:lz4` | LZ4 Block & LZ4 Frame Format v1.6.1 (`0x184D2204`) compression/decompression with `XXH32` header/content checksums |
+| **Systems, Runtime & Verification** | [`crates/rattle-xxhash`](https://github.com/PraxisGrove/rattle-xxhash) | `//:xxhash` | Official `XXH32` and `XXH64` one-shot & streaming high-speed hash functions verified against canonical xxHash test vectors |
+| **Systems, Runtime & Verification** | [`crates/rattle-ring`](https://github.com/PraxisGrove/rattle-ring) | `//:ring` | Consistent hashing & load-balancing suite: Google Jump Consistent Hash, Maglev lookup tables, Rendezvous (HRW) & Virtual-Node Hash Ring |
 
 ## License
 

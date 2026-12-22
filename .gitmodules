@@ -472,3 +472,33 @@
 [submodule "crates/rattle-ebpf"]
 	path = crates/rattle-ebpf
 	url = https://github.com/PraxisGrove/rattle-ebpf.git
+[submodule "crates/rattle-btree"]
+	path = crates/rattle-btree
+	url = https://github.com/PraxisGrove/rattle-btree.git
+[submodule "crates/rattle-lsm"]
+	path = crates/rattle-lsm
+	url = https://github.com/PraxisGrove/rattle-lsm.git
+[submodule "crates/rattle-bloom"]
+	path = crates/rattle-bloom
+	url = https://github.com/PraxisGrove/rattle-bloom.git
+[submodule "crates/rattle-jwt"]
+	path = crates/rattle-jwt
+	url = https://github.com/PraxisGrove/rattle-jwt.git
+[submodule "crates/rattle-scram"]
+	path = crates/rattle-scram
+	url = https://github.com/PraxisGrove/rattle-scram.git
+[submodule "crates/rattle-socks"]
+	path = crates/rattle-socks
+	url = https://github.com/PraxisGrove/rattle-socks.git
+[submodule "crates/rattle-jsonrpc"]
+	path = crates/rattle-jsonrpc
+	url = https://github.com/PraxisGrove/rattle-jsonrpc.git
+[submodule "crates/rattle-lz4"]
+	path = crates/rattle-lz4
+	url = https://github.com/PraxisGrove/rattle-lz4.git
+[submodule "crates/rattle-xxhash"]
+	path = crates/rattle-xxhash
+	url = https://github.com/PraxisGrove/rattle-xxhash.git
+[submodule "crates/rattle-ring"]
+	path = crates/rattle-ring
+	url = https://github.com/PraxisGrove/rattle-ring.git
