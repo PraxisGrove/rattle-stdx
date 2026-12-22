@@ -382,3 +382,33 @@
 [submodule "crates/rattle-hdrhist"]
 	path = crates/rattle-hdrhist
 	url = https://github.com/PraxisGrove/rattle-hdrhist.git
+[submodule "crates/rattle-mldsa"]
+	path = crates/rattle-mldsa
+	url = https://github.com/PraxisGrove/rattle-mldsa.git
+[submodule "crates/rattle-elf"]
+	path = crates/rattle-elf
+	url = https://github.com/PraxisGrove/rattle-elf.git
+[submodule "crates/rattle-flatbuffers"]
+	path = crates/rattle-flatbuffers
+	url = https://github.com/PraxisGrove/rattle-flatbuffers.git
+[submodule "crates/rattle-wireguard"]
+	path = crates/rattle-wireguard
+	url = https://github.com/PraxisGrove/rattle-wireguard.git
+[submodule "crates/rattle-ldap"]
+	path = crates/rattle-ldap
+	url = https://github.com/PraxisGrove/rattle-ldap.git
+[submodule "crates/rattle-bgp"]
+	path = crates/rattle-bgp
+	url = https://github.com/PraxisGrove/rattle-bgp.git
+[submodule "crates/rattle-snmp"]
+	path = crates/rattle-snmp
+	url = https://github.com/PraxisGrove/rattle-snmp.git
+[submodule "crates/rattle-imap"]
+	path = crates/rattle-imap
+	url = https://github.com/PraxisGrove/rattle-imap.git
+[submodule "crates/rattle-brotli"]
+	path = crates/rattle-brotli
+	url = https://github.com/PraxisGrove/rattle-brotli.git
+[submodule "crates/rattle-bencode"]
+	path = crates/rattle-bencode
+	url = https://github.com/PraxisGrove/rattle-bencode.git

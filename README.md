@@ -2,7 +2,7 @@
 
 **The Extended Standard Library for the [Rattle](https://github.com/anthropics/rattle) Programming Language (`x86_64-linux`).**
 
-`rattle-stdx` aggregates all **111** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
+`rattle-stdx` aggregates all **121** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
 
 ## Quick Clone
 
@@ -16,7 +16,7 @@ To pull the latest `main` across every submodule:
 git submodule update --remote --merge
 ```
 
-## Included Submodules (`crates/*` — 111 Packages)
+## Included Submodules (`crates/*` — 121 Packages)
 
 | Layer | Submodule | Bazel Alias | Description |
 |---|---|---|---|
@@ -131,6 +131,17 @@ git submodule update --remote --merge
 | **Observability** | [`crates/rattle-otlp`](https://github.com/PraxisGrove/rattle-otlp) | `//:otlp` | CNCF OpenTelemetry Protocol (`OTLP/Protobuf` v1) binary wire encoder & decoder for `/v1/traces`, `/v1/metrics`, `/v1/logs` |
 | **Observability** | [`crates/rattle-syslog`](https://github.com/PraxisGrove/rattle-syslog) | `//:syslog` | RFC 5424 & RFC 3164 Syslog, RFC 6587 TLS octet-counting stream framer, and SIEM `CEF:0` codec |
 | **Observability** | [`crates/rattle-hdrhist`](https://github.com/PraxisGrove/rattle-hdrhist) | `//:hdrhist` | Gil Tene High Dynamic Range (`HDR`) $O(1)$ latency histogram with Coordinated-Omission correction & LEB128 snapshots |
+
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-mldsa`](https://github.com/PraxisGrove/rattle-mldsa) | `//:mldsa` | NIST FIPS 204 Post-Quantum `ML-DSA-44/65/87` lattice digital signatures over `SHAKE128`/`SHAKE256` |
+| **Formats, Rules, Text & Time** | [`crates/rattle-elf`](https://github.com/PraxisGrove/rattle-elf) | `//:elf` | Linux `x86_64` ELF64 binary parser, GNU Build-ID extractor, symbol/relocation inspector, and executable builder |
+| **Formats, Rules, Text & Time** | [`crates/rattle-flatbuffers`](https://github.com/PraxisGrove/rattle-flatbuffers) | `//:flatbuffers` | Zero-copy FlatBuffers binary reader, bounds verifier, and bottom-up `FlatBufferBuilder` with vtable deduplication |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-wireguard`](https://github.com/PraxisGrove/rattle-wireguard) | `//:wireguard` | WireGuard `Noise_IKpsk2_25519_ChaChaPoly_BLAKE2s` handshake, TAI64N, RFC 6479 2048-bit anti-replay window & transport |
+| **Network, Cloud, Financial & Messaging** | [`crates/rattle-ldap`](https://github.com/PraxisGrove/rattle-ldap) | `//:ldap` | RFC 4511 LDAPv3 ASN.1 BER wire codec and RFC 4515 Search Filter AST parser, formatter, and evaluator |
+| **Network, Cloud, Financial & Messaging** | [`crates/rattle-bgp`](https://github.com/PraxisGrove/rattle-bgp) | `//:bgp` | RFC 4271 / RFC 6793 BGP-4 wire codec (`OPEN`/`UPDATE`/`NOTIFICATION`/`KEEPALIVE`), 4-octet ASN, and best-path selector |
+| **Observability** | [`crates/rattle-snmp`](https://github.com/PraxisGrove/rattle-snmp) | `//:snmp` | RFC 1157 / 3416 / 7860 SNMPv1/v2c/v3 ASN.1 BER PDU codec, OID tree, and USM HMAC-SHA-256-192 authentication |
+| **Network, Cloud, Financial & Messaging** | [`crates/rattle-imap`](https://github.com/PraxisGrove/rattle-imap) | `//:imap` | RFC 3501 / RFC 9051 IMAP4rev1/rev2 command builder, `{N}\r\n` literal-aware parser, and S-expression `FETCH` decoder |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-brotli`](https://github.com/PraxisGrove/rattle-brotli) | `//:brotli` | RFC 7932 Brotli LSB-first bitstream engine, canonical prefix-code decoder, LZ77 expander, and meta-block framing |
+| **Formats, Rules, Text & Time** | [`crates/rattle-bencode`](https://github.com/PraxisGrove/rattle-bencode) | `//:bencode` | BEP 3 canonical Bencode strict parser/encoder, `.torrent` SHA-1/SHA-256 `info_hash`, and BEP 5 Kademlia XOR distance |
 
 ## License
 
