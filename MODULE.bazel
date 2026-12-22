@@ -1,10 +1,10 @@
 # SPDX-License-Identifier: Apache-2.0
 
-"""rattle-stdx: Unified Bazel umbrella workspace aggregating all 151 PraxisGrove Rattle extended standard libraries via Git submodules."""
+"""rattle-stdx: Unified Bazel umbrella workspace aggregating all 161 PraxisGrove Rattle extended standard libraries via Git submodules."""
 
 module(
     name = "rattle_stdx",
-    version = "1.5.0",
+    version = "1.6.0",
 )
 
 bazel_dep(name = "rattle")
@@ -159,6 +159,16 @@ bazel_dep(name = "rattle_jsonrpc", version = "0.1.0")
 bazel_dep(name = "rattle_lz4", version = "0.1.0")
 bazel_dep(name = "rattle_xxhash", version = "0.1.0")
 bazel_dep(name = "rattle_ring", version = "0.1.0")
+bazel_dep(name = "rattle_chacha", version = "0.1.0")
+bazel_dep(name = "rattle_base", version = "0.1.0")
+bazel_dep(name = "rattle_utf", version = "0.1.0")
+bazel_dep(name = "rattle_glob", version = "0.1.0")
+bazel_dep(name = "rattle_graph", version = "0.1.0")
+bazel_dep(name = "rattle_fsm", version = "0.1.0")
+bazel_dep(name = "rattle_rate", version = "0.1.0")
+bazel_dep(name = "rattle_retry", version = "0.1.0")
+bazel_dep(name = "rattle_asn1", version = "0.1.0")
+bazel_dep(name = "rattle_bench", version = "0.1.0")
 
 # Point `rattle` at your local anthropics/rattle toolchain checkout (`rattle/` directory).
 local_path_override(
@@ -317,3 +327,13 @@ local_path_override(module_name = "rattle_jsonrpc", path = "crates/rattle-jsonrp
 local_path_override(module_name = "rattle_lz4", path = "crates/rattle-lz4")
 local_path_override(module_name = "rattle_xxhash", path = "crates/rattle-xxhash")
 local_path_override(module_name = "rattle_ring", path = "crates/rattle-ring")
+local_path_override(module_name = "rattle_chacha", path = "crates/rattle-chacha")
+local_path_override(module_name = "rattle_base", path = "crates/rattle-base")
+local_path_override(module_name = "rattle_utf", path = "crates/rattle-utf")
+local_path_override(module_name = "rattle_glob", path = "crates/rattle-glob")
+local_path_override(module_name = "rattle_graph", path = "crates/rattle-graph")
+local_path_override(module_name = "rattle_fsm", path = "crates/rattle-fsm")
+local_path_override(module_name = "rattle_rate", path = "crates/rattle-rate")
+local_path_override(module_name = "rattle_retry", path = "crates/rattle-retry")
+local_path_override(module_name = "rattle_asn1", path = "crates/rattle-asn1")
+local_path_override(module_name = "rattle_bench", path = "crates/rattle-bench")

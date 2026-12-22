@@ -502,3 +502,33 @@
 [submodule "crates/rattle-ring"]
 	path = crates/rattle-ring
 	url = https://github.com/PraxisGrove/rattle-ring.git
+[submodule "crates/rattle-chacha"]
+	path = crates/rattle-chacha
+	url = https://github.com/PraxisGrove/rattle-chacha.git
+[submodule "crates/rattle-base"]
+	path = crates/rattle-base
+	url = https://github.com/PraxisGrove/rattle-base.git
+[submodule "crates/rattle-utf"]
+	path = crates/rattle-utf
+	url = https://github.com/PraxisGrove/rattle-utf.git
+[submodule "crates/rattle-glob"]
+	path = crates/rattle-glob
+	url = https://github.com/PraxisGrove/rattle-glob.git
+[submodule "crates/rattle-graph"]
+	path = crates/rattle-graph
+	url = https://github.com/PraxisGrove/rattle-graph.git
+[submodule "crates/rattle-fsm"]
+	path = crates/rattle-fsm
+	url = https://github.com/PraxisGrove/rattle-fsm.git
+[submodule "crates/rattle-rate"]
+	path = crates/rattle-rate
+	url = https://github.com/PraxisGrove/rattle-rate.git
+[submodule "crates/rattle-retry"]
+	path = crates/rattle-retry
+	url = https://github.com/PraxisGrove/rattle-retry.git
+[submodule "crates/rattle-asn1"]
+	path = crates/rattle-asn1
+	url = https://github.com/PraxisGrove/rattle-asn1.git
+[submodule "crates/rattle-bench"]
+	path = crates/rattle-bench
+	url = https://github.com/PraxisGrove/rattle-bench.git

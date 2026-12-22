@@ -2,7 +2,7 @@
 
 **The Extended Standard Library for the [Rattle](https://github.com/anthropics/rattle) Programming Language (`x86_64-linux`).**
 
-`rattle-stdx` aggregates all **151** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
+`rattle-stdx` aggregates all **161** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
 
 ## Quick Clone
 
@@ -16,7 +16,7 @@ To pull the latest `main` across every submodule:
 git submodule update --remote --merge
 ```
 
-## Included Submodules (`crates/*` — 151 Packages)
+## Included Submodules (`crates/*` — 161 Packages)
 
 | Layer | Submodule | Bazel Alias | Description |
 |---|---|---|---|
@@ -171,6 +171,16 @@ git submodule update --remote --merge
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-lz4`](https://github.com/PraxisGrove/rattle-lz4) | `//:lz4` | LZ4 Block & LZ4 Frame Format v1.6.1 (`0x184D2204`) compression/decompression with `XXH32` header/content checksums |
 | **Systems, Runtime & Verification** | [`crates/rattle-xxhash`](https://github.com/PraxisGrove/rattle-xxhash) | `//:xxhash` | Official `XXH32` and `XXH64` one-shot & streaming high-speed hash functions verified against canonical xxHash test vectors |
 | **Systems, Runtime & Verification** | [`crates/rattle-ring`](https://github.com/PraxisGrove/rattle-ring) | `//:ring` | Consistent hashing & load-balancing suite: Google Jump Consistent Hash, Maglev lookup tables, Rendezvous (HRW) & Virtual-Node Hash Ring |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-chacha`](https://github.com/PraxisGrove/rattle-chacha) | `//:chacha` | RFC 8439 `ChaCha20`, `Poly1305` (exact 130-bit arithmetic), `ChaCha20-Poly1305`, `HChaCha20` & 192-bit nonce `XChaCha20-Poly1305` AEAD |
+| **Formats, Rules, Text & Time** | [`crates/rattle-base`](https://github.com/PraxisGrove/rattle-base) | `//:base` | RFC 4648 Hex/Base32, Base58, ZeroMQ RFC 32 Z85 & BIP-173/BIP-350 `Bech32`/`Bech32m` binary-to-text codec suite |
+| **Formats, Rules, Text & Time** | [`crates/rattle-utf`](https://github.com/PraxisGrove/rattle-utf) | `//:utf` | UTF-8 / UTF-16LE / UTF-16BE / UTF-32 transcoder, BOM detector & RFC 3492 Punycode (`IDNA`) domain label codec |
+| **Formats, Rules, Text & Time** | [`crates/rattle-glob`](https://github.com/PraxisGrove/rattle-glob) | `//:glob` | ReDoS-free $O(N \cdot M)$ Glob (`**` globstar, `*`, `?`, `[a-z]`, `{a,b}` braces) & `.gitignore` negation rule engine |
+| **Systems, Runtime & Verification** | [`crates/rattle-graph`](https://github.com/PraxisGrove/rattle-graph) | `//:graph` | Graph algorithms library: Dijkstra, Bellman-Ford (negative-cycle detection), Tarjan SCC, Kahn TopoSort, Kruskal MST & Dinic Max-Flow |
+| **Systems, Runtime & Verification** | [`crates/rattle-fsm`](https://github.com/PraxisGrove/rattle-fsm) | `//:fsm` | Deterministic Mealy/Moore Finite State Machine, terminal state guards, Graphviz `DOT` exporter & LIFO Compensating Saga orchestrator |
+| **Systems, Runtime & Verification** | [`crates/rattle-rate`](https://github.com/PraxisGrove/rattle-rate) | `//:rate` | Rate limiting & traffic shaping suite: Token Bucket, GCRA, Sliding Window Counter, AIMD Concurrency Limiter & Deficit Round-Robin (DRR) |
+| **Systems, Runtime & Verification** | [`crates/rattle-retry`](https://github.com/PraxisGrove/rattle-retry) | `//:retry` | Resilience patterns library: Exponential Backoff with Full/Equal Jitter, 3-state Circuit Breaker, Bulkhead & Sliding-Window Retry Budget |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-asn1`](https://github.com/PraxisGrove/rattle-asn1) | `//:asn1` | Strict canonical ITU-T X.690 ASN.1 DER TLV encoder/decoder, OID codec, SET ordering & RFC 7468 PEM armor |
+| **Observability** | [`crates/rattle-bench`](https://github.com/PraxisGrove/rattle-bench) | `//:bench` | Microbenchmarking & statistical regression harness: p50/p95/p99/IQR/stddev, Tukey outlier detection, Welch's t-test & Markdown reporter |
 
 ## License
 
