@@ -2,7 +2,7 @@
 
 **The Extended Standard Library for the [Rattle](https://github.com/anthropics/rattle) Programming Language (`x86_64-linux`).**
 
-`rattle-stdx` aggregates all **181** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
+`rattle-stdx` aggregates all **191** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
 
 ## Quick Clone
 
@@ -16,7 +16,7 @@ To pull the latest `main` across every submodule:
 git submodule update --remote --merge
 ```
 
-## Included Submodules (`crates/*` — 181 Packages)
+## Included Submodules (`crates/*` — 191 Packages)
 
 | Layer | Submodule | Bazel Alias | Description |
 |---|---|---|---|
@@ -201,6 +201,16 @@ git submodule update --remote --merge
 | **Formats, Rules, Text & Time** | [`crates/rattle-lexer`](https://github.com/PraxisGrove/rattle-lexer) | `//:lexer` | Compiler & DSL frontend primitives: UTF-8 `Span`, $O(\log L)$ `LineIndex`, zero-copy `Cursor`, `PrattParser` operator-precedence engine & caret `Diagnostic` renderer |
 | **Networking, RPC & Edge** | [`crates/rattle-mime`](https://github.com/PraxisGrove/rattle-mime) | `//:mime` | RFC 2045 / RFC 6838 strict `MediaType`, RFC 7231 HTTP `Accept` quality-factor negotiation, `Quoted-Printable` codec & magic-byte MIME content sniffer |
 | **Math, Stats & Algorithms** | [`crates/rattle-finance`](https://github.com/PraxisGrove/rattle-finance) | `//:finance` | Quantitative technical indicators (`SMA`, `EMA`, `VWAP`, `TWAP`, Bollinger Bands, Wilder `RSI`, `MACD`, `ATR`), order-book microstructure, risk metrics & exact basis-point (`bps`) math |
+| **Systems, Runtime & Verification** | [`crates/rattle-swim`](https://github.com/PraxisGrove/rattle-swim) | `//:swim` | SWIM / Lifeguard decentralized cluster membership, incarnation refutation, suspicion timeouts, gossip piggybacking & binary codec |
+| **Systems, Runtime & Verification** | [`crates/rattle-paxos`](https://github.com/PraxisGrove/rattle-paxos) | `//:paxos` | Single-decree Synod Paxos (`Acceptor`, `Proposer`, `Ballot`) & Multi-Paxos slot-indexed replicated log with prefix commit & compaction |
+| **Systems, Runtime & Verification** | [`crates/rattle-timer`](https://github.com/PraxisGrove/rattle-timer) | `//:timer` | 4-level cascading Varghese & Lauck `TimingWheel` ($O(1)$ schedule/tick across 32-bit horizon) & `PeriodicScheduler` |
+| **Networking, RPC & Edge** | [`crates/rattle-cors`](https://github.com/PraxisGrove/rattle-cors) | `//:cors` | Fetch Standard CORS preflight evaluator, HSTS/CSP security headers & RFC 6265bis `Cookie` / `Set-Cookie` (`__Host-`/`__Secure-`) enforcement |
+| **Networking, RPC & Edge** | [`crates/rattle-sse`](https://github.com/PraxisGrove/rattle-sse) | `//:sse` | WHATWG HTML Server-Sent Events (`text/event-stream`) incremental chunk parser, encoder & `Last-Event-ID` `SseReplayLog` |
+| **Formats, Rules, Text & Time** | [`crates/rattle-i18n`](https://github.com/PraxisGrove/rattle-i18n) | `//:i18n` | BCP 47 `LanguageTag`, RFC 4647 `Accept-Language` negotiation, CLDR cardinal plural rules & locale-aware number grouping |
+| **Systems, Runtime & Verification** | [`crates/rattle-path`](https://github.com/PraxisGrove/rattle-path) | `//:path` | Lexical POSIX path normalization, root-confined `join_confined` traversal guard, `relative_to` & percent-decoded URL path confinement |
+| **Formats, Rules, Text & Time** | [`crates/rattle-dotenv`](https://github.com/PraxisGrove/rattle-dotenv) | `//:dotenv` | `.env` configuration parser with multiline quotes, `${VAR:-default}`/`${VAR:?err}` interpolation, cycle detection & secret redaction |
+| **Networking, RPC & Edge** | [`crates/rattle-hpack`](https://github.com/PraxisGrove/rattle-hpack) | `//:hpack` | Standalone RFC 7541 HPACK HTTP/2 header compression: 61-entry Static Table, FIFO Dynamic Table & Appendix B Huffman codec |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-p256`](https://github.com/PraxisGrove/rattle-p256) | `//:p256` | NIST P-256 (`secp256r1`) elliptic-curve cryptography: SEC1 point compression, ECDH key agreement & RFC 6979 deterministic ECDSA (`ES256`) |
 
 ## License
 

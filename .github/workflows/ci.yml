@@ -11,10 +11,10 @@ permissions:
 
 jobs:
   verify-stdx:
-    name: Verify All 181 Rattle Standard Libraries & AnTT Proofs
+    name: Verify All 191 Rattle Standard Libraries & AnTT Proofs
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout rattle-stdx with all 181 submodules
+      - name: Checkout rattle-stdx with all 191 submodules
         uses: actions/checkout@v4
         with:
           submodules: recursive
@@ -26,7 +26,7 @@ jobs:
           no_cache_antt: "true"
           run_bazel_graph: "true"
 
-      - name: Verify All 181 Submodule AnTT Formal Proof Suites (Fast + Aeneas-Proved Kernels)
+      - name: Verify All 191 Submodule AnTT Formal Proof Suites (Fast + Aeneas-Proved Kernels)
         run: |
           set -euo pipefail
           DEST="/tmp/rattle-antt-toolchain"
@@ -41,4 +41,4 @@ jobs:
             COUNT=$((COUNT + 1))
           done
           echo "Verified AnTT + Aeneas-proved kernel proofs across $COUNT submodules!"
-          test "$COUNT" = "181"
+          test "$COUNT" = "191"

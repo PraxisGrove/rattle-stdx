@@ -592,3 +592,33 @@
 [submodule "crates/rattle-finance"]
 	path = crates/rattle-finance
 	url = https://github.com/PraxisGrove/rattle-finance.git
+[submodule "crates/rattle-swim"]
+	path = crates/rattle-swim
+	url = https://github.com/PraxisGrove/rattle-swim.git
+[submodule "crates/rattle-paxos"]
+	path = crates/rattle-paxos
+	url = https://github.com/PraxisGrove/rattle-paxos.git
+[submodule "crates/rattle-timer"]
+	path = crates/rattle-timer
+	url = https://github.com/PraxisGrove/rattle-timer.git
+[submodule "crates/rattle-cors"]
+	path = crates/rattle-cors
+	url = https://github.com/PraxisGrove/rattle-cors.git
+[submodule "crates/rattle-sse"]
+	path = crates/rattle-sse
+	url = https://github.com/PraxisGrove/rattle-sse.git
+[submodule "crates/rattle-i18n"]
+	path = crates/rattle-i18n
+	url = https://github.com/PraxisGrove/rattle-i18n.git
+[submodule "crates/rattle-path"]
+	path = crates/rattle-path
+	url = https://github.com/PraxisGrove/rattle-path.git
+[submodule "crates/rattle-dotenv"]
+	path = crates/rattle-dotenv
+	url = https://github.com/PraxisGrove/rattle-dotenv.git
+[submodule "crates/rattle-hpack"]
+	path = crates/rattle-hpack
+	url = https://github.com/PraxisGrove/rattle-hpack.git
+[submodule "crates/rattle-p256"]
+	path = crates/rattle-p256
+	url = https://github.com/PraxisGrove/rattle-p256.git
