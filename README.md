@@ -2,7 +2,7 @@
 
 **The Extended Standard Library for the [Rattle](https://github.com/anthropics/rattle) Programming Language (`x86_64-linux`).**
 
-`rattle-stdx` aggregates all **211** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
+`rattle-stdx` aggregates all **221** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
 
 ## Quick Clone
 
@@ -16,7 +16,7 @@ To pull the latest `main` across every submodule:
 git submodule update --remote --merge
 ```
 
-## Included Submodules (`crates/*` — 211 Packages)
+## Included Submodules (`crates/*` — 221 Packages)
 
 | Layer | Submodule | Bazel Alias | Description |
 |---|---|---|---|
@@ -231,6 +231,16 @@ git submodule update --remote --merge
 | **Data, Storage & Protocols** | [`crates/rattle-suffix`](https://github.com/PraxisGrove/rattle-suffix) | `//:suffix` | Prefix-doubling `SuffixArray`, Kasai $O(N)$ `LCP` array, longest repeated substring & $O(M)$ backward-search `FmIndex` |
 | **Data, Storage & Protocols** | [`crates/rattle-rope`](https://github.com/PraxisGrove/rattle-rope) | `//:rope` | Tree-structured UTF-8 `Rope` ($O(\log N)$ split/concat/insert/delete) & append-only undo/redo `PieceTable` |
 | **Systems, Runtime & Verification** | [`crates/rattle-actor`](https://github.com/PraxisGrove/rattle-actor) | `//:actor` | Deterministic in-process `ActorSystem` with bounded FIFO mailboxes, dead letters & Erlang/OTP `Supervisor` restart trees |
+| **Formats, Rules, Text & Time** | [`crates/rattle-pdf`](https://github.com/PraxisGrove/rattle-pdf) | `//:pdf` | PDF 1.4 (`%PDF-1.4`) multi-page vector, text & table document writer with exact `xref` table & structural verifier |
+| **Formats, Rules, Text & Time** | [`crates/rattle-rss`](https://github.com/PraxisGrove/rattle-rss) | `//:rss` | RSS 2.0 & RFC 4287 Atom 1.0 XML syndication feed generator, entity escaper & round-trip entry parser |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-ed25519`](https://github.com/PraxisGrove/rattle-ed25519) | `//:ed25519` | Standalone RFC 8032 `Ed25519` twisted Edwards curve signing & strict verification (RFC 8032 §7.1 verified) |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-x25519`](https://github.com/PraxisGrove/rattle-x25519) | `//:x25519` | Standalone RFC 7748 `X25519` constant-time Montgomery ladder ECDH with low-order rejection (RFC 7748 §5.2 verified) |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-scrypt`](https://github.com/PraxisGrove/rattle-scrypt) | `//:scrypt` | RFC 7914 `scrypt` memory-hard KDF (`Salsa20/8`, `BlockMix`, `ROMix`, `PBKDF2-SHA256`, RFC 7914 §12 verified) |
+| **Networking & Wire Protocols** | [`crates/rattle-dtls`](https://github.com/PraxisGrove/rattle-dtls) | `//:dtls` | RFC 6347 / RFC 9147 DTLS record framing, 64-bit sliding anti-replay window, stateless cookies & fragment reassembly |
+| **Systems, Runtime & Verification** | [`crates/rattle-pe`](https://github.com/PraxisGrove/rattle-pe) | `//:pe` | Microsoft PE/COFF (`MZ` / `PE\0\0` PE32+) executable & DLL parser, builder, RVA mapper & checksum verifier |
+| **Networking & Wire Protocols** | [`crates/rattle-geoip`](https://github.com/PraxisGrove/rattle-geoip) | `//:geoip` | IPv4/IPv6 CIDR Longest-Prefix-Match binary radix trie (`PrefixTrie4`, `PrefixTrie6`) for GeoIP, ASN & geofencing |
+| **Systems, Runtime & Verification** | [`crates/rattle-circuit`](https://github.com/PraxisGrove/rattle-circuit) | `//:circuit` | Fault-isolation `CircuitBreaker` (`Closed`/`Open`/`HalfOpen`), `Bulkhead` concurrency isolator & EWMA `AdaptiveTimeout` |
+| **Data, Storage & Protocols** | [`crates/rattle-fenwick`](https://github.com/PraxisGrove/rattle-fenwick) | `//:fenwick` | Binary Indexed Tree (`FenwickTree` + binary-lifting `lower_bound`) & lazy-propagation `LazySegmentTree` |
 
 ## License
 

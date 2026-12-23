@@ -682,3 +682,33 @@
 [submodule "crates/rattle-actor"]
 	path = crates/rattle-actor
 	url = https://github.com/PraxisGrove/rattle-actor.git
+[submodule "crates/rattle-pdf"]
+	path = crates/rattle-pdf
+	url = https://github.com/PraxisGrove/rattle-pdf.git
+[submodule "crates/rattle-rss"]
+	path = crates/rattle-rss
+	url = https://github.com/PraxisGrove/rattle-rss.git
+[submodule "crates/rattle-ed25519"]
+	path = crates/rattle-ed25519
+	url = https://github.com/PraxisGrove/rattle-ed25519.git
+[submodule "crates/rattle-x25519"]
+	path = crates/rattle-x25519
+	url = https://github.com/PraxisGrove/rattle-x25519.git
+[submodule "crates/rattle-scrypt"]
+	path = crates/rattle-scrypt
+	url = https://github.com/PraxisGrove/rattle-scrypt.git
+[submodule "crates/rattle-dtls"]
+	path = crates/rattle-dtls
+	url = https://github.com/PraxisGrove/rattle-dtls.git
+[submodule "crates/rattle-pe"]
+	path = crates/rattle-pe
+	url = https://github.com/PraxisGrove/rattle-pe.git
+[submodule "crates/rattle-geoip"]
+	path = crates/rattle-geoip
+	url = https://github.com/PraxisGrove/rattle-geoip.git
+[submodule "crates/rattle-circuit"]
+	path = crates/rattle-circuit
+	url = https://github.com/PraxisGrove/rattle-circuit.git
+[submodule "crates/rattle-fenwick"]
+	path = crates/rattle-fenwick
+	url = https://github.com/PraxisGrove/rattle-fenwick.git
