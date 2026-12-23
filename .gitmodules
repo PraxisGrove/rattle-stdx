@@ -652,3 +652,33 @@
 [submodule "crates/rattle-metrics"]
 	path = crates/rattle-metrics
 	url = https://github.com/PraxisGrove/rattle-metrics.git
+[submodule "crates/rattle-blake2"]
+	path = crates/rattle-blake2
+	url = https://github.com/PraxisGrove/rattle-blake2.git
+[submodule "crates/rattle-srp"]
+	path = crates/rattle-srp
+	url = https://github.com/PraxisGrove/rattle-srp.git
+[submodule "crates/rattle-png"]
+	path = crates/rattle-png
+	url = https://github.com/PraxisGrove/rattle-png.git
+[submodule "crates/rattle-qr"]
+	path = crates/rattle-qr
+	url = https://github.com/PraxisGrove/rattle-qr.git
+[submodule "crates/rattle-svg"]
+	path = crates/rattle-svg
+	url = https://github.com/PraxisGrove/rattle-svg.git
+[submodule "crates/rattle-nlp"]
+	path = crates/rattle-nlp
+	url = https://github.com/PraxisGrove/rattle-nlp.git
+[submodule "crates/rattle-opt"]
+	path = crates/rattle-opt
+	url = https://github.com/PraxisGrove/rattle-opt.git
+[submodule "crates/rattle-suffix"]
+	path = crates/rattle-suffix
+	url = https://github.com/PraxisGrove/rattle-suffix.git
+[submodule "crates/rattle-rope"]
+	path = crates/rattle-rope
+	url = https://github.com/PraxisGrove/rattle-rope.git
+[submodule "crates/rattle-actor"]
+	path = crates/rattle-actor
+	url = https://github.com/PraxisGrove/rattle-actor.git

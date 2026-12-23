@@ -1,10 +1,10 @@
 # SPDX-License-Identifier: Apache-2.0
 
-"""rattle-stdx: Unified Bazel umbrella workspace aggregating all 201 PraxisGrove Rattle extended standard libraries via Git submodules."""
+"""rattle-stdx: Unified Bazel umbrella workspace aggregating all 211 PraxisGrove Rattle extended standard libraries via Git submodules."""
 
 module(
     name = "rattle_stdx",
-    version = "2.0.0",
+    version = "2.1.0",
 )
 
 bazel_dep(name = "rattle")
@@ -209,6 +209,16 @@ bazel_dep(name = "rattle_peg", version = "0.1.0")
 bazel_dep(name = "rattle_sdp", version = "0.1.0")
 bazel_dep(name = "rattle_ical", version = "0.1.0")
 bazel_dep(name = "rattle_metrics", version = "0.1.0")
+bazel_dep(name = "rattle_blake2", version = "0.1.0")
+bazel_dep(name = "rattle_srp", version = "0.1.0")
+bazel_dep(name = "rattle_png", version = "0.1.0")
+bazel_dep(name = "rattle_qr", version = "0.1.0")
+bazel_dep(name = "rattle_svg", version = "0.1.0")
+bazel_dep(name = "rattle_nlp", version = "0.1.0")
+bazel_dep(name = "rattle_opt", version = "0.1.0")
+bazel_dep(name = "rattle_suffix", version = "0.1.0")
+bazel_dep(name = "rattle_rope", version = "0.1.0")
+bazel_dep(name = "rattle_actor", version = "0.1.0")
 
 # Point `rattle` at your local anthropics/rattle toolchain checkout (`rattle/` directory).
 local_path_override(
@@ -417,3 +427,13 @@ local_path_override(module_name = "rattle_peg", path = "crates/rattle-peg")
 local_path_override(module_name = "rattle_sdp", path = "crates/rattle-sdp")
 local_path_override(module_name = "rattle_ical", path = "crates/rattle-ical")
 local_path_override(module_name = "rattle_metrics", path = "crates/rattle-metrics")
+local_path_override(module_name = "rattle_blake2", path = "crates/rattle-blake2")
+local_path_override(module_name = "rattle_srp", path = "crates/rattle-srp")
+local_path_override(module_name = "rattle_png", path = "crates/rattle-png")
+local_path_override(module_name = "rattle_qr", path = "crates/rattle-qr")
+local_path_override(module_name = "rattle_svg", path = "crates/rattle-svg")
+local_path_override(module_name = "rattle_nlp", path = "crates/rattle-nlp")
+local_path_override(module_name = "rattle_opt", path = "crates/rattle-opt")
+local_path_override(module_name = "rattle_suffix", path = "crates/rattle-suffix")
+local_path_override(module_name = "rattle_rope", path = "crates/rattle-rope")
+local_path_override(module_name = "rattle_actor", path = "crates/rattle-actor")

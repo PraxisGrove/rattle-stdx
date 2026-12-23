@@ -2,7 +2,7 @@
 
 **The Extended Standard Library for the [Rattle](https://github.com/anthropics/rattle) Programming Language (`x86_64-linux`).**
 
-`rattle-stdx` aggregates all **201** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
+`rattle-stdx` aggregates all **211** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
 
 ## Quick Clone
 
@@ -16,7 +16,7 @@ To pull the latest `main` across every submodule:
 git submodule update --remote --merge
 ```
 
-## Included Submodules (`crates/*` — 201 Packages)
+## Included Submodules (`crates/*` — 211 Packages)
 
 | Layer | Submodule | Bazel Alias | Description |
 |---|---|---|---|
@@ -221,6 +221,16 @@ git submodule update --remote --merge
 | **Networking, RPC & Edge** | [`crates/rattle-sdp`](https://github.com/PraxisGrove/rattle-sdp) | `//:sdp` | RFC 8866 Session Description Protocol (`SDP`), RFC 8445 ICE candidates & RFC 3264 Offer/Answer RTP codec negotiation |
 | **Formats, Rules, Text & Time** | [`crates/rattle-ical`](https://github.com/PraxisGrove/rattle-ical) | `//:ical` | RFC 5545 iCalendar (`.ics`) unfolding parser/serializer, `RRULE` recurrence expansion & RFC 6350 vCard (`.vcf`) codec |
 | **Systems, Runtime & Verification** | [`crates/rattle-metrics`](https://github.com/PraxisGrove/rattle-metrics) | `//:metrics` | OpenMetrics 1.0 / Prometheus `MetricsRegistry` (`Counter`, `Gauge`, cumulative `Histogram` + `+Inf`) & exposition scraper parser |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-blake2`](https://github.com/PraxisGrove/rattle-blake2) | `//:blake2` | RFC 7693 `BLAKE2b` (64-bit) & `BLAKE2s` (32-bit) variable-length hash, keyed MAC & incremental streaming states |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-srp`](https://github.com/PraxisGrove/rattle-srp) | `//:srp` | RFC 5054 / RFC 2945 `SRP-6a` zero-knowledge password-authenticated key exchange (1024-bit safe prime group, mutual `M1`/`M2`) |
+| **Formats, Rules, Text & Time** | [`crates/rattle-png`](https://github.com/PraxisGrove/rattle-png) | `//:png` | RFC 2083 PNG lossless RGBA8/RGB8 encoder & decoder with CRC-32, RFC 1950 zlib & all 5 scanline filters (`Paeth`) |
+| **Formats, Rules, Text & Time** | [`crates/rattle-qr`](https://github.com/PraxisGrove/rattle-qr) | `//:qr` | ISO/IEC 18004 QR Code matrix encoder (Versions 1-6 Level M, GF(256) Reed-Solomon, 8-mask penalty, SVG & ASCII) |
+| **Formats, Rules, Text & Time** | [`crates/rattle-svg`](https://github.com/PraxisGrove/rattle-svg) | `//:svg` | Declarative XSS-safe SVG 2.0 vector builder, sparkline & institutional OHLCV Candlestick K-line chart renderer |
+| **Math, Stats & Algorithms** | [`crates/rattle-nlp`](https://github.com/PraxisGrove/rattle-nlp) | `//:nlp` | Porter stemmer, American Soundex, `TfIdfCorpus` cosine ranker, Jaccard similarity, KMP & Boyer-Moore-Horspool search |
+| **Math, Stats & Algorithms** | [`crates/rattle-opt`](https://github.com/PraxisGrove/rattle-opt) | `//:opt` | Numerical optimization & LP: Brent 1D root finder, Golden-Section, Armijo Gradient Descent, Nelder-Mead & Simplex LP |
+| **Data, Storage & Protocols** | [`crates/rattle-suffix`](https://github.com/PraxisGrove/rattle-suffix) | `//:suffix` | Prefix-doubling `SuffixArray`, Kasai $O(N)$ `LCP` array, longest repeated substring & $O(M)$ backward-search `FmIndex` |
+| **Data, Storage & Protocols** | [`crates/rattle-rope`](https://github.com/PraxisGrove/rattle-rope) | `//:rope` | Tree-structured UTF-8 `Rope` ($O(\log N)$ split/concat/insert/delete) & append-only undo/redo `PieceTable` |
+| **Systems, Runtime & Verification** | [`crates/rattle-actor`](https://github.com/PraxisGrove/rattle-actor) | `//:actor` | Deterministic in-process `ActorSystem` with bounded FIFO mailboxes, dead letters & Erlang/OTP `Supervisor` restart trees |
 
 ## License
 
