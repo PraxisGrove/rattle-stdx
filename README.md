@@ -2,7 +2,7 @@
 
 **The Extended Standard Library for the [Rattle](https://github.com/anthropics/rattle) Programming Language (`x86_64-linux`).**
 
-`rattle-stdx` aggregates all **231** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
+`rattle-stdx` aggregates all **241** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
 
 ## Quick Clone
 
@@ -16,7 +16,7 @@ To pull the latest `main` across every submodule:
 git submodule update --remote --merge
 ```
 
-## Included Submodules (`crates/*` — 231 Packages)
+## Included Submodules (`crates/*` — 241 Packages)
 
 | Layer | Submodule | Bazel Alias | Description |
 |---|---|---|---|
@@ -251,6 +251,16 @@ git submodule update --remote --merge
 | **Math, Stats & Algorithms** | [`crates/rattle-sparse`](https://github.com/PraxisGrove/rattle-sparse) | `//:sparse` | Sparse matrix algebra (`CooMatrix`, `CsrMatrix` `spmv`/`transpose`/`spmm`) & Conjugate Gradient SPD solver |
 | **Data, Storage & Protocols** | [`crates/rattle-treap`](https://github.com/PraxisGrove/rattle-treap) | `//:treap` | Randomized order-statistic `TreapSet` (`kth`, `rank`, `range_count`) & lazy range-reversing `ImplicitTreap` |
 | **Math, Stats & Algorithms** | [`crates/rattle-lca`](https://github.com/PraxisGrove/rattle-lca) | `//:lca` | $O(1)$ Static RMQ `SparseTable` (min/max) & $O(\log N)$ Binary-Lifting `LcaTree` (LCA, distance, $k$-th ancestor) |
+| **Formats, Rules, Text & Time** | [`crates/rattle-jcs`](https://github.com/PraxisGrove/rattle-jcs) | `//:jcs` | RFC 8785 JSON Canonicalization Scheme (JCS), RFC 6901 JSON Pointer & atomic RFC 6902 JSON Patch |
+| **Formats, Rules, Text & Time** | [`crates/rattle-ndjson`](https://github.com/PraxisGrove/rattle-ndjson) | `//:ndjson` | Streaming NDJSON (`.jsonl`) chunked decoder & RFC 7464 JSON Text Sequences (`0x1E` RS framing) |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-xchacha`](https://github.com/PraxisGrove/rattle-xchacha) | `//:xchacha` | CFRG `HChaCha20` & 192-bit extended-nonce `XChaCha20-Poly1305` authenticated encryption (CFRG vector verified) |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-cmac`](https://github.com/PraxisGrove/rattle-cmac) | `//:cmac` | RFC 4493 / NIST SP 800-38B `AES-128-CMAC` & `AES-256-CMAC` with `K1`/`K2` subkeys (all 4 RFC 4493 vectors) |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-bech32`](https://github.com/PraxisGrove/rattle-bech32) | `//:bech32` | BIP-173 `Bech32` & BIP-350 `Bech32m` GF(32) polymod codec and SegWit v0/v1+ Taproot address encoder/decoder |
+| **Formats, Rules, Text & Time** | [`crates/rattle-bmp`](https://github.com/PraxisGrove/rattle-bmp) | `//:bmp` | Windows/OS2 BMP (`BM` BITMAPINFOHEADER) lossless 24-bit/32-bit raster codec & nearest-neighbor resizer |
+| **Formats, Rules, Text & Time** | [`crates/rattle-midi`](https://github.com/PraxisGrove/rattle-midi) | `//:midi` | Standard MIDI File (SMF Format 0/1 `MThd`/`MTrk`) VLQ delta-time & running-status event codec |
+| **Math, Stats & Algorithms** | [`crates/rattle-flow`](https://github.com/PraxisGrove/rattle-flow) | `//:flow` | Dinic's $O(V^2 E)$ Max-Flow, $s$-$t$ Min-Cut & SPFA Min-Cost Max-Flow liquidity allocation solver |
+| **Math, Stats & Algorithms** | [`crates/rattle-bvh`](https://github.com/PraxisGrove/rattle-bvh) | `//:bvh` | Flat-arena 3D Bounding Volume Hierarchy (`Bvh3`), `Aabb3` overlap queries & slab `Ray3` nearest ray-caster |
+| **Systems, Runtime & Verification** | [`crates/rattle-ecs`](https://github.com/PraxisGrove/rattle-ecs) | `//:ecs` | ABA-safe generational `EntityAllocator`, $O(1)$ swap-remove `SparseSet<T>` & multi-component ECS `join2` |
 
 ## License
 

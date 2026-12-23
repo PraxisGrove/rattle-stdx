@@ -742,3 +742,33 @@
 [submodule "crates/rattle-lca"]
 	path = crates/rattle-lca
 	url = https://github.com/PraxisGrove/rattle-lca.git
+[submodule "crates/rattle-jcs"]
+	path = crates/rattle-jcs
+	url = https://github.com/PraxisGrove/rattle-jcs.git
+[submodule "crates/rattle-ndjson"]
+	path = crates/rattle-ndjson
+	url = https://github.com/PraxisGrove/rattle-ndjson.git
+[submodule "crates/rattle-xchacha"]
+	path = crates/rattle-xchacha
+	url = https://github.com/PraxisGrove/rattle-xchacha.git
+[submodule "crates/rattle-cmac"]
+	path = crates/rattle-cmac
+	url = https://github.com/PraxisGrove/rattle-cmac.git
+[submodule "crates/rattle-bech32"]
+	path = crates/rattle-bech32
+	url = https://github.com/PraxisGrove/rattle-bech32.git
+[submodule "crates/rattle-bmp"]
+	path = crates/rattle-bmp
+	url = https://github.com/PraxisGrove/rattle-bmp.git
+[submodule "crates/rattle-midi"]
+	path = crates/rattle-midi
+	url = https://github.com/PraxisGrove/rattle-midi.git
+[submodule "crates/rattle-flow"]
+	path = crates/rattle-flow
+	url = https://github.com/PraxisGrove/rattle-flow.git
+[submodule "crates/rattle-bvh"]
+	path = crates/rattle-bvh
+	url = https://github.com/PraxisGrove/rattle-bvh.git
+[submodule "crates/rattle-ecs"]
+	path = crates/rattle-ecs
+	url = https://github.com/PraxisGrove/rattle-ecs.git
