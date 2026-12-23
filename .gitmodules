@@ -622,3 +622,33 @@
 [submodule "crates/rattle-p256"]
 	path = crates/rattle-p256
 	url = https://github.com/PraxisGrove/rattle-p256.git
+[submodule "crates/rattle-rsa"]
+	path = crates/rattle-rsa
+	url = https://github.com/PraxisGrove/rattle-rsa.git
+[submodule "crates/rattle-siv"]
+	path = crates/rattle-siv
+	url = https://github.com/PraxisGrove/rattle-siv.git
+[submodule "crates/rattle-rans"]
+	path = crates/rattle-rans
+	url = https://github.com/PraxisGrove/rattle-rans.git
+[submodule "crates/rattle-kdtree"]
+	path = crates/rattle-kdtree
+	url = https://github.com/PraxisGrove/rattle-kdtree.git
+[submodule "crates/rattle-dsu"]
+	path = crates/rattle-dsu
+	url = https://github.com/PraxisGrove/rattle-dsu.git
+[submodule "crates/rattle-sat"]
+	path = crates/rattle-sat
+	url = https://github.com/PraxisGrove/rattle-sat.git
+[submodule "crates/rattle-peg"]
+	path = crates/rattle-peg
+	url = https://github.com/PraxisGrove/rattle-peg.git
+[submodule "crates/rattle-sdp"]
+	path = crates/rattle-sdp
+	url = https://github.com/PraxisGrove/rattle-sdp.git
+[submodule "crates/rattle-ical"]
+	path = crates/rattle-ical
+	url = https://github.com/PraxisGrove/rattle-ical.git
+[submodule "crates/rattle-metrics"]
+	path = crates/rattle-metrics
+	url = https://github.com/PraxisGrove/rattle-metrics.git

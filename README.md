@@ -2,7 +2,7 @@
 
 **The Extended Standard Library for the [Rattle](https://github.com/anthropics/rattle) Programming Language (`x86_64-linux`).**
 
-`rattle-stdx` aggregates all **191** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
+`rattle-stdx` aggregates all **201** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
 
 ## Quick Clone
 
@@ -16,7 +16,7 @@ To pull the latest `main` across every submodule:
 git submodule update --remote --merge
 ```
 
-## Included Submodules (`crates/*` — 191 Packages)
+## Included Submodules (`crates/*` — 201 Packages)
 
 | Layer | Submodule | Bazel Alias | Description |
 |---|---|---|---|
@@ -211,6 +211,16 @@ git submodule update --remote --merge
 | **Formats, Rules, Text & Time** | [`crates/rattle-dotenv`](https://github.com/PraxisGrove/rattle-dotenv) | `//:dotenv` | `.env` configuration parser with multiline quotes, `${VAR:-default}`/`${VAR:?err}` interpolation, cycle detection & secret redaction |
 | **Networking, RPC & Edge** | [`crates/rattle-hpack`](https://github.com/PraxisGrove/rattle-hpack) | `//:hpack` | Standalone RFC 7541 HPACK HTTP/2 header compression: 61-entry Static Table, FIFO Dynamic Table & Appendix B Huffman codec |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-p256`](https://github.com/PraxisGrove/rattle-p256) | `//:p256` | NIST P-256 (`secp256r1`) elliptic-curve cryptography: SEC1 point compression, ECDH key agreement & RFC 6979 deterministic ECDSA (`ES256`) |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-rsa`](https://github.com/PraxisGrove/rattle-rsa) | `//:rsa` | Arbitrary-precision `BigUint` & RFC 8017 RSA (`RSASSA-PKCS1-v1_5`, `RSASSA-PSS`, `RSAES-OAEP-SHA256`, `MGF1-SHA256`) |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-siv`](https://github.com/PraxisGrove/rattle-siv) | `//:siv` | RFC 5297 `AES-128-SIV` deterministic nonce-misuse-resistant AEAD, `S2V` PRF & NIST SP 800-38B `AES-CMAC` |
+| **Formats, Rules, Text & Time** | [`crates/rattle-rans`](https://github.com/PraxisGrove/rattle-rans) | `//:rans` | Range Asymmetric Numeral Systems (`rANS`) entropy coder, Burrows-Wheeler Transform (`BWT`) & Move-To-Front (`MTF`) pipeline |
+| **Math, Stats & Algorithms** | [`crates/rattle-kdtree`](https://github.com/PraxisGrove/rattle-kdtree) | `//:kdtree` | Multi-dimensional arena-indexed `KdTree` ($k$-NN & radius search) and 2D spatial `QuadTree` rectangular range index |
+| **Math, Stats & Algorithms** | [`crates/rattle-dsu`](https://github.com/PraxisGrove/rattle-dsu) | `//:dsu` | Disjoint-Set Union (`DisjointSet`), weighted potential difference-constraint `WeightedDsu` & snapshot `RollbackDsu` |
+| **Math, Stats & Algorithms** | [`crates/rattle-sat`](https://github.com/PraxisGrove/rattle-sat) | `//:sat` | DPLL Boolean SAT solver with unit propagation & DIMACS CNF parser, plus $O(V+E)$ Tarjan SCC `TwoSat` solver |
+| **Formats, Rules, Text & Time** | [`crates/rattle-peg`](https://github.com/PraxisGrove/rattle-peg) | `//:peg` | Memoized Packrat Parsing Expression Grammar (`PEG`) engine with lookahead (`And`/`Not`) & structured `ParseNode` tree |
+| **Networking, RPC & Edge** | [`crates/rattle-sdp`](https://github.com/PraxisGrove/rattle-sdp) | `//:sdp` | RFC 8866 Session Description Protocol (`SDP`), RFC 8445 ICE candidates & RFC 3264 Offer/Answer RTP codec negotiation |
+| **Formats, Rules, Text & Time** | [`crates/rattle-ical`](https://github.com/PraxisGrove/rattle-ical) | `//:ical` | RFC 5545 iCalendar (`.ics`) unfolding parser/serializer, `RRULE` recurrence expansion & RFC 6350 vCard (`.vcf`) codec |
+| **Systems, Runtime & Verification** | [`crates/rattle-metrics`](https://github.com/PraxisGrove/rattle-metrics) | `//:metrics` | OpenMetrics 1.0 / Prometheus `MetricsRegistry` (`Counter`, `Gauge`, cumulative `Histogram` + `+Inf`) & exposition scraper parser |
 
 ## License
 
