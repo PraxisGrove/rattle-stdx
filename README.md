@@ -2,7 +2,7 @@
 
 **The Extended Standard Library for the [Rattle](https://github.com/anthropics/rattle) Programming Language (`x86_64-linux`).**
 
-`rattle-stdx` aggregates all **221** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
+`rattle-stdx` aggregates all **231** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
 
 ## Quick Clone
 
@@ -16,7 +16,7 @@ To pull the latest `main` across every submodule:
 git submodule update --remote --merge
 ```
 
-## Included Submodules (`crates/*` — 221 Packages)
+## Included Submodules (`crates/*` — 231 Packages)
 
 | Layer | Submodule | Bazel Alias | Description |
 |---|---|---|---|
@@ -241,6 +241,16 @@ git submodule update --remote --merge
 | **Networking & Wire Protocols** | [`crates/rattle-geoip`](https://github.com/PraxisGrove/rattle-geoip) | `//:geoip` | IPv4/IPv6 CIDR Longest-Prefix-Match binary radix trie (`PrefixTrie4`, `PrefixTrie6`) for GeoIP, ASN & geofencing |
 | **Systems, Runtime & Verification** | [`crates/rattle-circuit`](https://github.com/PraxisGrove/rattle-circuit) | `//:circuit` | Fault-isolation `CircuitBreaker` (`Closed`/`Open`/`HalfOpen`), `Bulkhead` concurrency isolator & EWMA `AdaptiveTimeout` |
 | **Data, Storage & Protocols** | [`crates/rattle-fenwick`](https://github.com/PraxisGrove/rattle-fenwick) | `//:fenwick` | Binary Indexed Tree (`FenwickTree` + binary-lifting `lower_bound`) & lazy-propagation `LazySegmentTree` |
+| **Formats, Rules, Text & Time** | [`crates/rattle-sitemap`](https://github.com/PraxisGrove/rattle-sitemap) | `//:sitemap` | RFC 9309 `robots.txt` longest-match evaluator & sitemaps.org XML `<urlset>` / `<sitemapindex>` builder |
+| **Networking & Wire Protocols** | [`crates/rattle-problem`](https://github.com/PraxisGrove/rattle-problem) | `//:problem` | RFC 9457 `application/problem+json` HTTP errors, RFC 8288 Web `Link` pagination & RFC 9110 `ETag` matching |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-siphash`](https://github.com/PraxisGrove/rattle-siphash) | `//:siphash` | Aumasson-Bernstein `SipHash-2-4` & `SipHash-1-3` HashDoS-resistant 64-bit / 128-bit keyed PRF (official vectors) |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-poly1305`](https://github.com/PraxisGrove/rattle-poly1305) | `//:poly1305` | Standalone RFC 8439 `Poly1305` 130-bit one-time authenticator & streaming MAC (RFC 8439 §2.5.2 verified) |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-ripemd160`](https://github.com/PraxisGrove/rattle-ripemd160) | `//:ripemd160` | ISO/IEC 10118-3 `RIPEMD-160` streaming cryptographic hash & Web3 `Hash160` (official test vectors) |
+| **Systems, Runtime & Verification** | [`crates/rattle-macho`](https://github.com/PraxisGrove/rattle-macho) | `//:macho` | Apple Mach-O 64-bit (`0xFEEDFACF`) & Universal Fat (`0xCAFEBABE`) executable parser & minimal builder |
+| **Formats, Rules, Text & Time** | [`crates/rattle-wav`](https://github.com/PraxisGrove/rattle-wav) | `//:wav` | RIFF/WAVE (`.wav`) PCM16 audio encoder, decoder, sine probe tone synthesis & RMS/peak/ZCR DSP metrics |
+| **Math, Stats & Algorithms** | [`crates/rattle-sparse`](https://github.com/PraxisGrove/rattle-sparse) | `//:sparse` | Sparse matrix algebra (`CooMatrix`, `CsrMatrix` `spmv`/`transpose`/`spmm`) & Conjugate Gradient SPD solver |
+| **Data, Storage & Protocols** | [`crates/rattle-treap`](https://github.com/PraxisGrove/rattle-treap) | `//:treap` | Randomized order-statistic `TreapSet` (`kth`, `rank`, `range_count`) & lazy range-reversing `ImplicitTreap` |
+| **Math, Stats & Algorithms** | [`crates/rattle-lca`](https://github.com/PraxisGrove/rattle-lca) | `//:lca` | $O(1)$ Static RMQ `SparseTable` (min/max) & $O(\log N)$ Binary-Lifting `LcaTree` (LCA, distance, $k$-th ancestor) |
 
 ## License
 

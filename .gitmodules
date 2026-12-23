@@ -712,3 +712,33 @@
 [submodule "crates/rattle-fenwick"]
 	path = crates/rattle-fenwick
 	url = https://github.com/PraxisGrove/rattle-fenwick.git
+[submodule "crates/rattle-sitemap"]
+	path = crates/rattle-sitemap
+	url = https://github.com/PraxisGrove/rattle-sitemap.git
+[submodule "crates/rattle-problem"]
+	path = crates/rattle-problem
+	url = https://github.com/PraxisGrove/rattle-problem.git
+[submodule "crates/rattle-siphash"]
+	path = crates/rattle-siphash
+	url = https://github.com/PraxisGrove/rattle-siphash.git
+[submodule "crates/rattle-poly1305"]
+	path = crates/rattle-poly1305
+	url = https://github.com/PraxisGrove/rattle-poly1305.git
+[submodule "crates/rattle-ripemd160"]
+	path = crates/rattle-ripemd160
+	url = https://github.com/PraxisGrove/rattle-ripemd160.git
+[submodule "crates/rattle-macho"]
+	path = crates/rattle-macho
+	url = https://github.com/PraxisGrove/rattle-macho.git
+[submodule "crates/rattle-wav"]
+	path = crates/rattle-wav
+	url = https://github.com/PraxisGrove/rattle-wav.git
+[submodule "crates/rattle-sparse"]
+	path = crates/rattle-sparse
+	url = https://github.com/PraxisGrove/rattle-sparse.git
+[submodule "crates/rattle-treap"]
+	path = crates/rattle-treap
+	url = https://github.com/PraxisGrove/rattle-treap.git
+[submodule "crates/rattle-lca"]
+	path = crates/rattle-lca
+	url = https://github.com/PraxisGrove/rattle-lca.git
