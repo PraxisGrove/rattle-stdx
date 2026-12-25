@@ -802,3 +802,33 @@
 [submodule "crates/rattle-datalog"]
 	path = crates/rattle-datalog
 	url = https://github.com/PraxisGrove/rattle-datalog.git
+[submodule "crates/rattle-securitytxt"]
+	path = crates/rattle-securitytxt
+	url = https://github.com/PraxisGrove/rattle-securitytxt.git
+[submodule "crates/rattle-stomp"]
+	path = crates/rattle-stomp
+	url = https://github.com/PraxisGrove/rattle-stomp.git
+[submodule "crates/rattle-sha2"]
+	path = crates/rattle-sha2
+	url = https://github.com/PraxisGrove/rattle-sha2.git
+[submodule "crates/rattle-ccm"]
+	path = crates/rattle-ccm
+	url = https://github.com/PraxisGrove/rattle-ccm.git
+[submodule "crates/rattle-cid"]
+	path = crates/rattle-cid
+	url = https://github.com/PraxisGrove/rattle-cid.git
+[submodule "crates/rattle-qoi"]
+	path = crates/rattle-qoi
+	url = https://github.com/PraxisGrove/rattle-qoi.git
+[submodule "crates/rattle-sexp"]
+	path = crates/rattle-sexp
+	url = https://github.com/PraxisGrove/rattle-sexp.git
+[submodule "crates/rattle-kalman"]
+	path = crates/rattle-kalman
+	url = https://github.com/PraxisGrove/rattle-kalman.git
+[submodule "crates/rattle-hungarian"]
+	path = crates/rattle-hungarian
+	url = https://github.com/PraxisGrove/rattle-hungarian.git
+[submodule "crates/rattle-wavelet"]
+	path = crates/rattle-wavelet
+	url = https://github.com/PraxisGrove/rattle-wavelet.git

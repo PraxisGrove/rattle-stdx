@@ -2,7 +2,7 @@
 
 **The Extended Standard Library for the [Rattle](https://github.com/anthropics/rattle) Programming Language (`x86_64-linux`).**
 
-`rattle-stdx` aggregates all **251** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
+`rattle-stdx` aggregates all **261** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
 
 ## Quick Clone
 
@@ -16,7 +16,7 @@ To pull the latest `main` across every submodule:
 git submodule update --remote --merge
 ```
 
-## Included Submodules (`crates/*` — 251 Packages)
+## Included Submodules (`crates/*` — 261 Packages)
 
 | Layer | Submodule | Bazel Alias | Description |
 |---|---|---|---|
@@ -271,6 +271,16 @@ git submodule update --remote --merge
 | **Math, Stats & Algorithms** | [`crates/rattle-convex`](https://github.com/PraxisGrove/rattle-convex) | `//:convex` | 2D computational geometry: Monotone Chain Convex Hull, Rotating Calipers diameter, area, point-in-polygon & closest pair |
 | **Math, Stats & Algorithms** | [`crates/rattle-hmm`](https://github.com/PraxisGrove/rattle-hmm) | `//:hmm` | Discrete Hidden Markov Model (`Hmm`): log-space Forward likelihood, Viterbi decoding & scaled Baum-Welch EM |
 | **Systems, Runtime & Verification** | [`crates/rattle-datalog`](https://github.com/PraxisGrove/rattle-datalog) | `//:datalog` | Bottom-up `DatalogEngine` with recursive Horn clauses & stratified negation for RBAC and compliance graph inference |
+| **Networking & Wire Protocols** | [`crates/rattle-securitytxt`](https://github.com/PraxisGrove/rattle-securitytxt) | `//:securitytxt` | RFC 9116 `security.txt` parser/validator & RFC 7033 WebFinger JSON Resource Descriptor (`JRD`) builder |
+| **Networking & Wire Protocols** | [`crates/rattle-stomp`](https://github.com/PraxisGrove/rattle-stomp) | `//:stomp` | STOMP 1.2 messaging frame encoder & decoder with header escaping, heartbeats & binary `content-length` framing |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-sha2`](https://github.com/PraxisGrove/rattle-sha2) | `//:sha2` | Complete standalone FIPS 180-4 SHA-2 family (`SHA-224`, `SHA-256`, `SHA-384`, `SHA-512`, `SHA-512/224`, `SHA-512/256`) |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-ccm`](https://github.com/PraxisGrove/rattle-ccm) | `//:ccm` | RFC 3610 / NIST SP 800-38C `AES-128-CCM` Counter with CBC-MAC AEAD (verified against RFC 3610 Packet Vector #1) |
+| **Data, Storage & Protocols** | [`crates/rattle-cid`](https://github.com/PraxisGrove/rattle-cid) | `//:cid` | Multiformats `Multihash` (`sha2-256`), `Multibase` (`b`/`f`) & `CIDv1` content-addressed identifier codec |
+| **Formats, Rules, Text & Time** | [`crates/rattle-qoi`](https://github.com/PraxisGrove/rattle-qoi) | `//:qoi` | QOI (`qoif` Quite OK Image Format) fast lossless RGB/RGBA image encoder & decoder (all 6 QOI opcodes) |
+| **Formats, Rules, Text & Time** | [`crates/rattle-sexp`](https://github.com/PraxisGrove/rattle-sexp) | `//:sexp` | Rivest Canonical S-Expressions (`csexp`) binary transport & Lisp/Scheme S-Expression parser/formatter |
+| **Math, Stats & Algorithms** | [`crates/rattle-kalman`](https://github.com/PraxisGrove/rattle-kalman) | `//:kalman` | Scalar `Kalman1D` (with innovation Z-score), 2D constant-velocity `Kalman2D` & Holt double exponential smoothing |
+| **Math, Stats & Algorithms** | [`crates/rattle-hungarian`](https://github.com/PraxisGrove/rattle-hungarian) | `//:hungarian` | $O(N^3)$ Kuhn-Munkres Hungarian minimum-cost assignment & $O(N^2)$ Gale-Shapley stable matching |
+| **Data, Storage & Protocols** | [`crates/rattle-wavelet`](https://github.com/PraxisGrove/rattle-wavelet) | `//:wavelet` | Coordinate-compressed `WaveletTree` for $O(\log \Sigma)$ subarray `range_kth` quantiles & `range_freq` queries |
 
 ## License
 
