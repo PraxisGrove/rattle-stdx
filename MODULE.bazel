@@ -1,10 +1,10 @@
 # SPDX-License-Identifier: Apache-2.0
 
-"""rattle-stdx: Unified Bazel umbrella workspace aggregating all 241 PraxisGrove Rattle extended standard libraries via Git submodules."""
+"""rattle-stdx: Unified Bazel umbrella workspace aggregating all 251 PraxisGrove Rattle extended standard libraries via Git submodules."""
 
 module(
     name = "rattle_stdx",
-    version = "2.4.0",
+    version = "2.5.0",
 )
 
 bazel_dep(name = "rattle")
@@ -249,6 +249,16 @@ bazel_dep(name = "rattle_midi", version = "0.1.0")
 bazel_dep(name = "rattle_flow", version = "0.1.0")
 bazel_dep(name = "rattle_bvh", version = "0.1.0")
 bazel_dep(name = "rattle_ecs", version = "0.1.0")
+bazel_dep(name = "rattle_did", version = "0.1.0")
+bazel_dep(name = "rattle_scim", version = "0.1.0")
+bazel_dep(name = "rattle_ascon", version = "0.1.0")
+bazel_dep(name = "rattle_kmac", version = "0.1.0")
+bazel_dep(name = "rattle_ulid", version = "0.1.0")
+bazel_dep(name = "rattle_pcap", version = "0.1.0")
+bazel_dep(name = "rattle_vtt", version = "0.1.0")
+bazel_dep(name = "rattle_convex", version = "0.1.0")
+bazel_dep(name = "rattle_hmm", version = "0.1.0")
+bazel_dep(name = "rattle_datalog", version = "0.1.0")
 
 # Point `rattle` at your local anthropics/rattle toolchain checkout (`rattle/` directory).
 local_path_override(
@@ -497,3 +507,13 @@ local_path_override(module_name = "rattle_midi", path = "crates/rattle-midi")
 local_path_override(module_name = "rattle_flow", path = "crates/rattle-flow")
 local_path_override(module_name = "rattle_bvh", path = "crates/rattle-bvh")
 local_path_override(module_name = "rattle_ecs", path = "crates/rattle-ecs")
+local_path_override(module_name = "rattle_did", path = "crates/rattle-did")
+local_path_override(module_name = "rattle_scim", path = "crates/rattle-scim")
+local_path_override(module_name = "rattle_ascon", path = "crates/rattle-ascon")
+local_path_override(module_name = "rattle_kmac", path = "crates/rattle-kmac")
+local_path_override(module_name = "rattle_ulid", path = "crates/rattle-ulid")
+local_path_override(module_name = "rattle_pcap", path = "crates/rattle-pcap")
+local_path_override(module_name = "rattle_vtt", path = "crates/rattle-vtt")
+local_path_override(module_name = "rattle_convex", path = "crates/rattle-convex")
+local_path_override(module_name = "rattle_hmm", path = "crates/rattle-hmm")
+local_path_override(module_name = "rattle_datalog", path = "crates/rattle-datalog")

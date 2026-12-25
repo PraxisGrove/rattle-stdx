@@ -2,7 +2,7 @@
 
 **The Extended Standard Library for the [Rattle](https://github.com/anthropics/rattle) Programming Language (`x86_64-linux`).**
 
-`rattle-stdx` aggregates all **241** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
+`rattle-stdx` aggregates all **251** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
 
 ## Quick Clone
 
@@ -16,7 +16,7 @@ To pull the latest `main` across every submodule:
 git submodule update --remote --merge
 ```
 
-## Included Submodules (`crates/*` — 241 Packages)
+## Included Submodules (`crates/*` — 251 Packages)
 
 | Layer | Submodule | Bazel Alias | Description |
 |---|---|---|---|
@@ -261,6 +261,16 @@ git submodule update --remote --merge
 | **Math, Stats & Algorithms** | [`crates/rattle-flow`](https://github.com/PraxisGrove/rattle-flow) | `//:flow` | Dinic's $O(V^2 E)$ Max-Flow, $s$-$t$ Min-Cut & SPFA Min-Cost Max-Flow liquidity allocation solver |
 | **Math, Stats & Algorithms** | [`crates/rattle-bvh`](https://github.com/PraxisGrove/rattle-bvh) | `//:bvh` | Flat-arena 3D Bounding Volume Hierarchy (`Bvh3`), `Aabb3` overlap queries & slab `Ray3` nearest ray-caster |
 | **Systems, Runtime & Verification** | [`crates/rattle-ecs`](https://github.com/PraxisGrove/rattle-ecs) | `//:ecs` | ABA-safe generational `EntityAllocator`, $O(1)$ swap-remove `SparseSet<T>` & multi-component ECS `join2` |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-did`](https://github.com/PraxisGrove/rattle-did) | `//:did` | W3C Decentralized Identifiers (DID v1.0 `did:web` / `did:key` Ed25519 multicodec) & Verifiable Credentials JSON-LD |
+| **Networking & Wire Protocols** | [`crates/rattle-scim`](https://github.com/PraxisGrove/rattle-scim) | `//:scim` | RFC 7643 / RFC 7644 SCIM 2.0 Identity Provisioning recursive filter engine & `ServiceProviderConfig` JSON emitter |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-ascon`](https://github.com/PraxisGrove/rattle-ascon) | `//:ascon` | NIST SP 800-232 Lightweight Cryptography `Ascon-Hash256` & `Ascon-AEAD128` 320-bit permutation (official NIST KAT) |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-kmac`](https://github.com/PraxisGrove/rattle-kmac) | `//:kmac` | NIST SP 800-185 `cSHAKE128`, `cSHAKE256`, `KMAC128` & `KMAC256` domain-separated Keccak MAC/XOF (official sample verified) |
+| **Data, Storage & Protocols** | [`crates/rattle-ulid`](https://github.com/PraxisGrove/rattle-ulid) | `//:ulid` | Monotonic Crockford Base32 `ULID` (`MonotonicUlidGen`) & 64-bit distributed `SnowflakeGen` ID generators |
+| **Networking & Wire Protocols** | [`crates/rattle-pcap`](https://github.com/PraxisGrove/rattle-pcap) | `//:pcap` | Libpcap (`.pcap` µs/ns) & PCAPNG (`SHB`/`IDB`/`EPB`) packet capture codec with IPv4 TCP/UDP 5-tuple dissector |
+| **Formats, Rules, Text & Time** | [`crates/rattle-vtt`](https://github.com/PraxisGrove/rattle-vtt) | `//:vtt` | W3C WebVTT (`WEBVTT`) & SubRip (`.srt`) timed caption/transcript parser, emitter & speaker-tag extractor |
+| **Math, Stats & Algorithms** | [`crates/rattle-convex`](https://github.com/PraxisGrove/rattle-convex) | `//:convex` | 2D computational geometry: Monotone Chain Convex Hull, Rotating Calipers diameter, area, point-in-polygon & closest pair |
+| **Math, Stats & Algorithms** | [`crates/rattle-hmm`](https://github.com/PraxisGrove/rattle-hmm) | `//:hmm` | Discrete Hidden Markov Model (`Hmm`): log-space Forward likelihood, Viterbi decoding & scaled Baum-Welch EM |
+| **Systems, Runtime & Verification** | [`crates/rattle-datalog`](https://github.com/PraxisGrove/rattle-datalog) | `//:datalog` | Bottom-up `DatalogEngine` with recursive Horn clauses & stratified negation for RBAC and compliance graph inference |
 
 ## License
 

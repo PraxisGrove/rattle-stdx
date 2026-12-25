@@ -772,3 +772,33 @@
 [submodule "crates/rattle-ecs"]
 	path = crates/rattle-ecs
 	url = https://github.com/PraxisGrove/rattle-ecs.git
+[submodule "crates/rattle-did"]
+	path = crates/rattle-did
+	url = https://github.com/PraxisGrove/rattle-did.git
+[submodule "crates/rattle-scim"]
+	path = crates/rattle-scim
+	url = https://github.com/PraxisGrove/rattle-scim.git
+[submodule "crates/rattle-ascon"]
+	path = crates/rattle-ascon
+	url = https://github.com/PraxisGrove/rattle-ascon.git
+[submodule "crates/rattle-kmac"]
+	path = crates/rattle-kmac
+	url = https://github.com/PraxisGrove/rattle-kmac.git
+[submodule "crates/rattle-ulid"]
+	path = crates/rattle-ulid
+	url = https://github.com/PraxisGrove/rattle-ulid.git
+[submodule "crates/rattle-pcap"]
+	path = crates/rattle-pcap
+	url = https://github.com/PraxisGrove/rattle-pcap.git
+[submodule "crates/rattle-vtt"]
+	path = crates/rattle-vtt
+	url = https://github.com/PraxisGrove/rattle-vtt.git
+[submodule "crates/rattle-convex"]
+	path = crates/rattle-convex
+	url = https://github.com/PraxisGrove/rattle-convex.git
+[submodule "crates/rattle-hmm"]
+	path = crates/rattle-hmm
+	url = https://github.com/PraxisGrove/rattle-hmm.git
+[submodule "crates/rattle-datalog"]
+	path = crates/rattle-datalog
+	url = https://github.com/PraxisGrove/rattle-datalog.git
