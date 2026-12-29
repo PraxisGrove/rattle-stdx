@@ -862,3 +862,33 @@
 [submodule "crates/rattle-aeskw"]
 	path = crates/rattle-aeskw
 	url = https://github.com/PraxisGrove/rattle-aeskw.git
+[submodule "crates/rattle-jwe"]
+	path = crates/rattle-jwe
+	url = https://github.com/PraxisGrove/rattle-jwe.git
+[submodule "crates/rattle-cddl"]
+	path = crates/rattle-cddl
+	url = https://github.com/PraxisGrove/rattle-cddl.git
+[submodule "crates/rattle-uritemplate"]
+	path = crates/rattle-uritemplate
+	url = https://github.com/PraxisGrove/rattle-uritemplate.git
+[submodule "crates/rattle-rrule"]
+	path = crates/rattle-rrule
+	url = https://github.com/PraxisGrove/rattle-rrule.git
+[submodule "crates/rattle-patch"]
+	path = crates/rattle-patch
+	url = https://github.com/PraxisGrove/rattle-patch.git
+[submodule "crates/rattle-rtree"]
+	path = crates/rattle-rtree
+	url = https://github.com/PraxisGrove/rattle-rtree.git
+[submodule "crates/rattle-cdc"]
+	path = crates/rattle-cdc
+	url = https://github.com/PraxisGrove/rattle-cdc.git
+[submodule "crates/rattle-simplex"]
+	path = crates/rattle-simplex
+	url = https://github.com/PraxisGrove/rattle-simplex.git
+[submodule "crates/rattle-splay"]
+	path = crates/rattle-splay
+	url = https://github.com/PraxisGrove/rattle-splay.git
+[submodule "crates/rattle-fpe"]
+	path = crates/rattle-fpe
+	url = https://github.com/PraxisGrove/rattle-fpe.git

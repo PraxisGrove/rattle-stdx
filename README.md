@@ -2,7 +2,7 @@
 
 **The Extended Standard Library for the [Rattle](https://github.com/anthropics/rattle) Programming Language (`x86_64-linux`).**
 
-`rattle-stdx` aggregates all **271** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
+`rattle-stdx` aggregates all **281** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
 
 ## Quick Clone
 
@@ -16,7 +16,7 @@ To pull the latest `main` across every submodule:
 git submodule update --remote --merge
 ```
 
-## Included Submodules (`crates/*` — 271 Packages)
+## Included Submodules (`crates/*` — 281 Packages)
 
 | Layer | Submodule | Bazel Alias | Description |
 |---|---|---|---|
@@ -291,6 +291,16 @@ git submodule update --remote --merge
 | **Math, Stats & Algorithms** | [`crates/rattle-astar`](https://github.com/PraxisGrove/rattle-astar) | `//:astar` | $A^*$ shortest path, Bidirectional Dijkstra, Yen's $K$-Shortest Loopless Paths & 4/8-way obstacle `GridMap` router |
 | **Data, Storage & Protocols** | [`crates/rattle-segtree`](https://github.com/PraxisGrove/rattle-segtree) | `//:segtree` | $O(\log N)$ Lazy-Propagated Segment Tree (range add/assign/sum/min/max) & arena-backed Persistent Segment Tree with branching snapshots |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-aeskw`](https://github.com/PraxisGrove/rattle-aeskw) | `//:aeskw` | RFC 3394 `AES-128/192/256-KW` & RFC 5649 `AES-KWP` key wrap with padding (verified against RFC 3394 §4.1 & RFC 5649 §6 vectors) |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-jwe`](https://github.com/PraxisGrove/rattle-jwe) | `//:jwe` | RFC 7516 JSON Web Encryption (`dir`, `A128KW`, `A256KW` + `A128GCM`/`A256GCM`, Compact & Flattened JSON) |
+| **Formats, Rules, Text & Time** | [`crates/rattle-cddl`](https://github.com/PraxisGrove/rattle-cddl) | `//:cddl` | RFC 8610 Concise Data Definition Language (CDDL) schema parser & CBOR/JSON data-model validator |
+| **Networking & Wire Protocols** | [`crates/rattle-uritemplate`](https://github.com/PraxisGrove/rattle-uritemplate) | `//:uritemplate` | RFC 6570 URI Templates Levels 1–4 (all 8 operators, `:prefix`, `*` explode, official §3.2 test matrix) |
+| **Formats, Rules, Text & Time** | [`crates/rattle-rrule`](https://github.com/PraxisGrove/rattle-rrule) | `//:rrule` | RFC 5545 Recurrence Rule (`RRULE`) parser, Gregorian calendar engine & `EXDATE` occurrence expander |
+| **Formats, Rules, Text & Time** | [`crates/rattle-patch`](https://github.com/PraxisGrove/rattle-patch) | `//:patch` | Unified Diff (`git diff`) multi-file patch parser, strict/offset applier, algebraic reverser & conflict detector |
+| **Data, Storage & Protocols** | [`crates/rattle-rtree`](https://github.com/PraxisGrove/rattle-rtree) | `//:rtree` | 2D R-Tree spatial index with Guttman quadratic split, bulk STR packing, window queries & exact best-first $k$-NN |
+| **Data, Storage & Protocols** | [`crates/rattle-cdc`](https://github.com/PraxisGrove/rattle-cdc) | `//:cdc` | Content-Defined Chunking (`FastCDC` Gear-Hash & `RabinChunker` rolling fingerprint) with deduplication analyzer |
+| **Math, Stats & Algorithms** | [`crates/rattle-simplex`](https://github.com/PraxisGrove/rattle-simplex) | `//:simplex` | Two-Phase Simplex Linear Programming solver with Bland's anti-cycling pivot rule & infeasible/unbounded detection |
+| **Data, Storage & Protocols** | [`crates/rattle-splay`](https://github.com/PraxisGrove/rattle-splay) | `//:splay` | Self-adjusting order-statistic Splay Tree with arena storage, `kth`, `rank`, `range` & `split` |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-fpe`](https://github.com/PraxisGrove/rattle-fpe) | `//:fpe` | NIST SP 800-38G `FF1` Format-Preserving Encryption (AES-128/192/256, arbitrary radix & custom alphabets) |
 
 ## License
 

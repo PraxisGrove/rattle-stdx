@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: Apache-2.0
 
-"""Top-level aliases re-exporting all 271 crates in the Rattle Extended Standard Library (`rattle-stdx`)."""
+"""Top-level aliases re-exporting all 281 crates in the Rattle Extended Standard Library (`rattle-stdx`)."""
 
 package(default_visibility = ["//visibility:public"])
 
@@ -275,3 +275,13 @@ alias(name = "lsh", actual = "@rattle_lsh//:rattle_lsh")
 alias(name = "astar", actual = "@rattle_astar//:rattle_astar")
 alias(name = "segtree", actual = "@rattle_segtree//:rattle_segtree")
 alias(name = "aeskw", actual = "@rattle_aeskw//:rattle_aeskw")
+alias(name = "jwe", actual = "@rattle_jwe//:rattle_jwe")
+alias(name = "cddl", actual = "@rattle_cddl//:rattle_cddl")
+alias(name = "uritemplate", actual = "@rattle_uritemplate//:rattle_uritemplate")
+alias(name = "rrule", actual = "@rattle_rrule//:rattle_rrule")
+alias(name = "patch", actual = "@rattle_patch//:rattle_patch")
+alias(name = "rtree", actual = "@rattle_rtree//:rattle_rtree")
+alias(name = "cdc", actual = "@rattle_cdc//:rattle_cdc")
+alias(name = "simplex", actual = "@rattle_simplex//:rattle_simplex")
+alias(name = "splay", actual = "@rattle_splay//:rattle_splay")
+alias(name = "fpe", actual = "@rattle_fpe//:rattle_fpe")
