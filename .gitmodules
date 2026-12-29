@@ -832,3 +832,33 @@
 [submodule "crates/rattle-wavelet"]
 	path = crates/rattle-wavelet
 	url = https://github.com/PraxisGrove/rattle-wavelet.git
+[submodule "crates/rattle-jws"]
+	path = crates/rattle-jws
+	url = https://github.com/PraxisGrove/rattle-jws.git
+[submodule "crates/rattle-geojson"]
+	path = crates/rattle-geojson
+	url = https://github.com/PraxisGrove/rattle-geojson.git
+[submodule "crates/rattle-spdx"]
+	path = crates/rattle-spdx
+	url = https://github.com/PraxisGrove/rattle-spdx.git
+[submodule "crates/rattle-vcard"]
+	path = crates/rattle-vcard
+	url = https://github.com/PraxisGrove/rattle-vcard.git
+[submodule "crates/rattle-netstring"]
+	path = crates/rattle-netstring
+	url = https://github.com/PraxisGrove/rattle-netstring.git
+[submodule "crates/rattle-huffman"]
+	path = crates/rattle-huffman
+	url = https://github.com/PraxisGrove/rattle-huffman.git
+[submodule "crates/rattle-lsh"]
+	path = crates/rattle-lsh
+	url = https://github.com/PraxisGrove/rattle-lsh.git
+[submodule "crates/rattle-astar"]
+	path = crates/rattle-astar
+	url = https://github.com/PraxisGrove/rattle-astar.git
+[submodule "crates/rattle-segtree"]
+	path = crates/rattle-segtree
+	url = https://github.com/PraxisGrove/rattle-segtree.git
+[submodule "crates/rattle-aeskw"]
+	path = crates/rattle-aeskw
+	url = https://github.com/PraxisGrove/rattle-aeskw.git

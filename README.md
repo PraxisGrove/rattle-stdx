@@ -2,7 +2,7 @@
 
 **The Extended Standard Library for the [Rattle](https://github.com/anthropics/rattle) Programming Language (`x86_64-linux`).**
 
-`rattle-stdx` aggregates all **261** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
+`rattle-stdx` aggregates all **271** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
 
 ## Quick Clone
 
@@ -16,7 +16,7 @@ To pull the latest `main` across every submodule:
 git submodule update --remote --merge
 ```
 
-## Included Submodules (`crates/*` — 261 Packages)
+## Included Submodules (`crates/*` — 271 Packages)
 
 | Layer | Submodule | Bazel Alias | Description |
 |---|---|---|---|
@@ -281,6 +281,16 @@ git submodule update --remote --merge
 | **Math, Stats & Algorithms** | [`crates/rattle-kalman`](https://github.com/PraxisGrove/rattle-kalman) | `//:kalman` | Scalar `Kalman1D` (with innovation Z-score), 2D constant-velocity `Kalman2D` & Holt double exponential smoothing |
 | **Math, Stats & Algorithms** | [`crates/rattle-hungarian`](https://github.com/PraxisGrove/rattle-hungarian) | `//:hungarian` | $O(N^3)$ Kuhn-Munkres Hungarian minimum-cost assignment & $O(N^2)$ Gale-Shapley stable matching |
 | **Data, Storage & Protocols** | [`crates/rattle-wavelet`](https://github.com/PraxisGrove/rattle-wavelet) | `//:wavelet` | Coordinate-compressed `WaveletTree` for $O(\log \Sigma)$ subarray `range_kth` quantiles & `range_freq` queries |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-jws`](https://github.com/PraxisGrove/rattle-jws) | `//:jws` | RFC 7515 JSON Web Signature (Compact/Flattened/General, HS256/384/512, crit enforcement) & RFC 7797 detached unencoded payloads |
+| **Formats, Rules, Text & Time** | [`crates/rattle-geojson`](https://github.com/PraxisGrove/rattle-geojson) | `//:geojson` | RFC 7946 GeoJSON geometry/FeatureCollection codec, bounding boxes, right-hand-rule ring validator, point-in-polygon with holes & Douglas-Peucker |
+| **Formats, Rules, Text & Time** | [`crates/rattle-spdx`](https://github.com/PraxisGrove/rattle-spdx) | `//:spdx` | SPDX 2.3 (ISO/IEC 5962) license expression lexer, Annex D precedence parser (`WITH > AND > OR`), canonicalizer & allowlist compliance evaluator |
+| **Formats, Rules, Text & Time** | [`crates/rattle-vcard`](https://github.com/PraxisGrove/rattle-vcard) | `//:vcard` | RFC 6350 vCard 4.0 contact codec with 75-octet UTF-8-safe line folding/unfolding, grouped parameters, escaping & mandatory field validation |
+| **Networking & Wire Protocols** | [`crates/rattle-netstring`](https://github.com/PraxisGrove/rattle-netstring) | `//:netstring` | D.J. Bernstein Netstrings (incremental streaming decoder with DoS limits) & Typed Netstrings (`TNetstrings`) with depth-guarded AST codec |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-huffman`](https://github.com/PraxisGrove/rattle-huffman) | `//:huffman` | Canonical Huffman entropy codec with Kraft inequality verification, Shannon entropy estimator & decompression-bomb guarded decoder |
+| **Math, Stats & Algorithms** | [`crates/rattle-lsh`](https://github.com/PraxisGrove/rattle-lsh) | `//:lsh` | MinHash universal hash family, banded Locality-Sensitive Hashing (`LshIndex`) near-duplicate search, $k$-shingles & 64-bit `SimHash` |
+| **Math, Stats & Algorithms** | [`crates/rattle-astar`](https://github.com/PraxisGrove/rattle-astar) | `//:astar` | $A^*$ shortest path, Bidirectional Dijkstra, Yen's $K$-Shortest Loopless Paths & 4/8-way obstacle `GridMap` router |
+| **Data, Storage & Protocols** | [`crates/rattle-segtree`](https://github.com/PraxisGrove/rattle-segtree) | `//:segtree` | $O(\log N)$ Lazy-Propagated Segment Tree (range add/assign/sum/min/max) & arena-backed Persistent Segment Tree with branching snapshots |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-aeskw`](https://github.com/PraxisGrove/rattle-aeskw) | `//:aeskw` | RFC 3394 `AES-128/192/256-KW` & RFC 5649 `AES-KWP` key wrap with padding (verified against RFC 3394 §4.1 & RFC 5649 §6 vectors) |
 
 ## License
 
