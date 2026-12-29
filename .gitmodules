@@ -892,3 +892,33 @@
 [submodule "crates/rattle-fpe"]
 	path = crates/rattle-fpe
 	url = https://github.com/PraxisGrove/rattle-fpe.git
+[submodule "crates/rattle-jsonpatch"]
+	path = crates/rattle-jsonpatch
+	url = https://github.com/PraxisGrove/rattle-jsonpatch.git
+[submodule "crates/rattle-httphead"]
+	path = crates/rattle-httphead
+	url = https://github.com/PraxisGrove/rattle-httphead.git
+[submodule "crates/rattle-slug"]
+	path = crates/rattle-slug
+	url = https://github.com/PraxisGrove/rattle-slug.git
+[submodule "crates/rattle-bip39"]
+	path = crates/rattle-bip39
+	url = https://github.com/PraxisGrove/rattle-bip39.git
+[submodule "crates/rattle-quadtree"]
+	path = crates/rattle-quadtree
+	url = https://github.com/PraxisGrove/rattle-quadtree.git
+[submodule "crates/rattle-bwt"]
+	path = crates/rattle-bwt
+	url = https://github.com/PraxisGrove/rattle-bwt.git
+[submodule "crates/rattle-kmp"]
+	path = crates/rattle-kmp
+	url = https://github.com/PraxisGrove/rattle-kmp.git
+[submodule "crates/rattle-digraph"]
+	path = crates/rattle-digraph
+	url = https://github.com/PraxisGrove/rattle-digraph.git
+[submodule "crates/rattle-spline"]
+	path = crates/rattle-spline
+	url = https://github.com/PraxisGrove/rattle-spline.git
+[submodule "crates/rattle-ocb"]
+	path = crates/rattle-ocb
+	url = https://github.com/PraxisGrove/rattle-ocb.git

@@ -2,7 +2,7 @@
 
 **The Extended Standard Library for the [Rattle](https://github.com/anthropics/rattle) Programming Language (`x86_64-linux`).**
 
-`rattle-stdx` aggregates all **281** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
+`rattle-stdx` aggregates all **291** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
 
 ## Quick Clone
 
@@ -16,7 +16,7 @@ To pull the latest `main` across every submodule:
 git submodule update --remote --merge
 ```
 
-## Included Submodules (`crates/*` — 281 Packages)
+## Included Submodules (`crates/*` — 291 Packages)
 
 | Layer | Submodule | Bazel Alias | Description |
 |---|---|---|---|
@@ -301,6 +301,16 @@ git submodule update --remote --merge
 | **Math, Stats & Algorithms** | [`crates/rattle-simplex`](https://github.com/PraxisGrove/rattle-simplex) | `//:simplex` | Two-Phase Simplex Linear Programming solver with Bland's anti-cycling pivot rule & infeasible/unbounded detection |
 | **Data, Storage & Protocols** | [`crates/rattle-splay`](https://github.com/PraxisGrove/rattle-splay) | `//:splay` | Self-adjusting order-statistic Splay Tree with arena storage, `kth`, `rank`, `range` & `split` |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-fpe`](https://github.com/PraxisGrove/rattle-fpe) | `//:fpe` | NIST SP 800-38G `FF1` Format-Preserving Encryption (AES-128/192/256, arbitrary radix & custom alphabets) |
+| **Formats, Rules, Text & Time** | [`crates/rattle-jsonpatch`](https://github.com/PraxisGrove/rattle-jsonpatch) | `//:jsonpatch` | RFC 6901 JSON Pointer, atomic RFC 6902 JSON Patch, RFC 7396 JSON Merge Patch & structural JSON diff |
+| **Networking & Wire Protocols** | [`crates/rattle-httphead`](https://github.com/PraxisGrove/rattle-httphead) | `//:httphead` | RFC 8288 Web Linking (`Link`), RFC 9110 `Accept` content negotiation, `ETag`, `Cache-Control` & `Content-Disposition` |
+| **Formats, Rules, Text & Time** | [`crates/rattle-slug`](https://github.com/PraxisGrove/rattle-slug) | `//:slug` | Unicode diacritic ASCII transliteration, URL slugifier & acronym-aware identifier case converter |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-bip39`](https://github.com/PraxisGrove/rattle-bip39) | `//:bip39` | BIP-39 entropy/checksum mnemonic codec, PBKDF2-HMAC-SHA512 seed derivation & SLIP-0010 Ed25519 HD keys |
+| **Data, Storage & Protocols** | [`crates/rattle-quadtree`](https://github.com/PraxisGrove/rattle-quadtree) | `//:quadtree` | Adaptive 2D Point/Region Quadtree, Z-Order Morton Curve, Hilbert Curve & Barnes-Hut multipole aggregator |
+| **Data, Storage & Protocols** | [`crates/rattle-bwt`](https://github.com/PraxisGrove/rattle-bwt) | `//:bwt` | Burrows-Wheeler Transform (BWT), Move-To-Front (MTF), bijective `RLE0` & full-text `FM-Index` search |
+| **Math, Stats & Algorithms** | [`crates/rattle-kmp`](https://github.com/PraxisGrove/rattle-kmp) | `//:kmp` | Exact & approximate string matching: KMP, Boyer-Moore-Horspool, Z-Algorithm, Manacher & Myers bit-parallel edit search |
+| **Math, Stats & Algorithms** | [`crates/rattle-digraph`](https://github.com/PraxisGrove/rattle-digraph) | `//:digraph` | Graph structural analytics: Tarjan SCC & condensation DAG, Kahn/lex topo sort, bridges, articulation points & Hopcroft-Karp |
+| **Math, Stats & Algorithms** | [`crates/rattle-spline`](https://github.com/PraxisGrove/rattle-spline) | `//:spline` | Natural/Clamped $C^2$ Cubic Splines, monotone Fritsch-Carlson PCHIP, Brent root-finder & Gauss-Legendre/Simpson quadrature |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-ocb`](https://github.com/PraxisGrove/rattle-ocb) | `//:ocb` | RFC 7253 `OCB3` single-pass AEAD (`AES-128/256-OCB3`, 64/96/128-bit tags, official Appendix A vectors) |
 
 ## License
 
