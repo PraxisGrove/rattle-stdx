@@ -922,3 +922,33 @@
 [submodule "crates/rattle-ocb"]
 	path = crates/rattle-ocb
 	url = https://github.com/PraxisGrove/rattle-ocb.git
+[submodule "crates/rattle-cookie"]
+	path = crates/rattle-cookie
+	url = https://github.com/PraxisGrove/rattle-cookie.git
+[submodule "crates/rattle-csp"]
+	path = crates/rattle-csp
+	url = https://github.com/PraxisGrove/rattle-csp.git
+[submodule "crates/rattle-punycode"]
+	path = crates/rattle-punycode
+	url = https://github.com/PraxisGrove/rattle-punycode.git
+[submodule "crates/rattle-eax"]
+	path = crates/rattle-eax
+	url = https://github.com/PraxisGrove/rattle-eax.git
+[submodule "crates/rattle-elias"]
+	path = crates/rattle-elias
+	url = https://github.com/PraxisGrove/rattle-elias.git
+[submodule "crates/rattle-dlx"]
+	path = crates/rattle-dlx
+	url = https://github.com/PraxisGrove/rattle-dlx.git
+[submodule "crates/rattle-veb"]
+	path = crates/rattle-veb
+	url = https://github.com/PraxisGrove/rattle-veb.git
+[submodule "crates/rattle-table"]
+	path = crates/rattle-table
+	url = https://github.com/PraxisGrove/rattle-table.git
+[submodule "crates/rattle-ode"]
+	path = crates/rattle-ode
+	url = https://github.com/PraxisGrove/rattle-ode.git
+[submodule "crates/rattle-earley"]
+	path = crates/rattle-earley
+	url = https://github.com/PraxisGrove/rattle-earley.git

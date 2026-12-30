@@ -2,7 +2,7 @@
 
 **The Extended Standard Library for the [Rattle](https://github.com/anthropics/rattle) Programming Language (`x86_64-linux`).**
 
-`rattle-stdx` aggregates all **291** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
+`rattle-stdx` aggregates all **301** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
 
 ## Quick Clone
 
@@ -16,7 +16,7 @@ To pull the latest `main` across every submodule:
 git submodule update --remote --merge
 ```
 
-## Included Submodules (`crates/*` — 291 Packages)
+## Included Submodules (`crates/*` — 301 Packages)
 
 | Layer | Submodule | Bazel Alias | Description |
 |---|---|---|---|
@@ -311,6 +311,16 @@ git submodule update --remote --merge
 | **Math, Stats & Algorithms** | [`crates/rattle-digraph`](https://github.com/PraxisGrove/rattle-digraph) | `//:digraph` | Graph structural analytics: Tarjan SCC & condensation DAG, Kahn/lex topo sort, bridges, articulation points & Hopcroft-Karp |
 | **Math, Stats & Algorithms** | [`crates/rattle-spline`](https://github.com/PraxisGrove/rattle-spline) | `//:spline` | Natural/Clamped $C^2$ Cubic Splines, monotone Fritsch-Carlson PCHIP, Brent root-finder & Gauss-Legendre/Simpson quadrature |
 | **Crypto, PKI, Custody & Archives** | [`crates/rattle-ocb`](https://github.com/PraxisGrove/rattle-ocb) | `//:ocb` | RFC 7253 `OCB3` single-pass AEAD (`AES-128/256-OCB3`, 64/96/128-bit tags, official Appendix A vectors) |
+| **Networking & Wire Protocols** | [`crates/rattle-cookie`](https://github.com/PraxisGrove/rattle-cookie) | `//:cookie` | RFC 6265bis HTTP `Cookie`, `Set-Cookie` (`__Host-`, `__Secure-`, `SameSite`, CHIPS `Partitioned`) & stateful `CookieJar` |
+| **Networking & Wire Protocols** | [`crates/rattle-csp`](https://github.com/PraxisGrove/rattle-csp) | `//:csp` | W3C Content Security Policy Level 3 (`CspPolicy` parser, origin/scheme/wildcard evaluator, auditor) & RFC 6797 `HstsPolicy` |
+| **Networking & Wire Protocols** | [`crates/rattle-punycode`](https://github.com/PraxisGrove/rattle-punycode) | `//:punycode` | RFC 3492 Bootstring/Punycode codec & RFC 5891 IDNA `domain_to_ascii` / `domain_to_unicode` internationalized domains |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-eax`](https://github.com/PraxisGrove/rattle-eax) | `//:eax` | Bellare-Rogaway-Wagner `AES-128/192/256-EAX` two-pass AEAD (arbitrary nonces, `4..=16`B tags, official Appendix G vectors) |
+| **Data, Storage & Protocols** | [`crates/rattle-elias`](https://github.com/PraxisGrove/rattle-elias) | `//:elias` | Universal integer bit-codes: Elias Gamma, Delta & Omega, Golomb-Rice, Zeckendorf Fibonacci & posting-list delta codec |
+| **Math, Stats & Algorithms** | [`crates/rattle-dlx`](https://github.com/PraxisGrove/rattle-dlx) | `//:dlx` | Knuth Dancing Links (`Algorithm X` / `DLX`) exact cover solver with primary & secondary columns, MRV heuristic, N-Queens & Sudoku |
+| **Data, Storage & Protocols** | [`crates/rattle-veb`](https://github.com/PraxisGrove/rattle-veb) | `//:veb` | Lazy recursive van Emde Boas Tree (`VebTree` $O(\log \log U)$) & 11-level 64-ary `BitwiseTrie64` full-`u64` predecessor set |
+| **Formats, Rules, Text & Time** | [`crates/rattle-table`](https://github.com/PraxisGrove/rattle-table) | `//:table` | Unicode Box-Drawing, GitHub-Flavored Markdown & ASCII table layout engine with CJK wide-char & ANSI-aware alignment |
+| **Math, Stats & Algorithms** | [`crates/rattle-ode`](https://github.com/PraxisGrove/rattle-ode) | `//:ode` | Numerical ODE solvers: classical `RK4`, adaptive Dormand-Prince `RK45` (`DOPRI5`) & symplectic `Velocity-Verlet` / `Implicit Midpoint` |
+| **Formats, Rules, Text & Time** | [`crates/rattle-earley`](https://github.com/PraxisGrove/rattle-earley) | `//:earley` | General Context-Free Grammar (`CFG`) Earley parser with Aycock-Horspool nullable fix, parse-tree extractor & ambiguity counter |
 
 ## License
 
