@@ -2,7 +2,7 @@
 
 **The Extended Standard Library for the [Rattle](https://github.com/anthropics/rattle) Programming Language (`x86_64-linux`).**
 
-`rattle-stdx` aggregates all **301** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
+`rattle-stdx` aggregates all **311** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
 
 ## Quick Clone
 
@@ -16,7 +16,7 @@ To pull the latest `main` across every submodule:
 git submodule update --remote --merge
 ```
 
-## Included Submodules (`crates/*` — 301 Packages)
+## Included Submodules (`crates/*` — 311 Packages)
 
 | Layer | Submodule | Bazel Alias | Description |
 |---|---|---|---|
@@ -321,6 +321,16 @@ git submodule update --remote --merge
 | **Formats, Rules, Text & Time** | [`crates/rattle-table`](https://github.com/PraxisGrove/rattle-table) | `//:table` | Unicode Box-Drawing, GitHub-Flavored Markdown & ASCII table layout engine with CJK wide-char & ANSI-aware alignment |
 | **Math, Stats & Algorithms** | [`crates/rattle-ode`](https://github.com/PraxisGrove/rattle-ode) | `//:ode` | Numerical ODE solvers: classical `RK4`, adaptive Dormand-Prince `RK45` (`DOPRI5`) & symplectic `Velocity-Verlet` / `Implicit Midpoint` |
 | **Formats, Rules, Text & Time** | [`crates/rattle-earley`](https://github.com/PraxisGrove/rattle-earley) | `//:earley` | General Context-Free Grammar (`CFG`) Earley parser with Aycock-Horspool nullable fix, parse-tree extractor & ambiguity counter |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-gcmsiv`](https://github.com/PraxisGrove/rattle-gcmsiv) | `//:gcmsiv` | RFC 8452 `AES-128/256-GCM-SIV` nonce-misuse-resistant AEAD (`POLYVAL` over GF(2^128) + official Appendix C vectors) |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-sri`](https://github.com/PraxisGrove/rattle-sri) | `//:sri` | W3C Subresource Integrity (`SRI`) `sha256`/`sha384`/`sha512` metadata generator, strongest-alg selector & verifier |
+| **Networking & Wire Protocols** | [`crates/rattle-rdap`](https://github.com/PraxisGrove/rattle-rdap) | `//:rdap` | RFC 9082 / RFC 9083 Registration Data Access Protocol (`RDAP`) & RFC 3912 Port-43 `WHOIS` query/response codec |
+| **Networking & Wire Protocols** | [`crates/rattle-cobs`](https://github.com/PraxisGrove/rattle-cobs) | `//:cobs` | Consistent Overhead Byte Stuffing (`COBS`), RFC 1055 `SLIP` & RFC 1662 PPP `HDLC` (`CRC-16/X25` FCS) framing |
+| **Data, Storage & Protocols** | [`crates/rattle-leb128`](https://github.com/PraxisGrove/rattle-leb128) | `//:leb128` | DWARF / WebAssembly `ULEB128` & `SLEB128` (`u32`/`u64`/`u128`/`i64`/`i128`), `ZigZag` & lex-sortable PrefixVarint |
+| **Data, Storage & Protocols** | [`crates/rattle-xorfilter`](https://github.com/PraxisGrove/rattle-xorfilter) | `//:xorfilter` | Graf & Lemire (`2020`) `Xor8` (~9.84 bits/key) & `Xor16` (~19.68 bits/key) 3-hypergraph peeling static filters |
+| **Math, Stats & Algorithms** | [`crates/rattle-ddsketch`](https://github.com/PraxisGrove/rattle-ddsketch) | `//:ddsketch` | Masson-Rim-Lee (`VLDB 2019`) `DDSketch` provable relative-error quantile sketch with distributed `merge` |
+| **Math, Stats & Algorithms** | [`crates/rattle-autodiff`](https://github.com/PraxisGrove/rattle-autodiff) | `//:autodiff` | Forward-mode `Dual` & `HyperDual` (exact Hessians) + reverse-mode computation-graph `Tape` automatic differentiation |
+| **Math, Stats & Algorithms** | [`crates/rattle-delaunay`](https://github.com/PraxisGrove/rattle-delaunay) | `//:delaunay` | 2D Bowyer-Watson Delaunay triangulation, empty-circumcircle verifier, Euclidean MST & clipped Voronoi cells |
+| **Math, Stats & Algorithms** | [`crates/rattle-twosat`](https://github.com/PraxisGrove/rattle-twosat) | `//:twosat` | Linear-time $O(V+E)$ `2-SAT` (Aspvall-Plass-Tarjan + Sinz $O(k)$ `at_most_one`) & `Horn-SAT` minimal Herbrand solver |
 
 ## License
 

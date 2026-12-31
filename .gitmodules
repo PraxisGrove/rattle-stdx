@@ -952,3 +952,33 @@
 [submodule "crates/rattle-earley"]
 	path = crates/rattle-earley
 	url = https://github.com/PraxisGrove/rattle-earley.git
+[submodule "crates/rattle-gcmsiv"]
+	path = crates/rattle-gcmsiv
+	url = https://github.com/PraxisGrove/rattle-gcmsiv.git
+[submodule "crates/rattle-sri"]
+	path = crates/rattle-sri
+	url = https://github.com/PraxisGrove/rattle-sri.git
+[submodule "crates/rattle-rdap"]
+	path = crates/rattle-rdap
+	url = https://github.com/PraxisGrove/rattle-rdap.git
+[submodule "crates/rattle-cobs"]
+	path = crates/rattle-cobs
+	url = https://github.com/PraxisGrove/rattle-cobs.git
+[submodule "crates/rattle-leb128"]
+	path = crates/rattle-leb128
+	url = https://github.com/PraxisGrove/rattle-leb128.git
+[submodule "crates/rattle-xorfilter"]
+	path = crates/rattle-xorfilter
+	url = https://github.com/PraxisGrove/rattle-xorfilter.git
+[submodule "crates/rattle-ddsketch"]
+	path = crates/rattle-ddsketch
+	url = https://github.com/PraxisGrove/rattle-ddsketch.git
+[submodule "crates/rattle-autodiff"]
+	path = crates/rattle-autodiff
+	url = https://github.com/PraxisGrove/rattle-autodiff.git
+[submodule "crates/rattle-delaunay"]
+	path = crates/rattle-delaunay
+	url = https://github.com/PraxisGrove/rattle-delaunay.git
+[submodule "crates/rattle-twosat"]
+	path = crates/rattle-twosat
+	url = https://github.com/PraxisGrove/rattle-twosat.git
