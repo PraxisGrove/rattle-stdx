@@ -2,7 +2,7 @@
 
 **The Extended Standard Library for the [Rattle](https://github.com/anthropics/rattle) Programming Language (`x86_64-linux`).**
 
-`rattle-stdx` aggregates all **311** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
+`rattle-stdx` aggregates all **321** standalone [`PraxisGrove/rattle-*`](https://github.com/PraxisGrove) foundational libraries as Git submodules under [`crates/`](./crates) with a unified Bazel (`Bzlmod`, `9.3.1`) workspace.
 
 ## Quick Clone
 
@@ -16,7 +16,7 @@ To pull the latest `main` across every submodule:
 git submodule update --remote --merge
 ```
 
-## Included Submodules (`crates/*` — 311 Packages)
+## Included Submodules (`crates/*` — 321 Packages)
 
 | Layer | Submodule | Bazel Alias | Description |
 |---|---|---|---|
@@ -331,6 +331,16 @@ git submodule update --remote --merge
 | **Math, Stats & Algorithms** | [`crates/rattle-autodiff`](https://github.com/PraxisGrove/rattle-autodiff) | `//:autodiff` | Forward-mode `Dual` & `HyperDual` (exact Hessians) + reverse-mode computation-graph `Tape` automatic differentiation |
 | **Math, Stats & Algorithms** | [`crates/rattle-delaunay`](https://github.com/PraxisGrove/rattle-delaunay) | `//:delaunay` | 2D Bowyer-Watson Delaunay triangulation, empty-circumcircle verifier, Euclidean MST & clipped Voronoi cells |
 | **Math, Stats & Algorithms** | [`crates/rattle-twosat`](https://github.com/PraxisGrove/rattle-twosat) | `//:twosat` | Linear-time $O(V+E)$ `2-SAT` (Aspvall-Plass-Tarjan + Sinz $O(k)$ `at_most_one`) & `Horn-SAT` minimal Herbrand solver |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-ece`](https://github.com/PraxisGrove/rattle-ece) | `//:ece` | RFC 8188 Encrypted Content-Encoding (`aes128gcm`) streaming record AEAD with official §3.1/§3.2 vectors |
+| **Networking & Wire Protocols** | [`crates/rattle-sfv`](https://github.com/PraxisGrove/rattle-sfv) | `//:sfv` | RFC 9651 Structured Field Values for HTTP (`List`, `Dictionary`, `Item`, `Date`, `DisplayString`) codec |
+| **Crypto, PKI, Custody & Archives** | [`crates/rattle-httpsig`](https://github.com/PraxisGrove/rattle-httpsig) | `//:httpsig` | RFC 9421 HTTP Message Signatures & RFC 9530 `Content-Digest` canonical base builder, signer & verifier |
+| **Networking & Wire Protocols** | [`crates/rattle-robots`](https://github.com/PraxisGrove/rattle-robots) | `//:robots` | RFC 9309 Robots Exclusion Protocol (`robots.txt`) UTF-8 BOM-aware parser & longest-match evaluator |
+| **Networking & Wire Protocols** | [`crates/rattle-rtp`](https://github.com/PraxisGrove/rattle-rtp) | `//:rtp` | RFC 3550 Real-time Transport Protocol (`RTP` & compound `RTCP`), RFC 8285 extensions & jitter estimator |
+| **Data, Storage & Protocols** | [`crates/rattle-iso8583`](https://github.com/PraxisGrove/rattle-iso8583) | `//:iso8583` | ISO 8583 financial transaction messaging (`0100`/`0200`/128-bit bitmaps), Luhn PAN & ISO 9564 Format-0 PIN block |
+| **Data, Storage & Protocols** | [`crates/rattle-jmespath`](https://github.com/PraxisGrove/rattle-jmespath) | `//:jmespath` | JMESPath structured JSON query parser & projection/filter/pipe/function evaluation engine |
+| **Data, Storage & Protocols** | [`crates/rattle-mphf`](https://github.com/PraxisGrove/rattle-mphf) | `//:mphf` | Belazzougui-Botelho-Dietzfelbinger `CHD` Minimal Perfect Hash Function (`Mphf`) & zero-FP `StaticKvTable` |
+| **Data, Storage & Protocols** | [`crates/rattle-fst`](https://github.com/PraxisGrove/rattle-fst) | `//:fst` | Daciuk-Mihov minimal acyclic Finite State Transducer (`FstMap`) with Levenshtein edit-distance fuzzy search |
+| **Math, Stats & Algorithms** | [`crates/rattle-mincut`](https://github.com/PraxisGrove/rattle-mincut) | `//:mincut` | Stoer-Wagner global minimum cut & Gusfield / Gomory-Hu $V-1$ max-flow all-pairs minimum-cut tree |
 
 ## License
 

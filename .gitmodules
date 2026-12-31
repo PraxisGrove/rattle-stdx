@@ -982,3 +982,33 @@
 [submodule "crates/rattle-twosat"]
 	path = crates/rattle-twosat
 	url = https://github.com/PraxisGrove/rattle-twosat.git
+[submodule "crates/rattle-ece"]
+	path = crates/rattle-ece
+	url = https://github.com/PraxisGrove/rattle-ece.git
+[submodule "crates/rattle-sfv"]
+	path = crates/rattle-sfv
+	url = https://github.com/PraxisGrove/rattle-sfv.git
+[submodule "crates/rattle-httpsig"]
+	path = crates/rattle-httpsig
+	url = https://github.com/PraxisGrove/rattle-httpsig.git
+[submodule "crates/rattle-robots"]
+	path = crates/rattle-robots
+	url = https://github.com/PraxisGrove/rattle-robots.git
+[submodule "crates/rattle-rtp"]
+	path = crates/rattle-rtp
+	url = https://github.com/PraxisGrove/rattle-rtp.git
+[submodule "crates/rattle-iso8583"]
+	path = crates/rattle-iso8583
+	url = https://github.com/PraxisGrove/rattle-iso8583.git
+[submodule "crates/rattle-jmespath"]
+	path = crates/rattle-jmespath
+	url = https://github.com/PraxisGrove/rattle-jmespath.git
+[submodule "crates/rattle-mphf"]
+	path = crates/rattle-mphf
+	url = https://github.com/PraxisGrove/rattle-mphf.git
+[submodule "crates/rattle-fst"]
+	path = crates/rattle-fst
+	url = https://github.com/PraxisGrove/rattle-fst.git
+[submodule "crates/rattle-mincut"]
+	path = crates/rattle-mincut
+	url = https://github.com/PraxisGrove/rattle-mincut.git
